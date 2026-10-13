@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: requer TEST_DATABASE_URL PostgreSQL 17 em banco dedicado terminado em _test"]

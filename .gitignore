@@ -1,0 +1,44 @@
+# Ignorar todo o conteúdo da pasta de relatórios.
+/Relatorio/
+
+# Python: ambientes locais, bytecode e artefatos de empacotamento.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Caches de testes, análise estática e cobertura.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Configurações com segredos; exemplos sem credenciais podem ser versionados.
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+!.env.*.template
+/.secrets/
+/secrets/
+
+# Estado de execução local (bancos, logs e telemetria bruta).
+# Evidências selecionadas devem ficar em outra pasta versionada.
+/runtime/
+/logs/
+/telemetry/
+/.deps/
+
+# Arquivos temporários de editores e do sistema operacional.
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

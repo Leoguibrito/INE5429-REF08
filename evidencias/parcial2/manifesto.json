@@ -1,0 +1,23 @@
+{
+  "generator_version": "1.0.0",
+  "python_version": "3.10.12",
+  "faker_version": "40.43.0",
+  "locale": "pt_BR",
+  "seed": 42,
+  "size": 1000,
+  "reference_date": "2026-01-01",
+  "counts": {
+    "atos": 1200,
+    "eventos": 1200,
+    "participacoes": 1300,
+    "pessoas": 1000,
+    "serventias": 10
+  },
+  "act_counts": {
+    "casamento": 100,
+    "nascimento": 1000,
+    "obito": 100
+  },
+  "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974",
+  "canonical_format": "UTF-8 JSON; sorted table/field keys and primary keys; ISO dates; no operational data"
+}

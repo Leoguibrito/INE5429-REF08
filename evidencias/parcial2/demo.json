@@ -1,0 +1,239 @@
+{
+  "executado_em_utc": "2026-10-13T00:26:32.578923+00:00",
+  "cliente": "HTTPX",
+  "versao_httpx": "0.28.1",
+  "base_url": "http://127.0.0.1:8001",
+  "comando": "python scripts/demo.py --base-url <base_url> --credentials <arquivo-local> --output <evidencia-json>",
+  "dados": "Exclusivamente sintéticos; termos de busca omitidos no registro da requisição.",
+  "requests": [
+    {
+      "caso": "processo_ativo",
+      "metodo": "GET",
+      "caminho": "/health/live",
+      "parametros": {},
+      "perfil": "sem_credencial",
+      "status_esperado": 200,
+      "status_observado": 200,
+      "request_id": "1f9dd412-6fee-4706-beca-2618216122aa",
+      "resposta": {
+        "status": "ok"
+      }
+    },
+    {
+      "caso": "banco_pronto",
+      "metodo": "GET",
+      "caminho": "/health/ready",
+      "parametros": {},
+      "perfil": "sem_credencial",
+      "status_esperado": 200,
+      "status_observado": 200,
+      "request_id": "d0f1e1cf-1068-449f-ba50-e71df53454fc",
+      "resposta": {
+        "status": "ok"
+      }
+    },
+    {
+      "caso": "listagem_paginada",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos",
+      "parametros": {
+        "limit": 2
+      },
+      "perfil": "consulta",
+      "status_esperado": 200,
+      "status_observado": 200,
+      "request_id": "c4b332ec-448d-4747-8e89-76178c73a27a",
+      "resposta": {
+        "items": [
+          {
+            "ato_id": "SYN-ATO-000001",
+            "tipo": "nascimento",
+            "data_registro": "1959-12-28",
+            "serventia_id": "SYN-SERVENTIA-000001"
+          },
+          {
+            "ato_id": "SYN-ATO-000002",
+            "tipo": "nascimento",
+            "data_registro": "1952-03-30",
+            "serventia_id": "SYN-SERVENTIA-000002"
+          }
+        ],
+        "limit": 2,
+        "offset": 0
+      }
+    },
+    {
+      "caso": "busca_exata_homonimos",
+      "metodo": "GET",
+      "caminho": "/api/v1/busca",
+      "parametros": {
+        "termo": "[termo sintético omitido]",
+        "modo": "exata"
+      },
+      "perfil": "consulta",
+      "status_esperado": 200,
+      "status_observado": 200,
+      "request_id": "f7c09fe8-f22f-41db-9e3f-6fa406eab55f",
+      "resposta": {
+        "items": [
+          {
+            "pessoa_id": "SYN-PESSOA-000001",
+            "nome": "José da Silva",
+            "ato_ids": [
+              "SYN-ATO-000001",
+              "SYN-ATO-001001",
+              "SYN-ATO-001101"
+            ]
+          },
+          {
+            "pessoa_id": "SYN-PESSOA-000002",
+            "nome": "José da Silva",
+            "ato_ids": [
+              "SYN-ATO-000002",
+              "SYN-ATO-001001",
+              "SYN-ATO-001102"
+            ]
+          }
+        ],
+        "limit": 20,
+        "offset": 0
+      }
+    },
+    {
+      "caso": "detalhe_ato",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos/SYN-ATO-000001",
+      "parametros": {},
+      "perfil": "consulta",
+      "status_esperado": 200,
+      "status_observado": 200,
+      "request_id": "6d3f0468-1a84-4b33-8a61-1623da2ae1c8",
+      "resposta": {
+        "ato_id": "SYN-ATO-000001",
+        "tipo": "nascimento",
+        "data_registro": "1959-12-28",
+        "serventia_id": "SYN-SERVENTIA-000001",
+        "participacoes": [
+          {
+            "pessoa_id": "SYN-PESSOA-000001",
+            "papel": "registrado",
+            "nome": "José da Silva"
+          }
+        ]
+      }
+    },
+    {
+      "caso": "eventos_do_ato",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos/SYN-ATO-000001/eventos",
+      "parametros": {},
+      "perfil": "consulta",
+      "status_esperado": 200,
+      "status_observado": 200,
+      "request_id": "08f4e71a-767b-4f9e-9ec0-f43ff2df0d10",
+      "resposta": {
+        "items": [
+          {
+            "evento_id": "SYN-EVENTO-000001",
+            "ato_id": "SYN-ATO-000001",
+            "tipo": "registro_criado",
+            "data_evento": "1959-12-28",
+            "descricao": "Criação sintética de registro de nascimento."
+          }
+        ],
+        "limit": 20,
+        "offset": 0
+      }
+    },
+    {
+      "caso": "sem_credencial",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos",
+      "parametros": {},
+      "perfil": "sem_credencial",
+      "status_esperado": 401,
+      "status_observado": 401,
+      "request_id": "1e0cb388-efcc-478d-82be-123d47c88dda",
+      "resposta": {
+        "error": "credencial_invalida",
+        "request_id": "1e0cb388-efcc-478d-82be-123d47c88dda"
+      }
+    },
+    {
+      "caso": "credencial_invalida",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos",
+      "parametros": {},
+      "perfil": "invalido",
+      "status_esperado": 401,
+      "status_observado": 401,
+      "request_id": "c9abb368-482f-435f-bab3-e8b1306e8d17",
+      "resposta": {
+        "error": "credencial_invalida",
+        "request_id": "c9abb368-482f-435f-bab3-e8b1306e8d17"
+      }
+    },
+    {
+      "caso": "papel_incompativel",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos",
+      "parametros": {},
+      "perfil": "auditoria",
+      "status_esperado": 403,
+      "status_observado": 403,
+      "request_id": "8e961750-d0d5-402b-8597-dcf96c8e1184",
+      "resposta": {
+        "error": "acesso_negado",
+        "request_id": "8e961750-d0d5-402b-8597-dcf96c8e1184"
+      }
+    },
+    {
+      "caso": "ato_inexistente",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos/SYN-ATO-999999",
+      "parametros": {},
+      "perfil": "consulta",
+      "status_esperado": 404,
+      "status_observado": 404,
+      "request_id": "25ef056f-e99d-4edb-b00f-ec9f9c6cdc16",
+      "resposta": {
+        "error": "nao_encontrado",
+        "request_id": "25ef056f-e99d-4edb-b00f-ec9f9c6cdc16"
+      }
+    },
+    {
+      "caso": "paginacao_invalida",
+      "metodo": "GET",
+      "caminho": "/api/v1/atos",
+      "parametros": {
+        "limit": 51
+      },
+      "perfil": "consulta",
+      "status_esperado": 422,
+      "status_observado": 422,
+      "request_id": "b055cc62-670d-4336-ae5f-eff9f2b84c23",
+      "resposta": {
+        "error": "entrada_invalida",
+        "request_id": "b055cc62-670d-4336-ae5f-eff9f2b84c23"
+      }
+    },
+    {
+      "caso": "aproximada_ainda_nao_disponivel",
+      "metodo": "GET",
+      "caminho": "/api/v1/busca",
+      "parametros": {
+        "termo": "[termo sintético omitido]",
+        "modo": "aproximada"
+      },
+      "perfil": "consulta",
+      "status_esperado": 422,
+      "status_observado": 422,
+      "request_id": "f2816d3d-873e-47d4-a08d-b845282a5a55",
+      "resposta": {
+        "error": "entrada_invalida",
+        "request_id": "f2816d3d-873e-47d4-a08d-b845282a5a55"
+      }
+    }
+  ],
+  "sucesso": true
+}

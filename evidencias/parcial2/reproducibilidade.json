@@ -1,0 +1,10 @@
+{
+  "procedimento": "Três gerações independentes com Faker local, mesmos parâmetros e versões; não são ciclos de reset do banco.",
+  "sha256_por_geracao": [
+    "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974",
+    "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974",
+    "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+  ],
+  "sha256_do_dominio_lido_do_banco": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974",
+  "iguais": true
+}

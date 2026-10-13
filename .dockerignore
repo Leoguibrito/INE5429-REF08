@@ -1,0 +1,10 @@
+.git
+.venv
+.secrets
+runtime
+evidencias
+Relatorio
+__pycache__
+.pytest_cache
+*.pdf
+*.pyc
