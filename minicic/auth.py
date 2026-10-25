@@ -42,7 +42,7 @@ bearer_scheme = HTTPBearer(
 )
 
 
-def require_consulta(
+def authenticate(
     request: Request,
     credentials: Annotated[
         HTTPAuthorizationCredentials | None, Depends(bearer_scheme)
@@ -58,6 +58,20 @@ def require_consulta(
             matched = actor
     if matched is None:
         raise HTTPException(401, "credencial_invalida", headers={"WWW-Authenticate": "Bearer"})
-    if "consulta" not in matched.papeis:
-        raise HTTPException(403, "acesso_negado")
+    request.state.actor_id = matched.ator_id
+    retry = request.app.state.limiter.check(matched.ator_id)
+    if retry:
+        raise HTTPException(429, "limite_excedido", headers={"Retry-After": str(retry)})
     return matched
+
+
+def require_consulta(actor: Annotated[Actor, Depends(authenticate)]) -> Actor:
+    if "consulta" not in actor.papeis:
+        raise HTTPException(403, "acesso_negado")
+    return actor
+
+
+def require_auditoria(actor: Annotated[Actor, Depends(authenticate)]) -> Actor:
+    if "auditoria" not in actor.papeis:
+        raise HTTPException(403, "acesso_negado")
+    return actor

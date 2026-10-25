@@ -104,3 +104,10 @@ def headers():
 @pytest.fixture
 def auditor_headers():
     return {"Authorization": f"Bearer {TEST_TOKENS['auditoria']}"}
+
+
+@pytest.fixture(autouse=True)
+def reset_rate_window(request):
+    if request.node.get_closest_marker("integration"):
+        application = request.getfixturevalue("app")
+        application.state.limiter._events.clear()

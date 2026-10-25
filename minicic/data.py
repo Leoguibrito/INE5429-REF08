@@ -270,11 +270,12 @@ def load_dataset(engine: Any, dataset: Dataset) -> bool:
     """
     from sqlalchemy import MetaData, select, text
 
+    from contextlib import nullcontext
     validate_dataset(dataset)
     if engine.dialect.name != "postgresql":
         raise ValueError("a carga requer PostgreSQL; não existe fallback SQLite")
     expected_hash = canonical_hash(dataset)
-    with engine.begin() as connection:
+    with (engine.begin() if hasattr(engine, "connect") else nullcontext(engine)) as connection:
         metadata = MetaData()
         metadata.reflect(bind=connection, only=list(TABLE_COLUMNS))
         connection.execute(text("LOCK TABLE pessoas, serventias, atos, participacoes, eventos IN SHARE ROW EXCLUSIVE MODE"))

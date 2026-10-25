@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 import subprocess
 import sys
-from bootstrap import ROOT, bootstrap, read_env
+from bootstrap import ROOT, bootstrap, read_env, compose_transport
 
 def run(args, *, env=None):
     subprocess.run(args, cwd=ROOT, env=env, check=True)
@@ -23,15 +23,17 @@ def main():
         values = bootstrap(args.equipe, args.port)
     else:
         values = read_env(ROOT / ".secrets" / args.equipe / "instance.env")
+    values = compose_transport(values)
+    compose_env = {**os.environ, **values}
     compose = ["docker", "compose", "--env-file", str(ROOT / values["SECRET_DIR"] / "instance.env"), "--project-name", values["COMPOSE_PROJECT_NAME"]]
     if args.command == "down":
-        run(compose + ["down"])
+        run(compose + ["down"], env=compose_env)
         return
-    run(compose + ["build", "api"])
-    run(compose + ["up", "-d", "--wait", "db"])
-    admin_env = {**os.environ, "DATABASE_URL": values["ADMIN_DATABASE_URL"], "MINICIC_READER_PASSWORD": values["MINICIC_READER_PASSWORD"]}
+    run(compose + ["build", "api"], env=compose_env)
+    run(compose + ["up", "-d", "--wait", "db"], env=compose_env)
+    admin_env = {**compose_env, "DATABASE_URL": values["ADMIN_DATABASE_URL"], "MINICIC_READER_PASSWORD": values["MINICIC_READER_PASSWORD"]}
     run(compose + ["run", "--rm", "--no-deps", "-e", "DATABASE_URL", "-e", "MINICIC_READER_PASSWORD", "api", "python", "scripts/initialize.py", "--manifest", "/runtime/manifest.json"], env=admin_env)
-    run(compose + ["up", "-d", "--wait", "api"])
+    run(compose + ["up", "-d", "--wait", "api"], env=compose_env)
     print(f"Mini-CIC pronto em http://127.0.0.1:{args.port}; credenciais no diretório local da instância.")
 
 if __name__ == "__main__":

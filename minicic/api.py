@@ -3,15 +3,16 @@
 from dataclasses import dataclass
 from typing import Annotated, Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import select
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
+from sqlalchemy import select, func, text, cast, REAL
 from sqlalchemy.orm import Session
 
-from minicic.auth import require_consulta
+from minicic.auth import require_consulta, require_auditoria
 from minicic.database import get_session
-from minicic.models import Ato, Evento, Participacao, Pessoa
+from minicic.models import Ato, Evento, Participacao, Pessoa, Auditoria
 from minicic.normalization import normalize_name
 from minicic.schemas import (
+    AuditoriaResposta,
     AtoDetalhe,
     AtoResumo,
     ErrorResponse,
@@ -28,13 +29,14 @@ router = APIRouter(
     dependencies=[Depends(require_consulta)],
     responses={
         401: {"model": ErrorResponse, "description": "Credencial ausente ou inválida."},
-        403: {"model": ErrorResponse, "description": "Papel de consulta ausente."},
+        403: {"model": ErrorResponse, "description": "Papel requerido ausente."},
         422: {"model": ErrorResponse, "description": "Entrada ou paginação inválida."},
+        429: {"model": ErrorResponse, "description": "Limite por credencial excedido."},
         503: {"model": ErrorResponse, "description": "Banco temporariamente indisponível."},
     },
 )
 
-SessionDep = Annotated[Session, Depends(get_session)]
+SessionDep = Annotated[Session, Depends(get_session, scope="function")]
 
 
 @dataclass(frozen=True)
@@ -145,23 +147,31 @@ def listar_eventos(
     )
 
 
-@router.get("/busca", response_model=Paginated[PessoaBusca], tags=["Busca"])
+@router.get("/busca", response_model=Paginated[PessoaBusca], response_model_exclude_none=True, tags=["Busca"])
 def buscar_pessoas(
+    request: Request,
     session: SessionDep,
     pagination: PaginationDep,
     termo: Annotated[str, Query(description="Nome; entre 3 e 120 caracteres após normalização.")],
-    modo: Literal["exata"] = "exata",
+    modo: Literal["exata", "aproximada"] = "exata",
 ) -> Paginated[PessoaBusca]:
     termo_normalizado = normalize_name(termo)
     if not 3 <= len(termo_normalizado) <= 120:
         raise HTTPException(422, "entrada_invalida")
-    pessoas = session.scalars(
-        select(Pessoa)
-        .where(Pessoa.nome_normalizado == termo_normalizado)
-        .order_by(Pessoa.id)
-        .limit(pagination.limit)
-        .offset(pagination.offset)
-    ).all()
+    scores = {}
+    if modo == "exata":
+        pessoas = session.scalars(select(Pessoa).where(Pessoa.nome_normalizado == termo_normalizado)
+            .order_by(Pessoa.id).limit(pagination.limit).offset(pagination.offset)).all()
+    else:
+        threshold = request.app.state.settings.similarity_threshold
+        session.execute(text("SELECT set_config('pg_trgm.similarity_threshold', :threshold, true)"),
+                        {"threshold": str(threshold)})
+        score = func.similarity(Pessoa.nome_normalizado, termo_normalizado)
+        rows = session.execute(select(Pessoa, score.label("score"))
+            .where(Pessoa.nome_normalizado.bool_op("%") (termo_normalizado), score >= cast(threshold, REAL))
+            .order_by(score.desc(), Pessoa.id).limit(pagination.limit).offset(pagination.offset)).all()
+        pessoas = [person for person, _ in rows]
+        scores = {person.id: value for person, value in rows}
     atos_por_pessoa: dict[str, list[str]] = {pessoa.id: [] for pessoa in pessoas}
     if pessoas:
         participacoes = session.execute(
@@ -177,9 +187,22 @@ def buscar_pessoas(
                 pessoa_id=pessoa.id,
                 nome=pessoa.nome,
                 ato_ids=atos_por_pessoa[pessoa.id],
+                similaridade=scores.get(pessoa.id),
             )
             for pessoa in pessoas
         ],
         limit=pagination.limit,
         offset=pagination.offset,
     )
+
+
+audit_router = APIRouter(prefix="/api/v1", dependencies=[Depends(require_auditoria)],
+    responses=router.responses)
+
+@audit_router.get("/auditoria", response_model=Paginated[AuditoriaResposta], tags=["Auditoria"])
+def listar_auditoria(session: SessionDep, pagination: PaginationDep):
+    records = session.scalars(select(Auditoria).order_by(Auditoria.horario.desc(), Auditoria.id)
+        .limit(pagination.limit).offset(pagination.offset)).all()
+    return Paginated(items=[AuditoriaResposta(**{field: getattr(row, field)
+        for field in AuditoriaResposta.model_fields}) for row in records],
+        limit=pagination.limit, offset=pagination.offset)

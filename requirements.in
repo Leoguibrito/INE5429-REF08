@@ -7,3 +7,5 @@ Faker>=37,<41
 httpx>=0.28,<0.29
 uvicorn>=0.34,<1
 pytest>=8.3,<9
+opentelemetry-sdk==1.45.1
+psutil==7.2.0

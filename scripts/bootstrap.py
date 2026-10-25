@@ -15,6 +15,17 @@ ROOT = Path(__file__).resolve().parents[1]
 def read_env(path: Path) -> dict[str, str]:
     return dict(line.split("=", 1) for line in path.read_text().splitlines() if line and not line.startswith("#"))
 
+def compose_transport(values: dict[str, str]) -> dict[str, str]:
+    """Select container DNS without rewriting native instance credentials."""
+    from urllib.parse import urlsplit, urlunsplit
+    result = values.copy()
+    for key in ("DATABASE_URL", "ADMIN_DATABASE_URL"):
+        parts = urlsplit(result[key])
+        credentials = parts.netloc.rsplit("@", 1)[0]
+        result[key] = urlunsplit((parts.scheme, credentials + "@db:5432", parts.path, "", ""))
+    return result
+
+
 def bootstrap(equipe: str = "a", port: int = 8001, *, host: str = "db", db_port: int = 5432) -> dict[str, str]:
     if not re.fullmatch(r"[a-z][a-z0-9-]{0,31}", equipe) or not 1024 <= port <= 65535:
         raise ValueError("Equipe ou porta inválida.")
@@ -29,7 +40,8 @@ def bootstrap(equipe: str = "a", port: int = 8001, *, host: str = "db", db_port:
             raise ValueError("Configuração local incompleta; não serão substituídas credenciais automaticamente.")
         return values
     tokens = {role: secrets.token_urlsafe(32) for role in ("consulta", "auditoria")}
-    actors = [{"ator_id": f"{equipe}-{role}", "token_hash": hashlib.sha256(token.encode()).hexdigest(), "papeis": [role]} for role, token in tokens.items()]
+    tokens.update({f"consulta-{i:02d}": secrets.token_urlsafe(32) for i in range(1, 11)})
+    actors = [{"ator_id": f"{equipe}-{role}", "token_hash": hashlib.sha256(token.encode()).hexdigest(), "papeis": ["consulta" if role.startswith("consulta") else "auditoria"]} for role, token in tokens.items()]
     admin_password, reader_password = secrets.token_urlsafe(32), secrets.token_urlsafe(32)
     suffix = f"@{host}:{db_port}/minicic" if not host.startswith("/") else f"@/minicic?host={quote(host, safe='')}&port={db_port}"
     values = {

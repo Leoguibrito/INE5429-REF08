@@ -14,13 +14,13 @@ from sqlalchemy import create_engine
 from sqlalchemy.engine import make_url
 from minicic.data import build_manifest, generate_dataset, load_dataset
 
-def initialize(manifest_path: Path) -> dict:
+def initialize(manifest_path: Path, *, size: int = 1000) -> dict:
     url = os.environ["DATABASE_URL"]
     reader_password = os.environ["MINICIC_READER_PASSWORD"]
     command.upgrade(Config("alembic.ini"), "head")
     engine = create_engine(url, hide_parameters=True)
     try:
-        dataset = generate_dataset()
+        dataset = generate_dataset(size=size)
         loaded = load_dataset(engine, dataset)
         native_url = make_url(url).set(drivername="postgresql").render_as_string(hide_password=False)
         with psycopg.connect(native_url) as connection:
@@ -31,6 +31,8 @@ def initialize(manifest_path: Path) -> dict:
             connection.execute("GRANT USAGE ON SCHEMA public TO minicic_reader")
             connection.execute("REVOKE ALL ON pessoas, serventias, atos, participacoes, eventos FROM minicic_reader")
             connection.execute("GRANT SELECT ON pessoas, serventias, atos, participacoes, eventos TO minicic_reader")
+            connection.execute("REVOKE ALL ON auditoria FROM minicic_reader")
+            connection.execute("GRANT SELECT, INSERT ON auditoria TO minicic_reader")
         manifest = build_manifest(dataset)
         manifest_path.parent.mkdir(parents=True, exist_ok=True)
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
@@ -41,8 +43,9 @@ def initialize(manifest_path: Path) -> dict:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=Path("runtime/manifest.json"))
+    parser.add_argument("--size", type=int, choices=[1000, 10000], default=1000)
     args = parser.parse_args()
     try:
-        print(json.dumps(initialize(args.manifest)))
+        print(json.dumps(initialize(args.manifest, size=args.size)))
     except Exception:
         raise SystemExit("Inicialização falhou; verifique disponibilidade, migrações e configuração local. Segredos e SQL omitidos.")

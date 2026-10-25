@@ -17,7 +17,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", default="http://127.0.0.1:8001")
     parser.add_argument("--credentials", type=Path, default=Path(".secrets/credentials.json"))
-    parser.add_argument("--output", type=Path, default=Path("evidencias/parcial2/demo.json"))
+    parser.add_argument("--output", type=Path, default=Path("evidencias/parcial3/demo.json"))
     args = parser.parse_args()
 
     evidence = {
@@ -75,7 +75,9 @@ def main() -> int:
             request("papel_incompativel", "/api/v1/atos", 403, role="auditoria")
             request("ato_inexistente", "/api/v1/atos/SYN-ATO-999999", 404)
             request("paginacao_invalida", "/api/v1/atos", 422, params={"limit": 51})
-            request("aproximada_ainda_nao_disponivel", "/api/v1/busca", 422, params={"termo": "José da Silva", "modo": "aproximada"})
+            request("busca_aproximada", "/api/v1/busca", 200, params={"termo": "José da Silva", "modo": "aproximada"})
+            request("leitura_auditoria", "/api/v1/auditoria", 200, role="auditoria", params={"limit": 2})
+            request("auditoria_papel_incompativel", "/api/v1/auditoria", 403)
         evidence["sucesso"] = True
     except (OSError, ValueError, KeyError, IndexError, RuntimeError, httpx.HTTPError) as exc:
         # Exception text may contain URLs or authentication values; retain only its class.

@@ -19,6 +19,9 @@ services:
     environment:
       DATABASE_URL: ${DATABASE_URL:?}
       MINICIC_AUTH_FILE: /run/minicic/auth.json
+      MINICIC_INSTANCE: ${EQUIPE:?}
+      MINICIC_TELEMETRY_DIR: /runtime/telemetry
+      MINICIC_THRESHOLD: ${MINICIC_THRESHOLD:-0.30}
     ports:
       - "127.0.0.1:${MINICIC_PORT:-8001}:8000"
     volumes:

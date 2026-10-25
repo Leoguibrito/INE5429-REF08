@@ -1,8 +1,8 @@
 """Modelo relacional do protótipo; migrações são executadas pelo operador."""
 
-from datetime import date
+from datetime import date, datetime
 
-from sqlalchemy import CheckConstraint, Date, ForeignKey, String
+from sqlalchemy import CheckConstraint, Date, DateTime, Float, Integer, ForeignKey, String
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 
@@ -60,3 +60,15 @@ class Evento(Base):
     tipo: Mapped[str] = mapped_column(String(40))
     data_evento: Mapped[date] = mapped_column(Date)
     descricao: Mapped[str] = mapped_column(String(500))
+
+
+class Auditoria(Base):
+    __tablename__ = "auditoria"
+    id: Mapped[str] = mapped_column(String(36), primary_key=True)
+    horario: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
+    ator_id: Mapped[str] = mapped_column(String(128))
+    operacao: Mapped[str] = mapped_column(String(128))
+    status: Mapped[int] = mapped_column(Integer)
+    duracao_ms: Mapped[float] = mapped_column(Float)
+    request_id: Mapped[str] = mapped_column(String(36))
+    trace_id: Mapped[str] = mapped_column(String(32))

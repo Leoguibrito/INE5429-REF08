@@ -2,6 +2,11 @@
 
 from contextlib import asynccontextmanager
 from uuid import uuid4
+from time import perf_counter
+from starlette.concurrency import run_in_threadpool
+from minicic import audit
+from minicic.limiter import RateLimiter
+from minicic.telemetry import Telemetry
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
@@ -10,7 +15,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from starlette.exceptions import HTTPException
 
-from minicic.api import router
+from minicic.api import router, audit_router
 from minicic.auth import load_actors
 from minicic.config import Settings
 from minicic.database import build_engine
@@ -34,33 +39,52 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         yield
+        telemetry.shutdown()
         engine.dispose()
 
     app = FastAPI(
-        title="Mini-CIC — Protótipo inicial",
-        version="0.1.0",
-        description=(
-            "Consultas autenticadas a registros inteiramente sintéticos. "
-            "Neste incremento, apenas busca exata; auditoria, limitação de frequência "
-            "e busca aproximada permanecem planejadas."
-        ),
+        title="Mini-CIC — Parcial 3",
+        version="0.3.0",
+        description="Laboratório local de registros sintéticos, busca textual e controles de acesso.",
         lifespan=lifespan,
     )
     app.state.engine = engine
     app.state.actors = actors
     app.state.settings = settings
+    app.state.limiter = RateLimiter()
+    telemetry = Telemetry(engine, settings.telemetry_dir, settings.instance)
+    app.state.telemetry = telemetry
 
     @app.middleware("http")
     async def request_id_middleware(request: Request, call_next):
         # Generate our own ID; never echo untrusted header contents into evidence.
         request.state.request_id = str(uuid4())
-        try:
-            response = await call_next(request)
-        except Exception:
-            # No exception text, request input, SQL or credential is serialized.
-            response = error_response(request, 500, "erro_interno")
-        response.headers["X-Request-ID"] = request.state.request_id
-        return response
+        start = perf_counter()
+        with telemetry.tracer.start_as_current_span("http.request", record_exception=False, set_status_on_exception=False) as span:
+            try:
+                response = await call_next(request)
+            except Exception:
+                response = error_response(request, 500, "erro_interno")
+            route = request.scope.get("route")
+            method = request.method if request.method in {"GET", "POST", "PUT", "PATCH", "DELETE", "HEAD", "OPTIONS"} else "OTHER"
+            operation = method + " " + getattr(route, "path", "/desconhecida")
+            trace_id = f"{span.get_span_context().trace_id:032x}"
+            if request.url.path.startswith("/api/v1/"):
+                try:
+                    await run_in_threadpool(audit.persist, engine,
+                        actor_id=getattr(request.state, "actor_id", "desconhecido"),
+                        operation=operation, status=response.status_code,
+                        duration_ms=(perf_counter() - start) * 1000,
+                        request_id=request.state.request_id, trace_id=trace_id)
+                except Exception:
+                    telemetry.failure("audit_persistence_failed", request.state.request_id)
+                    if response.status_code < 400:
+                        response = error_response(request, 503, "auditoria_indisponivel")
+            span.set_attribute("http.route", operation)
+            span.set_attribute("http.response.status_code", response.status_code)
+            telemetry.record(operation, response.status_code, (perf_counter() - start) * 1000)
+            response.headers["X-Request-ID"] = request.state.request_id
+            return response
 
     @app.exception_handler(HTTPException)
     async def http_error(request: Request, exc: HTTPException):
@@ -70,6 +94,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             404: "nao_encontrado",
             405: "metodo_nao_permitido",
             422: "entrada_invalida",
+            429: "limite_excedido",
         }
         return error_response(
             request, exc.status_code, codes.get(exc.status_code, "erro_http"), exc.headers
@@ -100,4 +125,5 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         return HealthResponse()
 
     app.include_router(router)
+    app.include_router(audit_router)
     return app

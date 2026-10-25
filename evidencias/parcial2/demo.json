@@ -1,5 +1,5 @@
 {
-  "executado_em_utc": "2026-10-13T00:26:32.578923+00:00",
+  "executado_em_utc": "2026-10-13T02:41:49.539532+00:00",
   "cliente": "HTTPX",
   "versao_httpx": "0.28.1",
   "base_url": "http://127.0.0.1:8001",
@@ -14,7 +14,7 @@
       "perfil": "sem_credencial",
       "status_esperado": 200,
       "status_observado": 200,
-      "request_id": "1f9dd412-6fee-4706-beca-2618216122aa",
+      "request_id": "b5e93dd7-ff39-4361-aa71-67c36948bf01",
       "resposta": {
         "status": "ok"
       }
@@ -27,7 +27,7 @@
       "perfil": "sem_credencial",
       "status_esperado": 200,
       "status_observado": 200,
-      "request_id": "d0f1e1cf-1068-449f-ba50-e71df53454fc",
+      "request_id": "3e35e284-6abf-47c7-82c4-230f703fcda4",
       "resposta": {
         "status": "ok"
       }
@@ -42,7 +42,7 @@
       "perfil": "consulta",
       "status_esperado": 200,
       "status_observado": 200,
-      "request_id": "c4b332ec-448d-4747-8e89-76178c73a27a",
+      "request_id": "114392d5-8db5-4948-b564-096379d35ccd",
       "resposta": {
         "items": [
           {
@@ -73,7 +73,7 @@
       "perfil": "consulta",
       "status_esperado": 200,
       "status_observado": 200,
-      "request_id": "f7c09fe8-f22f-41db-9e3f-6fa406eab55f",
+      "request_id": "1c1d4c82-d8c8-4e27-8f32-7cb367c8dfcd",
       "resposta": {
         "items": [
           {
@@ -107,7 +107,7 @@
       "perfil": "consulta",
       "status_esperado": 200,
       "status_observado": 200,
-      "request_id": "6d3f0468-1a84-4b33-8a61-1623da2ae1c8",
+      "request_id": "879bfb8f-3656-435f-a46f-c4bcc85b65ea",
       "resposta": {
         "ato_id": "SYN-ATO-000001",
         "tipo": "nascimento",
@@ -130,7 +130,7 @@
       "perfil": "consulta",
       "status_esperado": 200,
       "status_observado": 200,
-      "request_id": "08f4e71a-767b-4f9e-9ec0-f43ff2df0d10",
+      "request_id": "8d8691c0-16a3-4dcb-bece-5502eddbe089",
       "resposta": {
         "items": [
           {
@@ -153,10 +153,10 @@
       "perfil": "sem_credencial",
       "status_esperado": 401,
       "status_observado": 401,
-      "request_id": "1e0cb388-efcc-478d-82be-123d47c88dda",
+      "request_id": "a16f7c29-38ff-4780-88cc-740a2800cece",
       "resposta": {
         "error": "credencial_invalida",
-        "request_id": "1e0cb388-efcc-478d-82be-123d47c88dda"
+        "request_id": "a16f7c29-38ff-4780-88cc-740a2800cece"
       }
     },
     {
@@ -167,10 +167,10 @@
       "perfil": "invalido",
       "status_esperado": 401,
       "status_observado": 401,
-      "request_id": "c9abb368-482f-435f-bab3-e8b1306e8d17",
+      "request_id": "6961039a-4ee2-4f05-9c0d-a9ed4fd19bb1",
       "resposta": {
         "error": "credencial_invalida",
-        "request_id": "c9abb368-482f-435f-bab3-e8b1306e8d17"
+        "request_id": "6961039a-4ee2-4f05-9c0d-a9ed4fd19bb1"
       }
     },
     {
@@ -181,10 +181,10 @@
       "perfil": "auditoria",
       "status_esperado": 403,
       "status_observado": 403,
-      "request_id": "8e961750-d0d5-402b-8597-dcf96c8e1184",
+      "request_id": "1266d122-4542-4ea6-bd79-f8880cbf5d6d",
       "resposta": {
         "error": "acesso_negado",
-        "request_id": "8e961750-d0d5-402b-8597-dcf96c8e1184"
+        "request_id": "1266d122-4542-4ea6-bd79-f8880cbf5d6d"
       }
     },
     {
@@ -195,10 +195,10 @@
       "perfil": "consulta",
       "status_esperado": 404,
       "status_observado": 404,
-      "request_id": "25ef056f-e99d-4edb-b00f-ec9f9c6cdc16",
+      "request_id": "d41eb9e4-ea9c-4388-abeb-86d5582b5331",
       "resposta": {
         "error": "nao_encontrado",
-        "request_id": "25ef056f-e99d-4edb-b00f-ec9f9c6cdc16"
+        "request_id": "d41eb9e4-ea9c-4388-abeb-86d5582b5331"
       }
     },
     {
@@ -211,10 +211,10 @@
       "perfil": "consulta",
       "status_esperado": 422,
       "status_observado": 422,
-      "request_id": "b055cc62-670d-4336-ae5f-eff9f2b84c23",
+      "request_id": "410a6746-c354-402a-9aa6-25f8f204b4de",
       "resposta": {
         "error": "entrada_invalida",
-        "request_id": "b055cc62-670d-4336-ae5f-eff9f2b84c23"
+        "request_id": "410a6746-c354-402a-9aa6-25f8f204b4de"
       }
     },
     {
@@ -228,10 +228,10 @@
       "perfil": "consulta",
       "status_esperado": 422,
       "status_observado": 422,
-      "request_id": "f2816d3d-873e-47d4-a08d-b845282a5a55",
+      "request_id": "673ee472-53ab-4889-8af9-6fb3eb8feb34",
       "resposta": {
         "error": "entrada_invalida",
-        "request_id": "f2816d3d-873e-47d4-a08d-b845282a5a55"
+        "request_id": "673ee472-53ab-4889-8af9-6fb3eb8feb34"
       }
     }
   ],

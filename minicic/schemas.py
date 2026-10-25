@@ -1,6 +1,6 @@
 """Contratos de resposta públicos do recorte implementado."""
 
-from datetime import date
+from datetime import date, datetime
 from typing import Generic, Literal, TypeVar
 
 from pydantic import BaseModel
@@ -45,6 +45,7 @@ class PessoaBusca(BaseModel):
     pessoa_id: str
     nome: str
     ato_ids: list[str]
+    similaridade: float | None = None
 
 
 class ErrorResponse(BaseModel):
@@ -54,3 +55,14 @@ class ErrorResponse(BaseModel):
 
 class HealthResponse(BaseModel):
     status: Literal["ok"] = "ok"
+
+
+class AuditoriaResposta(BaseModel):
+    id: str
+    horario: datetime
+    ator_id: str
+    operacao: str
+    status: int
+    duracao_ms: float
+    request_id: str
+    trace_id: str

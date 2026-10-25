@@ -129,7 +129,7 @@ def test_query_is_parameterized(client, headers, engine):
 
 @pytest.mark.parametrize(
     "params",
-    [{}, {"termo": "  é  "}, {"termo": "x" * 121}, {"termo": "José da Silva", "modo": "aproximada"}, {"termo": "José da Silva", "limit": 51}, {"termo": "José da Silva", "offset": 1000}],
+    [{}, {"termo": "  é  "}, {"termo": "x" * 121}, {"termo": "José da Silva", "modo": "inexistente"}, {"termo": "José da Silva", "limit": 51}, {"termo": "José da Silva", "offset": 1000}],
 )
 def test_search_rejects_invalid_or_unimplemented_requests(client, headers, params):
     response = client.get("/api/v1/busca", params=params, headers=headers)
