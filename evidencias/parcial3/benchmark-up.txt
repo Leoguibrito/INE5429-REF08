@@ -1,0 +1,4 @@
+waiting for server to start.... done
+server started
+{"loaded": false, "counts": {"atos": 12000, "eventos": 12000, "participacoes": 13000, "pessoas": 10000, "serventias": 10}, "canonical_sha256": "6f76d86cf07b23e631cf70d7aeef36d13cadb076b190c5197dcd46e2460e000b"}
+Instância avaliacao: PostgreSQL 17 via socket privado; API em http://127.0.0.1:8003.

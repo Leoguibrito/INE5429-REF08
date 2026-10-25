@@ -1,0 +1,2 @@
+{"name": "db.SELECT", "trace_id": "f1794e7a51d4e2d267a200aec5fb4768", "span_id": "63cfd1ca3ce53605", "parent_id": "57b71198f97add52", "start_ns": 1792876468170812680, "end_ns": 1792876468170868336, "attributes": {"db.system.name": "postgresql", "db.operation.name": "SELECT"}}
+{"name": "http.request", "trace_id": "f1794e7a51d4e2d267a200aec5fb4768", "span_id": "57b71198f97add52", "parent_id": null, "start_ns": 1792876468163910825, "end_ns": 1792876468171420403, "attributes": {"http.route": "GET /health/ready", "http.response.status_code": 200}}

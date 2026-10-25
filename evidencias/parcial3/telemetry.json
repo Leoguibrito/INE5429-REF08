@@ -1,0 +1,24 @@
+{
+  "export_status": {
+    "export_failures": 0,
+    "queue_drops": 0,
+    "queue_capacity": 2048,
+    "sampling": "100%",
+    "metric_interval_seconds": 5
+  },
+  "benchmark_windows": {
+    "round1": {
+      "counter_difference": 600,
+      "note": "Janela SDK de 5 s: fronteiras aproximadas; contagem HTTP é a referência exata."
+    },
+    "round2": {
+      "counter_difference": 600,
+      "note": "Janela SDK de 5 s: fronteiras aproximadas; contagem HTTP é a referência exata."
+    },
+    "round3": {
+      "counter_difference": 600,
+      "note": "Janela SDK de 5 s: fronteiras aproximadas; contagem HTTP é a referência exata."
+    }
+  },
+  "valid_export": true
+}

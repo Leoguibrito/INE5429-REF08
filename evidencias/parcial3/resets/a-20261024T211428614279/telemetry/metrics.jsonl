@@ -1,0 +1,2 @@
+{"name": "http.requests", "time_ns": 1792876468547881880, "attributes": {"http.route": "GET /health/ready", "http.response.status_code": 200}, "value": 1, "count": null, "sum": null, "min": null, "max": null}
+{"name": "http.duration.ms", "time_ns": 1792876468547881880, "attributes": {"http.route": "GET /health/ready", "http.response.status_code": 200}, "value": null, "count": 1, "sum": 7.39965899992967, "min": 7.39965899992967, "max": 7.39965899992967}

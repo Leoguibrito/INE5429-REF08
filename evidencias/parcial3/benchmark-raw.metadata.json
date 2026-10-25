@@ -1,0 +1,5 @@
+{
+  "elapsed_ms": "perf_counter: tempo HTTP ponta a ponta",
+  "finished_ns": "time_ns após terminar a requisição",
+  "correction": "A coluna inicialmente rotulada start_ns foi renomeada para finished_ns; valores e medições preservados."
+}

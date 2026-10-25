@@ -1,0 +1,94 @@
+{
+  "rounds": [
+    {
+      "phase": "warmup",
+      "start_ns": 1792876023742557452,
+      "end_ns": 1792876053743738541,
+      "seconds": 30.001180618000035,
+      "requests": 150,
+      "achieved_rps": 4.999803238076683
+    },
+    {
+      "phase": "round1",
+      "start_ns": 1792876053743765953,
+      "end_ns": 1792876173744521355,
+      "seconds": 120.00075423999988,
+      "requests": 600,
+      "achieved_rps": 4.9999685735308645
+    },
+    {
+      "phase": "round2",
+      "start_ns": 1792876173744536083,
+      "end_ns": 1792876293745239648,
+      "seconds": 120.0007021829997,
+      "requests": 600,
+      "achieved_rps": 4.999970742546213
+    },
+    {
+      "phase": "round3",
+      "start_ns": 1792876293745258965,
+      "end_ns": 1792876413746478513,
+      "seconds": 120.00121839500025,
+      "requests": 600,
+      "achieved_rps": 4.999949234057097
+    }
+  ],
+  "by_round": {
+    "round1": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 5.909434999921359,
+        "p95_ms": 9.065756200607211
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.870383999739715,
+        "p95_ms": 16.187444899969705
+      }
+    },
+    "round2": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 5.959206000170525,
+        "p95_ms": 8.804540349865421
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.771888000457693,
+        "p95_ms": 9.871739000118398
+      }
+    },
+    "round3": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 5.8140320002166845,
+        "p95_ms": 8.616129500296665
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.705765499646077,
+        "p95_ms": 9.4764157499867
+      }
+    }
+  },
+  "status_counts": {
+    "200": 1950
+  },
+  "telemetry_enabled": true,
+  "resource_peak": {
+    "api": {
+      "pss_bytes": 65253376,
+      "cpu_percent": 4.0
+    },
+    "postgresql": {
+      "pss_bytes": 36321280,
+      "cpu_percent": 4.0
+    }
+  }
+}

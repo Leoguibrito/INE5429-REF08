@@ -1,0 +1,101 @@
+target,term,stratum,normalization_only,rank
+SYN-PESSOA-008924,alicia albuquerque,acentos,True,1
+SYN-PESSOA-003981,luna goncalves,acentos,True,1
+SYN-PESSOA-009817,andre sa,acentos,True,1
+SYN-PESSOA-005815,alicia sa,acentos,True,1
+SYN-PESSOA-000683,sr. joao gabriel viana,acentos,True,1
+SYN-PESSOA-005014,dr. jose pedro dias,acentos,True,1
+SYN-PESSOA-006239,caue azevedo,acentos,True,1
+SYN-PESSOA-001289,dr. jose pedro cirino,acentos,True,1
+SYN-PESSOA-001034,antonio pastor,acentos,True,1
+SYN-PESSOA-006689,jose pedro azevedo,acentos,True,1
+SYN-PESSOA-005265,isis machado,acentos,True,1
+SYN-PESSOA-002617,camila mendonca,acentos,True,1
+SYN-PESSOA-007533,heloisa sales,acentos,True,1
+SYN-PESSOA-006558,ester goncalves,acentos,True,1
+SYN-PESSOA-007458,cecilia rodrigues,acentos,True,2
+SYN-PESSOA-005836,ester fogaca,acentos,True,1
+SYN-PESSOA-009219,luan fogaca,acentos,True,2
+SYN-PESSOA-004775,andre aparecida,acentos,True,1
+SYN-PESSOA-002276,clara araujo,acentos,True,1
+SYN-PESSOA-006381,dra. ana vitoria martins,acentos,True,1
+SYN-PESSOA-008714,  Erick   Pinto  ,espacos,True,2
+SYN-PESSOA-008935,  Dra.   Evelyn   Pinto  ,espacos,True,1
+SYN-PESSOA-007902,  Manuela   Barros  ,espacos,True,1
+SYN-PESSOA-007650,  Maria   Flor   Moreira  ,espacos,True,1
+SYN-PESSOA-005728,  Arthur   Miguel   Garcia  ,espacos,True,2
+SYN-PESSOA-006640,  Noah   Siqueira  ,espacos,True,2
+SYN-PESSOA-007487,  Arthur   Gabriel   Vargas  ,espacos,True,1
+SYN-PESSOA-007672,  Kaique   Andrade  ,espacos,True,1
+SYN-PESSOA-004080,  Maria   Helena   Souza  ,espacos,True,1
+SYN-PESSOA-005113,  Sra.   Camila   Albuquerque  ,espacos,True,1
+SYN-PESSOA-009325,  Sophie   Guerra  ,espacos,True,2
+SYN-PESSOA-005534,  Ravi   Lucca   da   Luz  ,espacos,True,1
+SYN-PESSOA-002834,  Dra.   Beatriz   Borges  ,espacos,True,1
+SYN-PESSOA-006086,  Davi   Luiz   Cunha  ,espacos,True,1
+SYN-PESSOA-000812,  Benjamim   Viana  ,espacos,True,1
+SYN-PESSOA-008324,  Dr.   Ravi   Lucca   Machado  ,espacos,True,1
+SYN-PESSOA-001140,  Sophia   Machado  ,espacos,True,1
+SYN-PESSOA-007412,  Maria   Helena   Cirino  ,espacos,True,1
+SYN-PESSOA-009141,  Maria   Alice   Pimenta  ,espacos,True,1
+SYN-PESSOA-001674,  Paulo   Sales  ,espacos,True,1
+SYN-PESSOA-002600,srxta. mariana sampaio,insercao,False,1
+SYN-PESSOA-009621,juxlia correia,insercao,False,2
+SYN-PESSOA-001921,srx. arthur pastor,insercao,False,1
+SYN-PESSOA-001260,gaxel marques,insercao,False,1
+SYN-PESSOA-007893,maxria clara sousa,insercao,False,1
+SYN-PESSOA-002315,anxtonella carvalho,insercao,False,1
+SYN-PESSOA-008549,muxrilo aparecida,insercao,False,1
+SYN-PESSOA-009206,bexnjamim cunha,insercao,False,1
+SYN-PESSOA-003677,pexdro miguel casa grande,insercao,False,1
+SYN-PESSOA-009554,raxfael pacheco,insercao,False,1
+SYN-PESSOA-000333,bixanca machado,insercao,False,1
+SYN-PESSOA-007119,igxor barros,insercao,False,1
+SYN-PESSOA-008985,noxah sales,insercao,False,1
+SYN-PESSOA-004116,pixetra cunha,insercao,False,1
+SYN-PESSOA-001583,raxvi lucca nunes,insercao,False,1
+SYN-PESSOA-001879,srxa. maria clara sampaio,insercao,False,1
+SYN-PESSOA-002588,srxta. mariah santos,insercao,False,1
+SYN-PESSOA-005512,dixego sousa,insercao,False,2
+SYN-PESSOA-002431,gaxbriela da mata,insercao,False,1
+SYN-PESSOA-007698,maxria sophia carvalho,insercao,False,1
+SYN-PESSOA-007623,maia isis borges,remocao_substituicao,False,1
+SYN-PESSOA-002927,caxeb da luz,remocao_substituicao,False,1
+SYN-PESSOA-002691,gutavo pacheco,remocao_substituicao,False,1
+SYN-PESSOA-005730,maxa mendes,remocao_substituicao,False,1
+SYN-PESSOA-002506,cao camargo,remocao_substituicao,False,1
+SYN-PESSOA-004930,anx luiza costa,remocao_substituicao,False,1
+SYN-PESSOA-004051,lugi montenegro,remocao_substituicao,False,1
+SYN-PESSOA-008387,isxs moreira,remocao_substituicao,False,1
+SYN-PESSOA-001897,saa da mota,remocao_substituicao,False,1
+SYN-PESSOA-001344,mixella pinto,remocao_substituicao,False,1
+SYN-PESSOA-001974,an beatriz sousa,remocao_substituicao,False,1
+SYN-PESSOA-007903,soxia azevedo,remocao_substituicao,False,1
+SYN-PESSOA-004093,emnuelly vargas,remocao_substituicao,False,1
+SYN-PESSOA-006824,isxque costa,remocao_substituicao,False,1
+SYN-PESSOA-005414,fenando santos,remocao_substituicao,False,1
+SYN-PESSOA-007167,cexilia dias,remocao_substituicao,False,1
+SYN-PESSOA-001671,dai lucca garcia,remocao_substituicao,False,2
+SYN-PESSOA-007755,srx vitor gabriel souza,remocao_substituicao,False,1
+SYN-PESSOA-007017,alxia melo,remocao_substituicao,False,1
+SYN-PESSOA-006950,cexilia souza,remocao_substituicao,False,2
+SYN-PESSOA-001516,asbrina da costa,transposicao,False,1
+SYN-PESSOA-009153,amya ferreira,transposicao,False,5
+SYN-PESSOA-006876,advi lucas farias,transposicao,False,3
+SYN-PESSOA-002744,naa sophia mendes,transposicao,False,2
+SYN-PESSOA-002826,rd. antony da rosa,transposicao,False,1
+SYN-PESSOA-004282,yala vieira,transposicao,False,0
+SYN-PESSOA-009913,ujlia lima,transposicao,False,0
+SYN-PESSOA-009962,rda. valentina nascimento,transposicao,False,1
+SYN-PESSOA-008578,ivcente rocha,transposicao,False,1
+SYN-PESSOA-003946,asbrina cunha,transposicao,False,1
+SYN-PESSOA-005304,amrcelo silva,transposicao,False,2
+SYN-PESSOA-003626,avlentina cavalcante,transposicao,False,1
+SYN-PESSOA-008509,rathur gabriel moraes,transposicao,False,1
+SYN-PESSOA-006710,ulna monteiro,transposicao,False,4
+SYN-PESSOA-003949,acroline moura,transposicao,False,1
+SYN-PESSOA-009478,ulara souza,transposicao,False,0
+SYN-PESSOA-002265,rs. rafael moreira,transposicao,False,1
+SYN-PESSOA-001145,ugstavo nascimento,transposicao,False,1
+SYN-PESSOA-008397,acleb da mata,transposicao,False,1
+SYN-PESSOA-006693,siabel dias,transposicao,False,0

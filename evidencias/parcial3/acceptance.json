@@ -1,0 +1,24 @@
+{
+  "tests_passed": 99,
+  "operations_exercised": 7,
+  "operation_coverage": 1.0,
+  "operations": [
+    "GET /api/v1/atos",
+    "GET /api/v1/atos/{ato_id}",
+    "GET /api/v1/atos/{ato_id}/eventos",
+    "GET /api/v1/auditoria",
+    "GET /api/v1/busca",
+    "GET /health/live",
+    "GET /health/ready"
+  ],
+  "rate_http": {
+    "accepted": 60,
+    "refused": 1,
+    "status": 429
+  },
+  "secrets_scan": "passed",
+  "frozen_inputs_unchanged": true,
+  "previous_evidence_preserved": true,
+  "telemetry_export_valid": true,
+  "holdout_recall_at_5": 0.96
+}

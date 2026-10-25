@@ -1,0 +1,13 @@
+{
+  "selected_threshold": 0.55,
+  "development_target_met": true,
+  "query_sha256": "11da4f9f680a098b047b93380a0f514450cc6ad3372a6c8b16879d4b1cde9ac7",
+  "dataset_sha256": "6f76d86cf07b23e631cf70d7aeef36d13cadb076b190c5197dcd46e2460e000b",
+  "normalizer_sha256": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+  "requirements_sha256": "ac1bf497ad2df659183285d4f3e0467389fa7d3fe83de0799a326ed511a86fb3",
+  "versions": {
+    "postgresql": "17.11 (Ubuntu 17.11-1.pgdg22.04+2)",
+    "pg_trgm": "1.6"
+  },
+  "frozen_at_utc": "2026-10-24T21:06:57.047221+00:00"
+}

@@ -1,0 +1,2 @@
+{"loaded": false, "counts": {"atos": 1200, "eventos": 1200, "participacoes": 1300, "pessoas": 1000, "serventias": 10}, "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"}
+Instância a: PostgreSQL 17 via socket privado; API em http://127.0.0.1:8001.

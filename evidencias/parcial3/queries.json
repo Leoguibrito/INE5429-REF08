@@ -1,0 +1,1228 @@
+{
+  "development": [
+    {
+      "target": "SYN-PESSOA-008212",
+      "term": "ana julia silva",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004661",
+      "term": "isis barros",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004650",
+      "term": "larissa goncalves",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-009260",
+      "term": "lais aparecida",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002362",
+      "term": "ana cecilia sousa",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007905",
+      "term": "joao guilherme da rosa",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007936",
+      "term": "maria luisa guerra",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-009511",
+      "term": "dra. luisa da rosa",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-003285",
+      "term": "dra. julia moreira",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002905",
+      "term": "antonio da paz",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008569",
+      "term": "maria flor araujo",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002515",
+      "term": "joao miguel casa grande",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-000154",
+      "term": "dr. oliver araujo",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005981",
+      "term": "joao lucas jesus",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-000645",
+      "term": "sr. leo dias",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002644",
+      "term": "maria luisa moura",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002982",
+      "term": "maria vitoria da mota",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004329",
+      "term": "jose miguel goncalves",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004434",
+      "term": "benicio nunes",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007978",
+      "term": "srta. cecilia montenegro",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008668",
+      "term": "  Mariah   Fonseca  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008995",
+      "term": "  Caroline   Melo  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-001461",
+      "term": "  Luiz   Felipe   Rodrigues  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002010",
+      "term": "  Catarina   Duarte  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004614",
+      "term": "  Gael   Cavalcanti  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002502",
+      "term": "  Rebeca   Borges  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002303",
+      "term": "  Sr.   Benjamim   Pires  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006263",
+      "term": "  Matteo   Cavalcante  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005378",
+      "term": "  Daniel   Monteiro  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007457",
+      "term": "  Enrico   Moraes  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007130",
+      "term": "  Dra.   Luna   Mendes  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007769",
+      "term": "  Vitor   Teixeira  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008845",
+      "term": "  Joaquim   Oliveira  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004954",
+      "term": "  Maysa   Montenegro  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007882",
+      "term": "  Srta.   Maria   Fernanda   Vieira  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-001500",
+      "term": "  Theodoro   Camargo  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-000979",
+      "term": "  Camila   Rodrigues  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006018",
+      "term": "  Sra.   Rebeca   Cassiano  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-000961",
+      "term": "  Vitor   Gabriel   Ferreira  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008998",
+      "term": "  Melissa   Costela  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008003",
+      "term": "vixtor hugo costela",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002040",
+      "term": "drxa. pietra marques",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006159",
+      "term": "rhxavi costela",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002575",
+      "term": "yaxn jesus",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007876",
+      "term": "maxria helena jesus",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-000655",
+      "term": "noxah carvalho",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001363",
+      "term": "hexnrique camargo",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007660",
+      "term": "vixtor hugo siqueira",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008022",
+      "term": "anxa beatriz nunes",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001835",
+      "term": "kexvin pacheco",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005217",
+      "term": "lexvi da mata",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004596",
+      "term": "juxlia da rocha",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007805",
+      "term": "guxilherme castro",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009486",
+      "term": "maxria da luz",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004033",
+      "term": "maxria sophia cavalcanti",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007003",
+      "term": "luxiz felipe fernandes",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003346",
+      "term": "anxna liz silveira",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006780",
+      "term": "ayxla moura",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009706",
+      "term": "agxatha pastor",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-000702",
+      "term": "luxiz miguel da cunha",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009680",
+      "term": "clra brito",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002758",
+      "term": "maxteo cirino",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009335",
+      "term": "niole das neves",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001695",
+      "term": "maxheus ribeiro",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003784",
+      "term": "anonella mendonca",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005496",
+      "term": "juxia almeida",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003069",
+      "term": "rean montenegro",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001089",
+      "term": "enxo monteiro",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005390",
+      "term": "lenardo cirino",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009656",
+      "term": "drx breno vargas",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002113",
+      "term": "naalia sa",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008390",
+      "term": "nixa abreu",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004097",
+      "term": "apllo macedo",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009020",
+      "term": "nixa andrade",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009813",
+      "term": "emnuelly cavalcante",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001551",
+      "term": "luxsa vieira",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004184",
+      "term": "sra. maria flor cavalcante",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007225",
+      "term": "luxz otavio moreira",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009164",
+      "term": "elah da luz",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004531",
+      "term": "muxilo pinto",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007881",
+      "term": "ulcas gabriel camara",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008844",
+      "term": "advi lucas silva",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004084",
+      "term": "acrolina pastor",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008987",
+      "term": "siis novais",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002788",
+      "term": "ernan da cunha",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002651",
+      "term": "ulna cunha",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001040",
+      "term": "acmila novaes",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001393",
+      "term": "erbeca barros",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006671",
+      "term": "emlina pinto",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005159",
+      "term": "uyri ferreira",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008001",
+      "term": "olrenzo da mata",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009740",
+      "term": "elo da costa",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002632",
+      "term": "siaac aragao",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-000804",
+      "term": "amrcela silveira",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007941",
+      "term": "natony martins",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002946",
+      "term": "epdro lucas da mata",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006316",
+      "term": "eccilia leao",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008073",
+      "term": "ebnjamim mendes",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-000624",
+      "term": "onah da rosa",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004366",
+      "term": "laana dias",
+      "stratum": "transposicao",
+      "normalization_only": false
+    }
+  ],
+  "holdout": [
+    {
+      "target": "SYN-PESSOA-008924",
+      "term": "alicia albuquerque",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-003981",
+      "term": "luna goncalves",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-009817",
+      "term": "andre sa",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005815",
+      "term": "alicia sa",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-000683",
+      "term": "sr. joao gabriel viana",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005014",
+      "term": "dr. jose pedro dias",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006239",
+      "term": "caue azevedo",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-001289",
+      "term": "dr. jose pedro cirino",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-001034",
+      "term": "antonio pastor",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006689",
+      "term": "jose pedro azevedo",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005265",
+      "term": "isis machado",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002617",
+      "term": "camila mendonca",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007533",
+      "term": "heloisa sales",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006558",
+      "term": "ester goncalves",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007458",
+      "term": "cecilia rodrigues",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005836",
+      "term": "ester fogaca",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-009219",
+      "term": "luan fogaca",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004775",
+      "term": "andre aparecida",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002276",
+      "term": "clara araujo",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006381",
+      "term": "dra. ana vitoria martins",
+      "stratum": "acentos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008714",
+      "term": "  Erick   Pinto  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008935",
+      "term": "  Dra.   Evelyn   Pinto  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007902",
+      "term": "  Manuela   Barros  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007650",
+      "term": "  Maria   Flor   Moreira  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005728",
+      "term": "  Arthur   Miguel   Garcia  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006640",
+      "term": "  Noah   Siqueira  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007487",
+      "term": "  Arthur   Gabriel   Vargas  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007672",
+      "term": "  Kaique   Andrade  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-004080",
+      "term": "  Maria   Helena   Souza  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005113",
+      "term": "  Sra.   Camila   Albuquerque  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-009325",
+      "term": "  Sophie   Guerra  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-005534",
+      "term": "  Ravi   Lucca   da   Luz  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002834",
+      "term": "  Dra.   Beatriz   Borges  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-006086",
+      "term": "  Davi   Luiz   Cunha  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-000812",
+      "term": "  Benjamim   Viana  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-008324",
+      "term": "  Dr.   Ravi   Lucca   Machado  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-001140",
+      "term": "  Sophia   Machado  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-007412",
+      "term": "  Maria   Helena   Cirino  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-009141",
+      "term": "  Maria   Alice   Pimenta  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-001674",
+      "term": "  Paulo   Sales  ",
+      "stratum": "espacos",
+      "normalization_only": true
+    },
+    {
+      "target": "SYN-PESSOA-002600",
+      "term": "srxta. mariana sampaio",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009621",
+      "term": "juxlia correia",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001921",
+      "term": "srx. arthur pastor",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001260",
+      "term": "gaxel marques",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007893",
+      "term": "maxria clara sousa",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002315",
+      "term": "anxtonella carvalho",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008549",
+      "term": "muxrilo aparecida",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009206",
+      "term": "bexnjamim cunha",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003677",
+      "term": "pexdro miguel casa grande",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009554",
+      "term": "raxfael pacheco",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-000333",
+      "term": "bixanca machado",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007119",
+      "term": "igxor barros",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008985",
+      "term": "noxah sales",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004116",
+      "term": "pixetra cunha",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001583",
+      "term": "raxvi lucca nunes",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001879",
+      "term": "srxa. maria clara sampaio",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002588",
+      "term": "srxta. mariah santos",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005512",
+      "term": "dixego sousa",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002431",
+      "term": "gaxbriela da mata",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007698",
+      "term": "maxria sophia carvalho",
+      "stratum": "insercao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007623",
+      "term": "maia isis borges",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002927",
+      "term": "caxeb da luz",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002691",
+      "term": "gutavo pacheco",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005730",
+      "term": "maxa mendes",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002506",
+      "term": "cao camargo",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004930",
+      "term": "anx luiza costa",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004051",
+      "term": "lugi montenegro",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008387",
+      "term": "isxs moreira",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001897",
+      "term": "saa da mota",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001344",
+      "term": "mixella pinto",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001974",
+      "term": "an beatriz sousa",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007903",
+      "term": "soxia azevedo",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004093",
+      "term": "emnuelly vargas",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006824",
+      "term": "isxque costa",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005414",
+      "term": "fenando santos",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007167",
+      "term": "cexilia dias",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001671",
+      "term": "dai lucca garcia",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007755",
+      "term": "srx vitor gabriel souza",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-007017",
+      "term": "alxia melo",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006950",
+      "term": "cexilia souza",
+      "stratum": "remocao_substituicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001516",
+      "term": "asbrina da costa",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009153",
+      "term": "amya ferreira",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006876",
+      "term": "advi lucas farias",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002744",
+      "term": "naa sophia mendes",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002826",
+      "term": "rd. antony da rosa",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-004282",
+      "term": "yala vieira",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009913",
+      "term": "ujlia lima",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009962",
+      "term": "rda. valentina nascimento",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008578",
+      "term": "ivcente rocha",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003946",
+      "term": "asbrina cunha",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-005304",
+      "term": "amrcelo silva",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003626",
+      "term": "avlentina cavalcante",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008509",
+      "term": "rathur gabriel moraes",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006710",
+      "term": "ulna monteiro",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-003949",
+      "term": "acroline moura",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-009478",
+      "term": "ulara souza",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-002265",
+      "term": "rs. rafael moreira",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-001145",
+      "term": "ugstavo nascimento",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-008397",
+      "term": "acleb da mata",
+      "stratum": "transposicao",
+      "normalization_only": false
+    },
+    {
+      "target": "SYN-PESSOA-006693",
+      "term": "siabel dias",
+      "stratum": "transposicao",
+      "normalization_only": false
+    }
+  ],
+  "negatives": [
+    "zzzxqv zzzxqv 0",
+    "zzzxqv zzzxqv 1",
+    "zzzxqv zzzxqv 2",
+    "zzzxqv zzzxqv 3",
+    "zzzxqv zzzxqv 4",
+    "zzzxqv zzzxqv 5",
+    "zzzxqv zzzxqv 6",
+    "zzzxqv zzzxqv 7",
+    "zzzxqv zzzxqv 8",
+    "zzzxqv zzzxqv 9",
+    "zzzxqv zzzxqv 10",
+    "zzzxqv zzzxqv 11",
+    "zzzxqv zzzxqv 12",
+    "zzzxqv zzzxqv 13",
+    "zzzxqv zzzxqv 14",
+    "zzzxqv zzzxqv 15",
+    "zzzxqv zzzxqv 16",
+    "zzzxqv zzzxqv 17",
+    "zzzxqv zzzxqv 18",
+    "zzzxqv zzzxqv 19"
+  ]
+}

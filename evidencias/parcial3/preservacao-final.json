@@ -1,0 +1,17 @@
+{
+  "all_preserved": true,
+  "files": {
+    "evidencias/parcial2/postgresql-packages.json": true,
+    "evidencias/parcial2/preservacao.json": true,
+    "evidencias/parcial2/validacao_documental.json": true,
+    "evidencias/parcial2/reproducibilidade.json": true,
+    "evidencias/parcial2/manifesto.json": true,
+    "evidencias/parcial2/README.md": true,
+    "evidencias/parcial2/pytest.txt": true,
+    "evidencias/parcial2/minimizacao.json": true,
+    "evidencias/parcial2/resultados.json": true,
+    "evidencias/parcial2/demo.json": true,
+    "evidencias/parcial2/pytest.xml": true,
+    "PLANO_IMPLEMENTACAO_REF08.md": true
+  }
+}
