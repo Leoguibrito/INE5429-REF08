@@ -1,91 +1,91 @@
-# Mini-CIC — REF-08 / Entrega Parcial 2
+# Mini-CIC — REF08 / Entrega Parcial 3
 
-Protótipo inicial para INE5448/UFSC, com dados inteiramente sintéticos. Implementa API FastAPI, PostgreSQL 17, migração Alembic, carga reproduzível, consultas de atos/eventos, busca **exata**, autenticação Bearer por hash e autorização por papel.
+Laboratório acadêmico INE5448/UFSC com **dados exclusivamente sintéticos**. API FastAPI e PostgreSQL 17 integram consultas de atos/eventos, busca exata e aproximada, autenticação Bearer por hash, papéis, auditoria, limite por ator, reset de instâncias e observabilidade local.
 
-## Estado desta entrega
+## Executar no Linux
 
-O laboratório foi executado com PostgreSQL **17.11** local e Python **3.10.12**, com dependências isoladas em `.venv`. O Docker Compose está preparado; a execução por containers depende de acesso ao daemon. O relatório registra essa diferença. Busca aproximada, auditoria, limites de frequência, reset A/B e OpenTelemetry permanecem como próximos incrementos do núcleo; Redis continua opcional.
-
-O relatório está em `Relatorio/relatorio-ref08-parcial2.pdf`; a especificação da busca aproximada está em [docs/BUSCA_APROXIMADA.md](docs/BUSCA_APROXIMADA.md). Evidências executadas ficam em [evidencias/parcial2](evidencias/parcial2).
-
-## Dependências e dados
-
-`requirements.in` registra as faixas usadas na resolução; **`requirements.lock` fixa todas as versões** instaladas, inclusive transitivas. Para reproduzir:
+Referência validada: Linux x86-64 / Ubuntu 22.04, Python 3.10 e PostgreSQL 17.11. As dependências Python ficam na `.venv`; os pacotes oficiais PostgreSQL são verificados por SHA-256 e extraídos em `.deps/`, sem instalação global. O PostgreSQL usa somente socket Unix em diretório privado.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
+.venv/bin/python scripts/local_runtime.py prepare
+make local-up PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
+make local-demo PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
+make local-test PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
 ```
 
-O perfil inicial tem mil pessoas, dez serventias, 1.200 atos (1.000 nascimentos, cem casamentos e cem óbitos), 1.300 participações e 1.200 eventos. Semente 42, Faker `pt_BR` e referência temporal `2026-01-01`. Os primeiros dois indivíduos têm o mesmo nome fictício para exercitar homônimos. Os dados não têm CPF, documento oficial, contato ou endereço. O perfil é didático, com datas simplificadas, e não representa a população real.
+API em `http://127.0.0.1:8001`, documentação interativa em `/docs`. O cliente de demonstração lê os tokens locais sem imprimi-los e salva respostas sanitizadas em `evidencias/parcial3/demo.json`. `/docs` exige informar a credencial para consultar rotas protegidas; evite expor tokens durante uma apresentação.
 
 ```bash
-.venv/bin/python -m minicic.data generate --output runtime/dataset.json
+# Outra instância com banco, credenciais e processos próprios:
+make local-up PYTHON=.venv/bin/python INSTANCIA=b PORTA=8002
+# Destrutivo somente para A: exporta auditoria/telemetria e reconstrói o domínio.
+make local-reset PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001 CONFIRMAR=a
+# Encerra somente a instância nomeada, preservando os dados:
+make local-down PYTHON=.venv/bin/python INSTANCIA=b PORTA=8002
+make local-down PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
 ```
 
-O hash canônico inclui apenas dados de domínio, em JSON UTF-8 ordenado. A carga é transacional e idempotente: repetições iguais não duplicam dados, e conteúdo divergente ou incompleto cancela a carga. Credenciais, horários operacionais e evidências não participam do hash.
+O padrão nativo anterior `INSTANCIA=local` continua disponível. Não execute duas instâncias na mesma porta. A porta é persistida na configuração da instância; reutilize o mesmo valor. Se já existirem credenciais Compose, o transporte nativo utiliza socket privado sem sobrescrever essas credenciais. A inicialização idempotente rejeita uma população diferente: use reset explicitamente para mudar o perfil.
 
-## Execução por Docker Compose
+## Dados e busca
 
-Requer Docker Engine acessível e Compose v2. Nenhuma porta do banco é publicada.
+Semente 42, Faker `pt_BR`, referência temporal `2026-01-01`. Perfil padrão: mil pessoas, dez serventias, 1.200 atos, 1.300 participações e 1.200 eventos. `TAMANHO=10000` seleciona dez mil pessoas, 12 mil atos, 13 mil participações e 12 mil eventos. Identificadores começam com `SYN-`; não há CPF, documento oficial, contato ou endereço. O gerador não representa uma população real.
+
+A carga valida relacionamentos e cronologia. Seu hash canônico inclui somente o domínio, em JSON UTF-8 ordenado. Repetir a mesma carga não duplica dados; conteúdo divergente é rejeitado. O reset trunca e recarrega em uma transação. Auditoria e telemetria são arquivadas antes do reset.
+
+Busca exata: igualdade do nome após NFKD, remoção de acentos, `casefold` e padronização de espaços. Nomes originais e pessoas homônimas são preservados.
+
+Busca aproximada: `pg_trgm`, GIN para candidatos, `similarity()` para pontuação; desempate por identificador. Limiar configurado por transação, inclusivo, sem arredondamento. Padrão **0,30**; o experimento selecionou **0,55** no desenvolvimento. `LIMIAR=0.55` aplica a configuração ao iniciar a instância. O cliente HTTP não escolhe o limiar. Similaridade textual **não é probabilidade de identidade**. Especificação e protocolo: [docs/BUSCA_APROXIMADA.md](docs/BUSCA_APROXIMADA.md).
+
+## Interfaces e controles
+
+| Operação | Acesso / comportamento |
+|---|---|
+| `GET /health/live` | Público; processo ativo |
+| `GET /health/ready` | Público; disponibilidade do banco |
+| `GET /api/v1/atos` | `consulta`; filtros `tipo` e `serventia_id` |
+| `GET /api/v1/atos/{ato_id}` | `consulta`; detalhe e participações |
+| `GET /api/v1/atos/{ato_id}/eventos` | `consulta`; eventos do ato |
+| `GET /api/v1/busca?termo=...&modo=exata` | `consulta`; lista de pessoas e seus atos |
+| `GET /api/v1/busca?termo=...&modo=aproximada` | `consulta`; acrescenta `similaridade` |
+| `GET /api/v1/auditoria` | Somente `auditoria`; registros operacionais |
+
+Há sete operações OpenAPI; as duas modalidades de busca compartilham uma operação. Paginação: `limit=20`, máximo 50, `offset>=0`, `offset+limit<=1000`. Termo normalizado: 3 a 120 caracteres. Respostas de erro omitem conteúdo interno: 401, 403, 404, 422, 429 e 503, com `X-Request-ID`.
+
+Tokens opacos aleatórios são armazenados em `.secrets/<instancia>/credentials.json`; a API lê apenas hashes em `auth.json`. Arquivos são 0600 e diretório 0700; não os versione nem imprima. Instâncias novas incluem dez atores adicionais de consulta para o ensaio de carga. Configurações anteriores são reutilizadas sem rotação automática.
+
+Depois da autenticação, cada ator pode fazer até **60 requisições em janela móvel de 60 segundos**, compartilhadas entre rotas protegidas. A 61ª retorna 429 e `Retry-After`. Credenciais desconhecidas não ocupam memória no limitador. Recusas de papel contam no limite do ator válido. O limitador é local a **um processo**; reiniciar limpa a janela.
+
+Auditoria registra horário UTC, ator/ desconhecido, rota padronizada, status, duração antes da persistência e IDs de requisição/trace. Não armazena tokens, termos, SQL ou conteúdo do domínio. Também audita recusas e leitura da auditoria; o registro da própria leitura é persistido após preparar sua listagem. Falha em persistir impede liberar dados e retorna 503. O papel `auditoria` não concede acesso ao domínio. A conta do banco da API tem SELECT no domínio e SELECT/INSERT em auditoria, sem UPDATE/DELETE. O administrador local continua capaz de alterar os dados.
+
+OpenTelemetry SDK exporta JSONL local em `runtime/<instancia>/telemetry/`: HTTP, operações de banco sem SQL e métricas de contagem/duração. Amostragem 100%, fila de 2.048 spans, exportação em lote e métricas a cada cinco segundos, arquivos rotativos de 8 MB com três backups. Ao encerrar, `export-status.json` informa falhas e descartes da fila. Telemetria não bloqueia consultas; exportação incompleta invalida a medição afetada. Históricos de instâncias e arquivos de evidência exigem limpeza/retencão pelo operador.
+
+## Reproduzir a avaliação completa
+
+```bash
+.venv/bin/python scripts/experiments.py
+.venv/bin/python scripts/verify_partial3.py
+```
+
+Reserve portas 8001 (A), 8002 (B) e 8003 (avaliação). **O protocolo reconstrói A três vezes**, confirmando seu nome explicitamente; exporta seu histórico antes de cada reset e verifica que B permaneceu inalterada. A população de avaliação deve ser a mesma do manifesto; se já houver outro perfil nessa instância, faça reset explicitamente antes de iniciar o protocolo.
+
+O protocolo prepara 100 consultas de desenvolvimento e 100 reservadas, com alvos distintos, vinte por estrato, mais vinte negativas. Ajusta a grade de limiares de 0,05 a 1,00 somente no desenvolvimento e grava o congelamento antes de medir o conjunto reservado. O limiar não é alterado em resposta ao resultado reservado. Repita o ensaio com as mesmas entradas; mudanças motivadas pelos resultados requerem um novo conjunto reservado identificado.
+
+O benchmark leva aproximadamente sete minutos: aquecimento de 30 segundos, três rodadas de 120 segundos, cinco requisições/s, dez credenciais e metade de cada modalidade. Exatas usam os homônimos fixos de demonstração; aproximadas usam a sequência reservada. Coleta latências HTTP e recursos API/PostgreSQL a cada segundo. PSS é agregado; RSS fica por processo para evitar dupla contagem de memória compartilhada. Exporta contagens, falhas, latências e traces com telemetria ativa. Contadores SDK cumulativos são comparados por diferenças e suas fronteiras de cinco segundos não substituem contagens HTTP exatas.
+
+Os testes de integração requerem um banco PostgreSQL dedicado terminado em `_test`. `local-test` prepara esse banco; não use URL de produção. Falhas do banco e da auditoria são injetadas em testes específicos. O resumo de evidências registra versões, hashes, testes e limitações. [evidencias/parcial3/README.md](evidencias/parcial3/README.md) relaciona os resultados. As evidências da Parcial 2 permanecem preservadas e não são reescritas pelos novos comandos.
+
+## Docker e relatório
 
 ```bash
 make up EQUIPE=a PORTA=8001
 make demo EQUIPE=a PORTA=8001 PYTHON=.venv/bin/python
 make down EQUIPE=a
-```
-
-`make up` prepara segredos locais, constrói a API, aguarda o banco, aplica migrações/carga e configura o usuário leitor antes de iniciar a API. Pode ser repetido para a mesma instância. A API usa apenas a credencial leitora; migrações e carga usam a credencial administrativa no comando temporário. Cada projeto tem redes, volumes e credenciais próprios. `down` preserva o volume. Reset destrutivo e comprovação de independência A/B não fazem parte desta parcial.
-
-Os segredos ficam em `.secrets/<equipe>/`, com arquivos 0600; não são versionados. `credentials.json` contém os tokens do cliente; `auth.json` contém os hashes para a API. Não imprima esses arquivos nem copie valores para documentação ou evidências. A alteração de tokens exige reiniciar a API. Evite `docker compose config` sem `--quiet`, pois sua saída pode incluir valores secretos.
-
-## Execução local usada na validação
-
-Alternativa para **Linux x86-64 baseado em Ubuntu 22.04**, utilizada porque o daemon Docker não estava acessível. Usa o mesmo modelo/API e PostgreSQL 17 real. O script baixa pacotes oficiais do PGDG, verifica SHA-256 e extrai em `.deps/postgresql`; não instala pacotes globais. Requer `dpkg-deb` e as bibliotecas de sistema listadas pelos pacotes. Os downloads usam HTTPS com validação de certificado.
-
-```bash
-.venv/bin/python scripts/local_runtime.py prepare
-make local-up PYTHON=.venv/bin/python
-make local-test PYTHON=.venv/bin/python
-make local-demo PYTHON=.venv/bin/python
-PYTHONPATH=. .venv/bin/python scripts/collect_evidence.py
-make local-down PYTHON=.venv/bin/python
-```
-
-O banco local utiliza somente um socket Unix privado em `runtime/local/`; `listen_addresses` fica vazio. A API escuta em `127.0.0.1:8001`. Usuário não privilegiado administra apenas esse diretório e processos. Em ambiente com sandbox, iniciar serviços e acessá-los pode exigir autorização do executor. O script não altera as permissões do Docker.
-
-`local-up` pode ser repetido sem duplicar dados. `local-down` encerra somente o servidor da API identificado pelo projeto e o cluster local; preserva os dados e segredos. Os pacotes binários são fixados no script, e suas origens/hashes estão em `evidencias/parcial2/postgresql-packages.json`.
-
-## Contratos da API
-
-| Operação | Acesso / comportamento |
-|---|---|
-| `GET /health/live` | Público; processo ativo. |
-| `GET /health/ready` | Público; conexão com o banco, 503 se indisponível. |
-| `GET /api/v1/atos` | Papel `consulta`; filtros `tipo` e `serventia_id`. |
-| `GET /api/v1/atos/{ato_id}` | Papel `consulta`; inclui participantes e nomes fictícios. |
-| `GET /api/v1/atos/{ato_id}/eventos` | Papel `consulta`; eventos do ato. |
-| `GET /api/v1/busca` | Papel `consulta`; `termo` e `modo=exata`. |
-| `GET /docs` e `/openapi.json` | Documentação dos contratos disponíveis, sem dados do domínio. |
-
-Listas usam `items`, `limit` e `offset`. Padrão 20 itens, máximo 50; offset não negativo; `offset + limit > 1000` retorna 422. Ordenação por identificador. A igualdade usa NFKD, remoção de acentos, `casefold` e padronização de espaços. O termo deve ter três a 120 caracteres após normalização. Homônimos permanecem distintos; pontuação e busca aproximada não estão disponíveis.
-
-Ausência de credencial, token inválido ou esquema inadequado retorna 401; token do papel `auditoria` não concede consulta e retorna 403; ato inexistente retorna 404; entrada inválida e `modo=aproximada` retornam 422; falhas do banco retornam 503. Erros são minimizados e incluem `request_id`, também enviado em `X-Request-ID`. Não se divulga SQL, token ou entrada rejeitada. Uvicorn roda com `--no-access-log`, e não registra URLs/termos de consulta.
-
-O papel `auditoria` existe para demonstrar a separação de acesso; a rota de auditoria ainda não foi implementada. A janela de paginação não impede toda enumeração, e o limite de frequência de 60 consultas/minuto continua previsto. O laboratório não protege contra o administrador do host e não oferece garantias de produção.
-
-## Testes e evidências
-
-Os testes de integração exigem PostgreSQL 17 e um banco **dedicado**, com nome terminado em `_test`. A fixture aplica migrações e limpa apenas as tabelas de domínio desse banco. Nunca use um banco com dados que devam ser preservados.
-
-O comando `local-test` configura esse banco e registra resultados em `pytest.txt` e `pytest.xml`. Para um PostgreSQL externo, defina `TEST_DATABASE_URL` por configuração local protegida e execute `.venv/bin/python -m pytest -q`. Sem essa variável, os testes de integração são marcados como pulados; isso não constitui aprovação integrada.
-
-A suíte cobre dados e normalização, saúde, autenticação por rota, papéis, filtros, paginação, homônimos, entradas adversariais, referências/cronologia e idempotência. O caso 503 injeta uma falha controlada na conexão SQLAlchemy e verifica recuperação, sem desligar fisicamente o banco. O cliente de demonstração faz 12 requisições HTTP contra a API real. Os testes passaram com um aviso de depreciação do adaptador TestClient/HTTPX, sem falha de execução.
-
-Três gerações equivalentes verificam o hash do domínio; **não são três ciclos de reset**. Recall@5, MRR@20 e benchmark p50/p95/recursos ainda não foram medidos. A metodologia futura está documentada e preserva conjuntos separados de ajuste e avaliação.
-
-Para compilar o relatório:
-
-```bash
 make report
 ```
+
+Docker Compose mantém dois serviços (Python 3.12 / PostgreSQL 17.11), volumes/redes por projeto, banco sem porta publicada e API somente em loopback. **Não foi validado nesta entrega por falta de permissão no daemon**. Não execute simultaneamente API nativa e Compose na mesma porta. Redis, Collector, interface gráfica e federação não são necessários ao núcleo.
+
+O relatório utiliza o novo template em `Relatorio/main.tex`, bibliografia `ref.bib` e PDF `main.pdf`. Requer LaTeX, `latexmk` e Biber. Toda a pasta `Relatorio/` continua ignorada pelo Git conforme solicitado anteriormente; mantenha cópia dos artefatos ao distribuir a entrega. O limite antigo de três páginas não se aplica ao novo template integral.

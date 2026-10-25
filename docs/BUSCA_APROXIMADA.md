@@ -1,6 +1,6 @@
-# Busca aproximada — especificação do próximo incremento
+# Busca aproximada — contrato e protocolo de avaliação
 
-**Estado na Entrega Parcial 2:** especificada, sem implementação e sem métricas medidas. A API atual aceita somente `modo=exata`; `modo=aproximada` retorna 422.
+**Evolução:** na Parcial 2 a modalidade estava apenas especificada e retornava 422. Na Parcial 3 está implementada, com resultados reais em `evidencias/parcial3/`. O texto abaixo preserva os critérios experimentais definidos previamente; seus verbos de planejamento descrevem esse protocolo. O padrão de desenvolvimento permanece 0,30; o ajuste escolheu 0,55 para a avaliação congelada.
 
 ## Contrato e normalização
 
@@ -41,4 +41,4 @@ Serão reportados os tamanhos e resultados de cada estrato. Retirada de acentos 
 
 ## Testes previstos para implementar a modalidade
 
-Validar normalização comum; limites de entrada; filtro e fronteira do limiar; configuração transacional sem vazamento entre conexões; ordenação e desempate; paginação; ausência de duplicação por participação em vários atos; homônimos; negativos; métricas calculadas a partir de posições conhecidas; e congelamento dos conjuntos. Esses testes ainda não foram executados na parcial 2.
+Validar normalização comum; limites de entrada; filtro e fronteira do limiar; configuração transacional sem vazamento entre conexões; ordenação e desempate; paginação; ausência de duplicação por participação em vários atos; homônimos; negativos; métricas calculadas a partir de posições conhecidas; e congelamento dos conjuntos. Esses testes não tinham sido executados na Parcial 2; a Parcial 3 acrescenta testes PostgreSQL e avaliação reservada. As métricas do novo incremento estão documentadas nas evidências, sem alteração retroativa dos resultados anteriores.
