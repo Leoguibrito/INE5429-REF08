@@ -1,81 +1,113 @@
-# Mini-CIC — REF08 / Entrega Parcial 3
+# Mini-CIC — REF08 / População familiar
 
-Laboratório acadêmico INE5448/UFSC com **dados exclusivamente sintéticos**. API FastAPI e PostgreSQL 17 integram consultas de atos/eventos, busca exata e aproximada, autenticação Bearer por hash, papéis, auditoria, limite por ator, reset de instâncias e observabilidade local.
+Laboratório acadêmico INE5448/UFSC com dados inteiramente sintéticos. Implementa API FastAPI e PostgreSQL 17 integram consultas de atos/eventos, busca exata e aproximada, autenticação Bearer por hash, papéis, auditoria, limite por ator, reset de instâncias e observabilidade local.
 
-## Executar no Linux
+## Extensões de busca e avaliação
 
-Referência validada: Linux x86-64 / Ubuntu 22.04, Python 3.10 e PostgreSQL 17.11. As dependências Python ficam na `.venv`; os pacotes oficiais PostgreSQL são verificados por SHA-256 e extraídos em `.deps/`, sem instalação global. O PostgreSQL usa somente socket Unix em diretório privado.
+A busca agora aceita `campo_nome=atual|nascimento|todos`, em modo exato ou aproximado. O padrão mantém o contrato anterior. Nos modos novos, `correspondencias` informa qual nome correspondeu, preservando o nome atual e o identificador da pessoa; deduplicação ocorre antes da paginação.
+
+O protocolo `make extensions PYTHON=.venv/bin/python` prepara 160 positivos adversos, 60 negativas plausíveis, diagnósticos offline por consulta e o benchmark completo de dez mil pessoas familiares, além de testar nomes de nascimento no Linux e no Compose. Os resultados ficam em coleção independente, sem alterar as evidências anteriores. [Contrato, metodologia e comandos](docs/EXTENSOES_BUSCA.md). A coleta de 22/11/2026 aprovou 197 testes e 1.950 respostas HTTP 200 no benchmark. O conjunto adverso recuperou 109/160 alvos no top-5; são consultas diferentes da avaliação familiar anterior de 100/100. Gráficos e diagnósticos acompanham as evidências.
+
+## População familiar: novas instâncias
+
+Novas instâncias usam **`familiar-v2`**: três gerações, sobrenomes herdados, filiação biológica/adotiva, casamento, união estável e mortalidade com a tábua IBGE 2024 versionada. A geração é procedural; não há treinamento de IA. Instâncias existentes mantêm seu perfil. O perfil **`legado-v1`** reproduz os resultados históricos.
+
+```bash
+# Depois da preparação da .venv e do PostgreSQL descrita abaixo:
+make local-up PYTHON=.venv/bin/python INSTANCIA=minhafamilia PORTA=8031 LIMIAR=0.55
+# Ou Docker Compose, em outra porta/instância:
+make up PYTHON=.venv/bin/python EQUIPE=minhafamiliadocker PORTA=8034
+# Reproduzir o perfil anterior em uma NOVA instância:
+make local-up PYTHON=.venv/bin/python INSTANCIA=meulegado PORTA=8032 PERFIL=legado-v1
+```
+
+Os parâmetros opcionais `TAMANHO=1000|10000`, `PERFIL`, `SEMENTE`, `REFERENCIA=2026-01-01` e `REGRAS=arquivo.json` são persistidos. Omiti-los reutiliza a configuração registrada. Mudá-los exige uma nova instância ou `local-reset`/`reset` com `CONFIRMAR=<nome>`. O reset apaga e recria somente o domínio e a auditoria da instância confirmada; exporta antes seus registros operacionais. Credenciais permanecem locais.
+
+A genealogia está em `GET /api/v1/pessoas/{pessoa_id}/familia`, com papel `consulta`, auditoria obrigatória e limite compartilhado. Retorna a pessoa e ancestrais até os avós, vínculos tipados e nomes atual/de nascimento. Exemplo completo, regras, fonte demográfica e avaliação: [docs/POPULACAO_FAMILIAR.md](docs/POPULACAO_FAMILIAR.md).
+
+## Parcial 4: reproduzir a avaliação histórica (`legado-v1`)
+
+O núcleo foi consolidado com identificação de instância, prontidão que verifica estrutura/permissões e reinício quando código, configuração ou autenticação mudam. O algoritmo de busca e o normalizador continuam os mesmos. O perfil consolidado usa **limiar 0,55**; o padrão de desenvolvimento genérico permanece **0,30**.
+
+Referência: Linux x86-64 / Ubuntu 22.04, Python 3.10, PostgreSQL 17.11. Dependências isoladas na `.venv`; pacotes PostgreSQL extraídos em `.deps/` com verificação SHA-256, sem instalação global. São necessários `dpkg-deb` e as bibliotecas do sistema exigidas pelos pacotes.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
 .venv/bin/python scripts/local_runtime.py prepare
-make local-up PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
-make local-demo PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
-make local-test PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
+make unit PYTHON=.venv/bin/python
+make partial4 PYTHON=.venv/bin/python
 ```
 
-API em `http://127.0.0.1:8001`, documentação interativa em `/docs`. O cliente de demonstração lê os tokens locais sem imprimi-los e salva respostas sanitizadas em `evidencias/parcial3/demo.json`. `/docs` exige informar a credencial para consultar rotas protegidas; evite expor tokens durante uma apresentação.
+Reserve **8011–8014**. O protocolo usa somente `p4a`, `p4b`, `p4eval` e `p4falha`; não opera sobre as instâncias das entregas anteriores. Executa migração/carga, testes PostgreSQL, parada real do banco, revogação/restauração de INSERT na auditoria, teste real da janela de 60 s, avaliação da busca, três rodadas de carga e três resets de A com B atendendo. Reconstrói somente a instância nomeada `p4a`, confirmando explicitamente seu nome. Auditoria e telemetria são arquivadas antes dos resets. A limpeza encerra os serviços do laboratório inclusive em falhas; as permissões temporariamente revogadas são restauradas.
+
+Cada execução leva aproximadamente **nove minutos**, mais a preparação, e cria `evidencias/parcial4/<id>/`. Não sobrescreve diretórios preenchidos. `run.json` informa estado e etapas; apenas `status=complete` indica coleta concluída. `acceptance.json` distingue execução funcional e metas experimentais: não se deve interpretar a mera existência dos arquivos como aprovação.
 
 ```bash
-# Outra instância com banco, credenciais e processos próprios:
-make local-up PYTHON=.venv/bin/python INSTANCIA=b PORTA=8002
-# Destrutivo somente para A: exporta auditoria/telemetria e reconstrói o domínio.
-make local-reset PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001 CONFIRMAR=a
-# Encerra somente a instância nomeada, preservando os dados:
-make local-down PYTHON=.venv/bin/python INSTANCIA=b PORTA=8002
-make local-down PYTHON=.venv/bin/python INSTANCIA=a PORTA=8001
+# Identificar explicitamente uma nova execução:
+make partial4 PYTHON=.venv/bin/python RUN_ARGS="--run-id minha-execucao"
+# Retomar apenas etapas pendentes, com o MESMO código/configuração:
+make partial4 PYTHON=.venv/bin/python RUN_ARGS="--resume minha-execucao"
+# Outro conjunto de instâncias/portas para execução independente:
+make partial4 PYTHON=.venv/bin/python RUN_ARGS="--prefix p4x --port-base 8021"
 ```
 
-O padrão nativo anterior `INSTANCIA=local` continua disponível. Não execute duas instâncias na mesma porta. A porta é persistida na configuração da instância; reutilize o mesmo valor. Se já existirem credenciais Compose, o transporte nativo utiliza socket privado sem sobrescrever essas credenciais. A inicialização idempotente rejeita uma população diferente: use reset explicitamente para mudar o perfil.
+A retomada recusa alterações de código/configuração e execuções já concluídas. Uma trava impede dois protocolos simultâneos no mesmo checkout. Não encerre o terminal durante o protocolo; se ele for interrompido, confira `cleanup.json` e as etapas em `run.json`. A coleta inclui resultados JSON/CSV, logs minimizados, versões, hashes e comandos sanitizados. Nenhuma senha ou token deve ser copiado para o repositório. Detalhes e limites: [docs/PARCIAL4.md](docs/PARCIAL4.md).
 
-## Dados e busca
+## Demonstração manual
 
-Semente 42, Faker `pt_BR`, referência temporal `2026-01-01`. Perfil padrão: mil pessoas, dez serventias, 1.200 atos, 1.300 participações e 1.200 eventos. `TAMANHO=10000` seleciona dez mil pessoas, 12 mil atos, 13 mil participações e 12 mil eventos. Identificadores começam com `SYN-`; não há CPF, documento oficial, contato ou endereço. O gerador não representa uma população real.
+O protocolo encerra as instâncias ao terminar. Para apresentar a API:
 
-A carga valida relacionamentos e cronologia. Seu hash canônico inclui somente o domínio, em JSON UTF-8 ordenado. Repetir a mesma carga não duplica dados; conteúdo divergente é rejeitado. O reset trunca e recarrega em uma transação. Auditoria e telemetria são arquivadas antes do reset.
+```bash
+make local-up PYTHON=.venv/bin/python INSTANCIA=p4a PORTA=8011 LIMIAR=0.55
+make local-demo PYTHON=.venv/bin/python INSTANCIA=p4a PORTA=8011 EVIDENCIAS=runtime/demo4
+make local-down PYTHON=.venv/bin/python INSTANCIA=p4a PORTA=8011
+```
 
-Busca exata: igualdade do nome após NFKD, remoção de acentos, `casefold` e padronização de espaços. Nomes originais e pessoas homônimas são preservados.
+Abra `http://127.0.0.1:8011/docs`. O cliente HTTPX lê as credenciais locais sem imprimi-las e demonstra atos, eventos, buscas, auditoria e recusas. O Swagger exige informar o token para rotas protegidas; não o exponha na apresentação. Confirme `X-MiniCIC-Instance: p4a` nas respostas. A API publica somente loopback, e o PostgreSQL usa socket Unix privado sem listener TCP.
 
-Busca aproximada: `pg_trgm`, GIN para candidatos, `similarity()` para pontuação; desempate por identificador. Limiar configurado por transação, inclusivo, sem arredondamento. Padrão **0,30**; o experimento selecionou **0,55** no desenvolvimento. `LIMIAR=0.55` aplica a configuração ao iniciar a instância. O cliente HTTP não escolhe o limiar. Similaridade textual **não é probabilidade de identidade**. Especificação e protocolo: [docs/BUSCA_APROXIMADA.md](docs/BUSCA_APROXIMADA.md).
+Para executar somente a suíte integrada:
 
-## Interfaces e controles
+```bash
+make local-test PYTHON=.venv/bin/python INSTANCIA=p4a PORTA=8011 EVIDENCIAS=runtime/testes4
+```
+
+O teste usa banco dedicado terminado em `_test`. Nunca forneça um banco de produção. A porta é persistida por instância; reutilize o valor registrado. O comando recusa porta ocupada por outro processo. O nome nativo padrão anterior `local` continua disponível.
+
+## Dados, contratos e segurança
+
+A população usa Faker `pt_BR`, semente 42 e referência `2026-01-01`. No novo perfil `familiar-v2`, mil pessoas geram 1.727 atos, 1.206 filiações e 1.730 eventos; dez mil geram 17.191 atos, 12.050 filiações e 17.216 eventos. No perfil histórico `legado-v1`, são 1.200/12.000 atos e 1.200/12.000 eventos, respectivamente. Há dez serventias fictícias. Identificadores começam com `SYN-`; não há CPF, documento oficial, contato ou endereço. Coerência familiar não implica representatividade demográfica.
+
+A carga valida vínculos e cronologia. Repetições iguais não duplicam dados; divergências são rejeitadas. O hash canônico ordena o domínio em JSON UTF-8 e exclui credenciais, auditoria e horários operacionais.
 
 | Operação | Acesso / comportamento |
 |---|---|
-| `GET /health/live` | Público; processo ativo |
-| `GET /health/ready` | Público; disponibilidade do banco |
-| `GET /api/v1/atos` | `consulta`; filtros `tipo` e `serventia_id` |
+| `GET /health/live` | Público; processo ativo, inclusive com banco parado |
+| `GET /health/ready` | Público; banco, colunas, extensão e permissões de leitura/auditoria; 503 em falha |
+| `GET /api/v1/atos` | `consulta`; filtros `tipo` (inclui `uniao_estavel`) e `serventia_id` |
 | `GET /api/v1/atos/{ato_id}` | `consulta`; detalhe e participações |
-| `GET /api/v1/atos/{ato_id}/eventos` | `consulta`; eventos do ato |
-| `GET /api/v1/busca?termo=...&modo=exata` | `consulta`; lista de pessoas e seus atos |
-| `GET /api/v1/busca?termo=...&modo=aproximada` | `consulta`; acrescenta `similaridade` |
+| `GET /api/v1/atos/{ato_id}/eventos` | `consulta`; eventos |
+| `GET /api/v1/busca` | `consulta`; `modo=exata` ou `aproximada`, parâmetro `termo` |
+| `GET /api/v1/pessoas/{pessoa_id}/familia` | `consulta`; genealogia de profundidade fixa 2, até 21 pessoas |
 | `GET /api/v1/auditoria` | Somente `auditoria`; registros operacionais |
 
-Há sete operações OpenAPI; as duas modalidades de busca compartilham uma operação. Paginação: `limit=20`, máximo 50, `offset>=0`, `offset+limit<=1000`. Termo normalizado: 3 a 120 caracteres. Respostas de erro omitem conteúdo interno: 401, 403, 404, 422, 429 e 503, com `X-Request-ID`.
+São oito operações OpenAPI; as modalidades de busca compartilham uma operação. Paginação: padrão 20, máximo 50, `offset>=0` e `offset+limit<=1000`. Termo normalizado: 3–120 caracteres. Busca exata aplica NFKD, remoção de acentos, caixa e espaços. Aproximada usa GIN para candidatos e `similarity()` do `pg_trgm`, com limiar inclusivo por transação, ordem por score/ID e paginação posterior. A resposta exata mantém o contrato; a aproximada acrescenta `similaridade`. Homônimos ficam separados. Pontuação textual não é probabilidade de identidade. [Especificação da busca](docs/BUSCA_APROXIMADA.md).
 
-Tokens opacos aleatórios são armazenados em `.secrets/<instancia>/credentials.json`; a API lê apenas hashes em `auth.json`. Arquivos são 0600 e diretório 0700; não os versione nem imprima. Instâncias novas incluem dez atores adicionais de consulta para o ensaio de carga. Configurações anteriores são reutilizadas sem rotação automática.
+Tokens opacos aleatórios são armazenados em `.secrets/<instancia>/credentials.json`; a API lê hashes em `auth.json`. Diretório 0700 e arquivos 0600. Instâncias novas possuem dez atores adicionais de consulta para o ensaio. Código/configuração ou conteúdo do arquivo de autenticação alterado provocam reinício da API nomeada no próximo `local-up`; não há serviço de rotação centralizado.
 
-Depois da autenticação, cada ator pode fazer até **60 requisições em janela móvel de 60 segundos**, compartilhadas entre rotas protegidas. A 61ª retorna 429 e `Retry-After`. Credenciais desconhecidas não ocupam memória no limitador. Recusas de papel contam no limite do ator válido. O limitador é local a **um processo**; reiniciar limpa a janela.
+Cada ator válido pode fazer até 60 requisições em janela móvel de 60 s, compartilhada entre rotas protegidas. Excesso retorna 429 com `Retry-After`. Recusas por papel contam na janela do ator; credenciais desconhecidas não criam estado. A API executa um único processo; reiniciar apaga os contadores. Erros 401/403/404/422/429/503 trazem somente código e identificador de requisição, com `X-Request-ID` e identificação da instância.
 
-Auditoria registra horário UTC, ator/ desconhecido, rota padronizada, status, duração antes da persistência e IDs de requisição/trace. Não armazena tokens, termos, SQL ou conteúdo do domínio. Também audita recusas e leitura da auditoria; o registro da própria leitura é persistido após preparar sua listagem. Falha em persistir impede liberar dados e retorna 503. O papel `auditoria` não concede acesso ao domínio. A conta do banco da API tem SELECT no domínio e SELECT/INSERT em auditoria, sem UPDATE/DELETE. O administrador local continua capaz de alterar os dados.
+Auditoria registra UTC, ator/desconhecido, operação padronizada, status, duração e IDs de requisição/trace. Não inclui tokens, termos, SQL ou dados do domínio. É persistida antes de liberar a resposta com dados; se falhar, retorna 503. O acesso à auditoria também é auditado, depois de preparar a listagem. A conta da API permite SELECT no domínio e SELECT/INSERT em auditoria, sem UPDATE/DELETE. O administrador local permanece confiável e capaz de alterar registros.
 
-OpenTelemetry SDK exporta JSONL local em `runtime/<instancia>/telemetry/`: HTTP, operações de banco sem SQL e métricas de contagem/duração. Amostragem 100%, fila de 2.048 spans, exportação em lote e métricas a cada cinco segundos, arquivos rotativos de 8 MB com três backups. Ao encerrar, `export-status.json` informa falhas e descartes da fila. Telemetria não bloqueia consultas; exportação incompleta invalida a medição afetada. Históricos de instâncias e arquivos de evidência exigem limpeza/retencão pelo operador.
+OpenTelemetry exporta JSONL em `runtime/<instancia>/telemetry/`, com amostragem 100%, fila de 2.048 spans, lotes e métricas a cada 5 s. Arquivos rotativos: 8 MB e três backups. `export-status.json` informa falhas/descartes ao encerrar. Telemetria não bloqueia consultas; uma exportação incompleta invalida a medição afetada. Retenção dos históricos arquivados exige ação do operador.
 
-## Reproduzir a avaliação completa
+## Metodologia e limitações
 
-```bash
-.venv/bin/python scripts/experiments.py
-.venv/bin/python scripts/verify_partial3.py
-```
+O protocolo mantém o limiar 0,55 e não refaz o ajuste da Parcial 3. Os conjuntos antigos são regressão. O novo conjunto tem semente 404, cem positivos, vinte por estrato e alvos excluídos dos conjuntos anteriores. Arquivos e configuração são congelados antes da avaliação. Negativas ficam fora dos denominadores de Recall@5 e MRR@20. Alterações motivadas pelos resultados reservados exigem outro conjunto identificado.
 
-Reserve portas 8001 (A), 8002 (B) e 8003 (avaliação). **O protocolo reconstrói A três vezes**, confirmando seu nome explicitamente; exporta seu histórico antes de cada reset e verifica que B permaneceu inalterada. A população de avaliação deve ser a mesma do manifesto; se já houver outro perfil nessa instância, faça reset explicitamente antes de iniciar o protocolo.
+A carga usa 5 req/s, dez credenciais, 30 s de aquecimento e três rodadas de 120 s. Metade das buscas é exata, com cem nomes distintos; a outra metade usa suas perturbações. A mudança em relação ao nome exato fixo da Parcial 3 impede atribuir diferenças de latência exclusivamente ao código. HTTP é referência para p50/p95; contadores OpenTelemetry cumulativos são analisados por diferenças. CPU/PSS/RSS são coletados por processo, sem imputar zero a medidas ausentes.
 
-O protocolo prepara 100 consultas de desenvolvimento e 100 reservadas, com alvos distintos, vinte por estrato, mais vinte negativas. Ajusta a grade de limiares de 0,05 a 1,00 somente no desenvolvimento e grava o congelamento antes de medir o conjunto reservado. O limiar não é alterado em resposta ao resultado reservado. Repita o ensaio com as mesmas entradas; mudanças motivadas pelos resultados requerem um novo conjunto reservado identificado.
-
-O benchmark leva aproximadamente sete minutos: aquecimento de 30 segundos, três rodadas de 120 segundos, cinco requisições/s, dez credenciais e metade de cada modalidade. Exatas usam os homônimos fixos de demonstração; aproximadas usam a sequência reservada. Coleta latências HTTP e recursos API/PostgreSQL a cada segundo. PSS é agregado; RSS fica por processo para evitar dupla contagem de memória compartilhada. Exporta contagens, falhas, latências e traces com telemetria ativa. Contadores SDK cumulativos são comparados por diferenças e suas fronteiras de cinco segundos não substituem contagens HTTP exatas.
-
-Os testes de integração requerem um banco PostgreSQL dedicado terminado em `_test`. `local-test` prepara esse banco; não use URL de produção. Falhas do banco e da auditoria são injetadas em testes específicos. O resumo de evidências registra versões, hashes, testes e limitações. [evidencias/parcial3/README.md](evidencias/parcial3/README.md) relaciona os resultados. As evidências da Parcial 2 permanecem preservadas e não são reescritas pelos novos comandos.
+As metas são locais e experimentais. Dados e perturbações artificiais, tamanho da amostra, homônimos e transposições limitam conclusões. Não há resolução de identidade, proteção contra administrador, limitador distribuído ou comprovação de conformidade jurídica. Redis, interface gráfica, Collector, federação e integração com outra PoC não foram incluídos.
 
 ## Docker e relatório
 
@@ -86,6 +118,11 @@ make down EQUIPE=a
 make report
 ```
 
-Docker Compose mantém dois serviços (Python 3.12 / PostgreSQL 17.11), volumes/redes por projeto, banco sem porta publicada e API somente em loopback. **Não foi validado nesta entrega por falta de permissão no daemon**. Não execute simultaneamente API nativa e Compose na mesma porta. Redis, Collector, interface gráfica e federação não são necessários ao núcleo.
+Compose mantém dois serviços, API em loopback e banco sem porta publicada; o transporte de credenciais é selecionado sem reescrever arquivos nativos. Autenticação e arquivos operacionais usam volumes nomeados, evitando a diferença de UID dos bind mounts do Docker Desktop. Um contêiner temporário prepara esses volumes; a API permanente executa sem root. Os arquivos operacionais são copiados para `runtime/<equipe>/` após a inicialização e antes do encerramento. `down` preserva os volumes.
+
+**Execução com Docker validada em 17/11/2026:** PostgreSQL 17.11, perfil de mil pessoas, limiar 0,55, 14 casos HTTP aprovados, carga idempotente e recuperação após parada real do banco sem reinício da API. As métricas de qualidade e desempenho da Parcial 4 continuam sendo do Linux nativo. [Comandos e correções para Docker Desktop](docs/DOCKER_WORKSHOP.md). Evidências independentes em `evidencias/docker-workshop/20261117T141013Z/`. Não execute APIs nativas e Compose na mesma porta.
+
+`experiments.py`, `verify_partial3.py` e `collect_evidence.py` são executores históricos com destinos antigos; não são necessários para a Parcial 4. Não os execute para atualizar a entrega atual. O protocolo novo cria seu próprio inventário de preservação e não exige atualizar manualmente arquivos de entregas anteriores.
 
 O relatório utiliza o novo template em `Relatorio/main.tex`, bibliografia `ref.bib` e PDF `main.pdf`. Requer LaTeX, `latexmk` e Biber. Toda a pasta `Relatorio/` continua ignorada pelo Git conforme solicitado anteriormente; mantenha cópia dos artefatos ao distribuir a entrega. O limite antigo de três páginas não se aplica ao novo template integral.
+
