@@ -16,6 +16,7 @@ from sqlalchemy import create_engine, text
 from sqlalchemy import MetaData, select
 from bootstrap import ROOT, read_env
 from minicic.data import DATE_FIELDS, TABLE_COLUMNS, build_manifest, canonical_hash, generate_dataset
+from minicic.legacy_data import generate_dataset
 
 BASELINES = {
     "PLANO_IMPLEMENTACAO_REF08.md": "f2102271a961ef7f639f2866cda8f743d6953d20d1f73559f6e13e54ec76e80e",

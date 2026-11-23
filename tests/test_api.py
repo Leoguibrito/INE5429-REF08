@@ -7,6 +7,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import OperationalError
 
 from minicic.data import generate_dataset, load_dataset
+from minicic.legacy_data import generate_dataset
 
 
 pytestmark = pytest.mark.integration

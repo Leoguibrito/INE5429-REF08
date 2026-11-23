@@ -1,355 +1,134 @@
-"""Reproducible, exclusively synthetic domain data and transactional loading.
-
-The canonical representation contains domain data only. Execution timestamps,
-credentials and audit records are deliberately not part of this format.
-"""
-
+"""Versioned synthetic populations and transactional PostgreSQL loading."""
 from __future__ import annotations
-
 import argparse
-from collections import Counter, defaultdict
-from datetime import date, timedelta
+from collections import Counter
+from contextlib import nullcontext
+from datetime import date
 import hashlib
 from importlib.metadata import version
 import json
 import os
 from pathlib import Path
 import platform
-import re
-import sys
 from typing import Any
-
-from faker import Faker
-
+from minicic import legacy_data
+from minicic.family import (TABLE_COLUMNS as FAMILY_COLUMNS, TABLE_KEYS as FAMILY_KEYS,
+                            DATE_FIELDS, canonical_family, generate_family, validate_family,
+                            rules_from, population_statistics)
+from minicic.demography import source_manifest
 from minicic.normalization import normalize_name
 
-GENERATOR_VERSION = "1.0.0"
-DEFAULT_REFERENCE_DATE = date(2026, 1, 1)
-TABLE_COLUMNS = {
-    "pessoas": {"id", "nome", "nome_normalizado", "data_nascimento"},
-    "serventias": {"id", "nome"},
-    "atos": {"id", "tipo", "data_registro", "serventia_id"},
-    "participacoes": {"ato_id", "pessoa_id", "papel"},
-    "eventos": {"id", "ato_id", "tipo", "data_evento", "descricao"},
-}
-TABLE_KEYS = {
-    name: ("ato_id", "pessoa_id") if name == "participacoes" else ("id",)
-    for name in TABLE_COLUMNS
-}
-DATE_FIELDS = {"data_nascimento", "data_registro", "data_evento"}
-INSERT_ORDER = ("serventias", "pessoas", "atos", "participacoes", "eventos")
-Dataset = dict[str, list[dict[str, Any]]]
+DEFAULT_REFERENCE_DATE=legacy_data.DEFAULT_REFERENCE_DATE
+GENERATOR_VERSION='2.0.0'
+PROFILES=('legado-v1','familiar-v2')
+# Historical executors explicitly project these original columns.
+TABLE_COLUMNS=legacy_data.TABLE_COLUMNS
+TABLE_KEYS=legacy_data.TABLE_KEYS
+INSERT_ORDER=(*legacy_data.INSERT_ORDER,'filiacoes')
+Dataset=dict[str,list[dict[str,Any]]]
 
 
-def _check_parameters(size: int, seed: int, reference_date: date) -> None:
-    if type(size) is not int or size < 1:
-        raise ValueError("size deve ser um inteiro positivo")
-    if type(seed) is not int:
-        raise ValueError("seed deve ser um inteiro")
-    if type(reference_date) is not date or reference_date.year < 77:
-        raise ValueError("reference_date deve ser uma data com ano igual ou posterior a 77")
+def profile_of(dataset):
+    return 'familiar-v2' if 'filiacoes' in dataset else 'legado-v1'
 
 
-def _canonical_dataset(dataset: Dataset) -> Dataset:
-    return {
-        table: sorted(
-            (dict(row) for row in dataset[table]),
-            key=lambda row: tuple(row[key] for key in TABLE_KEYS[table]),
-        )
-        for table in sorted(TABLE_COLUMNS)
-    }
+def generate_dataset(size=1000,seed=42,reference_date=DEFAULT_REFERENCE_DATE,*,profile='familiar-v2',rules=None):
+    if profile=='legado-v1':
+        if rules:raise ValueError('Regras familiares não se aplicam ao legado.')
+        return legacy_data.generate_dataset(size,seed,reference_date)
+    if profile!='familiar-v2':raise ValueError('Perfil desconhecido.')
+    return generate_family(size,seed,reference_date,rules)
 
 
-def generate_dataset(
-    size: int = 1000,
-    seed: int = 42,
-    reference_date: date = DEFAULT_REFERENCE_DATE,
-) -> Dataset:
-    """Generate a stable population; dates never depend on the system clock.
-
-    Every person has a birth act. There are floor(size/10) marriages between
-    distinct people and the same number of deaths, all later than marriages.
-    The reference year anchors the chronology (1950..2000, 2018 and 2024 for
-    the default reference date). No identifiers or contacts from real sources
-    are imported, and Faker only supplies fictitious names.
-    """
-    _check_parameters(size, seed, reference_date)
-    fake = Faker("pt_BR")
-    fake.seed_instance(seed)
-    dataset: Dataset = {table: [] for table in TABLE_COLUMNS}
-    serventia_count = min(10, size)
-    for index in range(1, serventia_count + 1):
-        dataset["serventias"].append({
-            "id": f"SYN-SERVENTIA-{index:06d}",
-            "nome": f"Serventia Fictícia {index:02d}",
-        })
-
-    birth_start = date(reference_date.year - 76, 1, 1)
-    birth_end = date(reference_date.year - 26, 1, 1)
-    marriage_date = date(reference_date.year - 8, 1, 1)
-    death_date = date(reference_date.year - 2, 1, 1)
-    known_names = ("José da Silva", "José da Silva", "Ana Maria de Souza")
-    for index in range(1, size + 1):
-        name = known_names[index - 1] if index <= len(known_names) else fake.name()
-        birthday = birth_start + timedelta(days=fake.random.randint(0, (birth_end - birth_start).days))
-        dataset["pessoas"].append({
-            "id": f"SYN-PESSOA-{index:06d}",
-            "nome": name,
-            "nome_normalizado": normalize_name(name),
-            "data_nascimento": birthday.isoformat(),
-        })
-
-    def append_act(kind: str, day: str, participants: list[tuple[str, str]]) -> None:
-        index = len(dataset["atos"]) + 1
-        act_id = f"SYN-ATO-{index:06d}"
-        dataset["atos"].append({
-            "id": act_id,
-            "tipo": kind,
-            "data_registro": day,
-            "serventia_id": f"SYN-SERVENTIA-{(index - 1) % serventia_count + 1:06d}",
-        })
-        dataset["participacoes"].extend(
-            {"ato_id": act_id, "pessoa_id": person_id, "papel": role}
-            for person_id, role in participants
-        )
-        dataset["eventos"].append({
-            "id": f"SYN-EVENTO-{index:06d}",
-            "ato_id": act_id,
-            "tipo": "registro_criado",
-            "data_evento": day,
-            "descricao": f"Criação sintética de registro de {kind}.",
-        })
-
-    for person in dataset["pessoas"]:
-        append_act("nascimento", person["data_nascimento"], [(person["id"], "registrado")])
-    for index in range(size // 10):
-        participants = [(dataset["pessoas"][2 * index + offset]["id"], "conjuge") for offset in (0, 1)]
-        append_act("casamento", marriage_date.isoformat(), participants)
-    for person in dataset["pessoas"][:size // 10]:
-        append_act("obito", death_date.isoformat(), [(person["id"], "falecido")])
-
-    result = _canonical_dataset(dataset)
-    validate_dataset(result)
-    return result
+def validate_dataset(dataset,*,reference_date=DEFAULT_REFERENCE_DATE,rules=None):
+    if not isinstance(dataset,dict):raise ValueError('Base deve ser um objeto.')
+    if profile_of(dataset)=='legado-v1':return legacy_data.validate_dataset(dataset)
+    return validate_family(dataset,reference_date,rules)
 
 
-def _domain_date(value: Any) -> date:
-    if not isinstance(value, str):
-        raise ValueError("datas de domínio devem ser strings ISO YYYY-MM-DD")
-    try:
-        parsed = date.fromisoformat(value)
-    except ValueError as error:
-        raise ValueError("data de domínio inválida") from error
-    if parsed.isoformat() != value:
-        raise ValueError("data de domínio fora do formato canônico YYYY-MM-DD")
-    return parsed
+def canonical_hash(dataset,*,reference_date=DEFAULT_REFERENCE_DATE,rules=None):
+    validate_dataset(dataset,reference_date=reference_date,rules=rules)
+    if profile_of(dataset)=='legado-v1':return legacy_data.canonical_hash(dataset)
+    content=json.dumps(canonical_family(dataset),ensure_ascii=False,sort_keys=True,separators=(',',':'))
+    return hashlib.sha256(content.encode('utf-8')).hexdigest()
 
 
-def validate_dataset(dataset: Dataset) -> None:
-    """Reject malformed fields, broken references and inconsistent chronology."""
-    if not isinstance(dataset, dict) or set(dataset) != set(TABLE_COLUMNS):
-        raise ValueError("a base deve conter exatamente as cinco tabelas de domínio")
-    for table, columns in TABLE_COLUMNS.items():
-        if not isinstance(dataset[table], list):
-            raise ValueError(f"a tabela {table} deve ser uma lista")
-        seen = set()
-        for row in dataset[table]:
-            if not isinstance(row, dict) or set(row) != columns:
-                raise ValueError(f"campos inválidos na tabela {table}")
-            if any(not isinstance(value, str) or not value.strip() for value in row.values()):
-                raise ValueError(f"valores vazios ou tipos inválidos na tabela {table}")
-            key = tuple(row[field] for field in TABLE_KEYS[table])
-            if key in seen:
-                raise ValueError(f"identificador duplicado na tabela {table}")
-            seen.add(key)
-            for field in columns & DATE_FIELDS:
-                _domain_date(row[field])
-
-    prefixes = {"pessoas": "PESSOA", "serventias": "SERVENTIA", "atos": "ATO", "eventos": "EVENTO"}
-    for table, prefix in prefixes.items():
-        if any(not re.fullmatch(rf"SYN-{prefix}-[0-9]{{6,}}", row["id"]) for row in dataset[table]):
-            raise ValueError(f"identificador fora do domínio sintético na tabela {table}")
-    people = {row["id"]: row for row in dataset["pessoas"]}
-    offices = {row["id"] for row in dataset["serventias"]}
-    acts = {row["id"]: row for row in dataset["atos"]}
-    if not people or not offices:
-        raise ValueError("a base deve conter pessoas e serventias")
-    for person in people.values():
-        if person["nome_normalizado"] != normalize_name(person["nome"]):
-            raise ValueError("nome_normalizado não corresponde à normalização comum")
-
-    members = defaultdict(list)
-    for participation in dataset["participacoes"]:
-        if participation["ato_id"] not in acts or participation["pessoa_id"] not in people:
-            raise ValueError("participação referencia ato ou pessoa inexistente")
-        members[participation["ato_id"]].append(participation)
-    births: Counter[str] = Counter()
-    deaths: dict[str, date] = {}
-    marriages = []
-    roles = {"nascimento": (1, "registrado"), "casamento": (2, "conjuge"), "obito": (1, "falecido")}
-    for act_id, act in acts.items():
-        if act["tipo"] not in roles or act["serventia_id"] not in offices:
-            raise ValueError("tipo de ato inválido ou serventia inexistente")
-        expected_count, expected_role = roles[act["tipo"]]
-        participants = members[act_id]
-        if len(participants) != expected_count or any(p["papel"] != expected_role for p in participants):
-            raise ValueError("quantidade ou papel de participações incompatível com o ato")
-        act_day = _domain_date(act["data_registro"])
-        for participant in participants:
-            person_id = participant["pessoa_id"]
-            birthday = _domain_date(people[person_id]["data_nascimento"])
-            if act["tipo"] == "nascimento":
-                births[person_id] += 1
-                if act_day != birthday:
-                    raise ValueError("registro de nascimento diverge da data sintética de nascimento")
-            elif act_day <= birthday:
-                raise ValueError("casamento ou óbito deve ocorrer após o nascimento")
-            if act["tipo"] == "casamento":
-                marriages.append((person_id, act_day))
-                if (act_day.year, act_day.month, act_day.day) < (birthday.year + 18, birthday.month, birthday.day):
-                    raise ValueError("cônjuge deve ter ao menos 18 anos no perfil sintético")
-            elif act["tipo"] == "obito":
-                if person_id in deaths:
-                    raise ValueError("pessoa com mais de um registro de óbito")
-                deaths[person_id] = act_day
-    if any(births[person_id] != 1 for person_id in people):
-        raise ValueError("cada pessoa deve possuir exatamente um registro de nascimento")
-    if any(person_id in deaths and wedding >= deaths[person_id] for person_id, wedding in marriages):
-        raise ValueError("casamento deve ocorrer antes do óbito")
-
-    event_counts: Counter[str] = Counter()
-    for event in dataset["eventos"]:
-        if event["ato_id"] not in acts:
-            raise ValueError("evento referencia ato inexistente")
-        if event["tipo"] != "registro_criado":
-            raise ValueError("tipo de evento fora do vocabulário controlado")
-        if _domain_date(event["data_evento"]) != _domain_date(acts[event["ato_id"]]["data_registro"]):
-            raise ValueError("evento de criação deve coincidir com a data do registro")
-        event_counts[event["ato_id"]] += 1
-    if any(event_counts[act_id] != 1 for act_id in acts):
-        raise ValueError("cada ato deve possuir exatamente um evento de criação")
+def build_manifest(dataset,*,seed=42,reference_date=DEFAULT_REFERENCE_DATE,rules=None):
+    if profile_of(dataset)=='legado-v1':
+        return legacy_data.build_manifest(dataset,seed=seed,reference_date=reference_date)
+    from dataclasses import asdict
+    cfg=rules_from(rules)
+    digest=canonical_hash(dataset,reference_date=reference_date,rules=cfg)
+    stats=population_statistics(dataset);stats['generation_target_fractions']=list(cfg.generation_targets)
+    return {'generator_version':GENERATOR_VERSION,'profile':'familiar-v2','python_version':platform.python_version(),
+            'faker_version':version('Faker'),'locale':'pt_BR','seed':seed,'size':len(dataset['pessoas']),
+            'reference_date':reference_date.isoformat(),'rules':asdict(cfg),'demography':source_manifest(),
+            'counts':{name:len(rows) for name,rows in sorted(dataset.items())},
+            'act_counts':dict(sorted(Counter(row['tipo'] for row in dataset['atos']).items())),
+            'statistics':stats,'canonical_sha256':digest,
+            'canonical_format':'UTF-8 JSON; sorted tables, fields, keys; ISO dates; no operational data'}
 
 
-def canonical_hash(dataset: Dataset) -> str:
-    """SHA-256 of validated UTF-8 JSON, independent of row or dictionary order."""
-    validate_dataset(dataset)
-    content = json.dumps(_canonical_dataset(dataset), ensure_ascii=False, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(content.encode("utf-8")).hexdigest()
-
-
-def build_manifest(
-    dataset: Dataset,
-    *,
-    seed: int = 42,
-    reference_date: date = DEFAULT_REFERENCE_DATE,
-) -> dict[str, Any]:
-    """Record reproducibility inputs and versions, never operational secrets."""
-    _check_parameters(len(dataset.get("pessoas", [])), seed, reference_date)
-    digest = canonical_hash(dataset)
-    return {
-        "generator_version": GENERATOR_VERSION,
-        "python_version": platform.python_version(),
-        "faker_version": version("Faker"),
-        "locale": "pt_BR",
-        "seed": seed,
-        "size": len(dataset["pessoas"]),
-        "reference_date": reference_date.isoformat(),
-        "counts": {table: len(dataset[table]) for table in sorted(TABLE_COLUMNS)},
-        "act_counts": dict(sorted(Counter(row["tipo"] for row in dataset["atos"]).items())),
-        "canonical_sha256": digest,
-        "canonical_format": "UTF-8 JSON; sorted table/field keys and primary keys; ISO dates; no operational data",
-    }
-
-
-def load_dataset(engine: Any, dataset: Dataset) -> bool:
-    """Load into PostgreSQL atomically; return False only for identical content.
-
-    Existing partial or different domain data causes a ValueError, with no
-    mutation. A transaction-scoped table lock serializes concurrent loaders.
-    Migrations must already have created the five domain tables.
-    """
-    from sqlalchemy import MetaData, select, text
-
-    from contextlib import nullcontext
-    validate_dataset(dataset)
-    if engine.dialect.name != "postgresql":
-        raise ValueError("a carga requer PostgreSQL; não existe fallback SQLite")
-    expected_hash = canonical_hash(dataset)
-    with (engine.begin() if hasattr(engine, "connect") else nullcontext(engine)) as connection:
-        metadata = MetaData()
-        metadata.reflect(bind=connection, only=list(TABLE_COLUMNS))
-        connection.execute(text("LOCK TABLE pessoas, serventias, atos, participacoes, eventos IN SHARE ROW EXCLUSIVE MODE"))
-        existing: Dataset = {}
-        for name, columns in TABLE_COLUMNS.items():
-            table = metadata.tables[name]
-            rows = connection.execute(select(*(table.c[field] for field in sorted(columns)))).mappings().all()
-            existing[name] = [
-                {field: value.isoformat() if field in DATE_FIELDS and isinstance(value, date) else value for field, value in row.items()}
-                for row in rows
-            ]
+def load_dataset(engine,dataset,*,reference_date=DEFAULT_REFERENCE_DATE,rules=None):
+    from sqlalchemy import MetaData,select,text
+    validate_dataset(dataset,reference_date=reference_date,rules=rules)
+    if engine.dialect.name!='postgresql':raise ValueError('A carga requer PostgreSQL; não existe fallback SQLite.')
+    columns=FAMILY_COLUMNS if profile_of(dataset)=='familiar-v2' else TABLE_COLUMNS
+    expected=canonical_hash(dataset,reference_date=reference_date,rules=rules)
+    with (engine.begin() if hasattr(engine,'connect') else nullcontext(engine)) as conn:
+        meta=MetaData();meta.reflect(bind=conn,only=list(FAMILY_COLUMNS))
+        conn.execute(text('LOCK TABLE pessoas, serventias, atos, participacoes, eventos, filiacoes IN SHARE ROW EXCLUSIVE MODE'))
+        if 'filiacoes' not in dataset and conn.execute(text('SELECT EXISTS(SELECT 1 FROM filiacoes)')).scalar_one():
+            raise ValueError('Base familiar não pode ser carregada como legado.')
+        existing={}
+        for name,fields in columns.items():
+            table=meta.tables[name]
+            existing[name]=[{k:v.isoformat() if k in DATE_FIELDS and isinstance(v,date) else v for k,v in row.items()}
+                            for row in conn.execute(select(*(table.c[f] for f in sorted(fields)))).mappings()]
         if any(existing.values()):
-            try:
-                matches = canonical_hash(existing) == expected_hash
-            except ValueError as error:
-                raise ValueError("base existente incompleta ou inválida; carga cancelada") from error
-            if not matches:
-                raise ValueError("base existente diverge da população solicitada; carga cancelada")
+            try:matches=canonical_hash(existing,reference_date=reference_date,rules=rules)==expected
+            except ValueError as exc:raise ValueError('Base existente incompleta ou inválida; carga cancelada.') from exc
+            if not matches:raise ValueError('Base existente diverge da população solicitada; use nova instância ou reset confirmado.')
+            normalized=conn.execute(text('SELECT nome, nome_nascimento, nome_nascimento_normalizado FROM pessoas')).mappings()
+            if any(row['nome_nascimento_normalizado'] != normalize_name(row['nome_nascimento'] or row['nome']) for row in normalized):
+                raise ValueError('Índice derivado de nomes de nascimento diverge do domínio.')
             return False
         for name in INSERT_ORDER:
-            if dataset[name]:
-                rows = [
-                    {field: date.fromisoformat(value) if field in DATE_FIELDS else value for field, value in row.items()}
-                    for row in dataset[name]
-                ]
-                connection.execute(metadata.tables[name].insert(), rows)
+            if dataset.get(name):
+                rows=[{f:date.fromisoformat(v) if f in DATE_FIELDS else v for f,v in row.items()} for row in dataset[name]]
+                if name=='pessoas':
+                    for row in rows:row['nome_nascimento_normalizado']=normalize_name(row.get('nome_nascimento') or row['nome'])
+                conn.execute(meta.tables[name].insert(),rows)
     return True
 
 
-def _write_json(path: Path, content: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(content, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
-
-
-def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Gerar e carregar a população sintética do Mini-CIC.")
-    subparsers = parser.add_subparsers(dest="command", required=True)
-    generate = subparsers.add_parser("generate", help="gravar apenas o dataset JSON")
-    load = subparsers.add_parser("load", help="gerar, carregar via DATABASE_URL e gravar o manifesto")
-    for subparser in (generate, load):
-        subparser.add_argument("--size", type=int, default=1000)
-        subparser.add_argument("--seed", type=int, default=42)
-        subparser.add_argument("--reference-date", type=date.fromisoformat, default=DEFAULT_REFERENCE_DATE)
-    generate.add_argument("--output", type=Path, required=True)
-    load.add_argument("--manifest", type=Path, required=True, help="arquivo de saída do manifesto validado")
-    args = parser.parse_args(argv)
+def main(argv=None):
+    parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
+    for name in ['generate','load']:
+        p=sub.add_parser(name);p.add_argument('--size',type=int,default=1000);p.add_argument('--seed',type=int,default=42)
+        p.add_argument('--reference-date',type=date.fromisoformat,default=DEFAULT_REFERENCE_DATE)
+        p.add_argument('--profile',choices=PROFILES,default='familiar-v2');p.add_argument('--rules',type=Path)
+        p.add_argument('--manifest',type=Path,required=name=='load')
+        if name=='generate':p.add_argument('--output',type=Path,required=True)
+    args=parser.parse_args(argv)
     try:
-        dataset = generate_dataset(args.size, args.seed, args.reference_date)
-        if args.command == "generate":
-            _write_json(args.output, dataset)
-            print(json.dumps({"canonical_sha256": canonical_hash(dataset), "size": args.size}))
-            return 0
-        from sqlalchemy import create_engine
-        from sqlalchemy.exc import SQLAlchemyError
-
-        database_url = os.environ.get("DATABASE_URL")
-        if not database_url:
-            raise ValueError("DATABASE_URL não configurada")
-        engine = create_engine(database_url, hide_parameters=True)
-        try:
-            loaded = load_dataset(engine, dataset)
-        except SQLAlchemyError:
-            print("Falha na carga PostgreSQL; nenhuma credencial ou detalhe SQL será exibido.", file=sys.stderr)
-            return 1
-        finally:
-            engine.dispose()
-        manifest = build_manifest(dataset, seed=args.seed, reference_date=args.reference_date)
-        _write_json(args.manifest, manifest)
-        print(json.dumps({"loaded": loaded, "canonical_sha256": manifest["canonical_sha256"], "counts": manifest["counts"]}))
+        rules=json.loads(args.rules.read_text()) if args.rules else None
+        data=generate_dataset(args.size,args.seed,args.reference_date,profile=args.profile,rules=rules)
+        manifest=build_manifest(data,seed=args.seed,reference_date=args.reference_date,rules=rules)
+        if args.command=='generate':
+            args.output.parent.mkdir(parents=True,exist_ok=True)
+            args.output.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+            path=args.manifest or args.output.with_suffix('.manifest.json')
+        else:
+            from sqlalchemy import create_engine
+            engine=create_engine(os.environ['DATABASE_URL'],hide_parameters=True)
+            try:loaded=load_dataset(engine,data,reference_date=args.reference_date,rules=rules)
+            finally:engine.dispose()
+            print(json.dumps({'loaded':loaded,'canonical_sha256':manifest['canonical_sha256']}))
+            path=args.manifest
+        path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
         return 0
-    except (ValueError, OSError) as error:
-        print(str(error), file=sys.stderr)
-        return 1
+    except (ValueError,TypeError,OSError,KeyError):
+        parser.exit(1,'População inválida ou configuração incompleta; nenhum segredo foi exibido.\n')
 
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+if __name__=='__main__':raise SystemExit(main())

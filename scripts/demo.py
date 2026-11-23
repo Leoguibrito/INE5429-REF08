@@ -17,7 +17,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", default="http://127.0.0.1:8001")
     parser.add_argument("--credentials", type=Path, default=Path(".secrets/credentials.json"))
-    parser.add_argument("--output", type=Path, default=Path("evidencias/parcial3/demo.json"))
+    parser.add_argument("--output", type=Path, default=Path("runtime/demo.json"))
     args = parser.parse_args()
 
     evidence = {

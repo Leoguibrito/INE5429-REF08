@@ -4,6 +4,7 @@ ENV PYTHONPATH=/app PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 COPY requirements.lock ./
 RUN pip install --no-cache-dir -r requirements.lock
 COPY minicic ./minicic
+COPY dados ./dados
 COPY migrations ./migrations
 COPY alembic.ini ./
 COPY scripts ./scripts

@@ -16,6 +16,7 @@ from sqlalchemy.engine import make_url
 
 from minicic.config import Settings
 from minicic.data import generate_dataset, load_dataset
+from minicic.legacy_data import generate_dataset
 from minicic.main import create_app
 
 
@@ -57,7 +58,7 @@ def engine(database_url, dataset):
         command.upgrade(config, "head")
 
     with db_engine.begin() as connection:
-        connection.execute(text("TRUNCATE TABLE eventos, participacoes, atos, serventias, pessoas"))
+        connection.execute(text("TRUNCATE TABLE filiacoes, eventos, participacoes, atos, serventias, pessoas"))
     assert load_dataset(db_engine, dataset) is True
     yield db_engine
     db_engine.dispose()

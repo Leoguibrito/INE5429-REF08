@@ -25,8 +25,8 @@ services:
     ports:
       - "127.0.0.1:${MINICIC_PORT:-8001}:8000"
     volumes:
-      - ./${SECRET_DIR:?}/auth.json:/run/minicic/auth.json:ro
-      - ./runtime/${EQUIPE:?}:/runtime
+      - auth_data:/run/minicic:ro
+      - runtime_data:/runtime
     depends_on:
       db:
         condition: service_healthy
@@ -38,5 +38,9 @@ services:
     networks: [laboratorio]
 volumes:
   postgres_data:
+  auth_data:
+    name: ${COMPOSE_PROJECT_NAME:?}_auth
+  runtime_data:
+    name: ${COMPOSE_PROJECT_NAME:?}_runtime
 networks:
   laboratorio:

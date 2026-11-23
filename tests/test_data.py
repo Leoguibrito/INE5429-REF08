@@ -8,6 +8,7 @@ from types import SimpleNamespace
 import pytest
 
 from minicic.data import build_manifest, canonical_hash, generate_dataset, load_dataset, validate_dataset
+from minicic.legacy_data import generate_dataset
 from minicic.normalization import normalize_name
 
 

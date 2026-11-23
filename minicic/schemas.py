@@ -7,7 +7,7 @@ from pydantic import BaseModel
 
 
 T = TypeVar("T")
-TipoAto = Literal["nascimento", "casamento", "obito"]
+TipoAto = Literal["nascimento", "casamento", "obito", "uniao_estavel"]
 
 
 class Paginated(BaseModel, Generic[T]):
@@ -41,16 +41,46 @@ class EventoResposta(BaseModel):
     descricao: str
 
 
+class NomeCorrespondente(BaseModel):
+    campo: Literal['atual', 'nascimento']
+    nome: str
+    similaridade: float | None = None
+
+
 class PessoaBusca(BaseModel):
     pessoa_id: str
     nome: str
     ato_ids: list[str]
     similaridade: float | None = None
+    correspondencias: list[NomeCorrespondente] | None = None
 
 
 class ErrorResponse(BaseModel):
     error: str
     request_id: str
+
+
+class PessoaFamilia(BaseModel):
+    pessoa_id: str
+    nome: str
+    nome_nascimento: str
+    data_nascimento: date
+
+
+class FiliacaoResposta(BaseModel):
+    filho_id: str
+    responsavel_id: str
+    natureza: Literal["biologica", "adotiva"]
+    papel: str
+    data_inicio: date
+    ato_id: str
+
+
+class FamiliaResposta(BaseModel):
+    pessoa_id: str
+    profundidade: Literal[2] = 2
+    pessoas: list[PessoaFamilia]
+    vinculos: list[FiliacaoResposta]
 
 
 class HealthResponse(BaseModel):

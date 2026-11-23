@@ -43,8 +43,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         engine.dispose()
 
     app = FastAPI(
-        title="Mini-CIC — Parcial 3",
-        version="0.3.0",
+        title="Mini-CIC — população familiar",
+        version="0.6.0",
         description="Laboratório local de registros sintéticos, busca textual e controles de acesso.",
         lifespan=lifespan,
     )
@@ -84,6 +84,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             span.set_attribute("http.response.status_code", response.status_code)
             telemetry.record(operation, response.status_code, (perf_counter() - start) * 1000)
             response.headers["X-Request-ID"] = request.state.request_id
+            response.headers["X-MiniCIC-Instance"] = settings.instance
             return response
 
     @app.exception_handler(HTTPException)
@@ -95,6 +96,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             405: "metodo_nao_permitido",
             422: "entrada_invalida",
             429: "limite_excedido",
+            503: "servico_indisponivel",
         }
         return error_response(
             request, exc.status_code, codes.get(exc.status_code, "erro_http"), exc.headers
@@ -121,7 +123,30 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     )
     def ready() -> HealthResponse:
         with app.state.engine.connect() as connection:
-            connection.execute(text("SELECT 1"))
+            # Readiness covers the actual application contract, not only connectivity.
+            ok = connection.execute(text("""
+                SELECT EXISTS (SELECT 1 FROM pg_extension WHERE extname='pg_trgm')
+                AND has_table_privilege(current_user, 'pessoas', 'SELECT')
+                AND has_table_privilege(current_user, 'serventias', 'SELECT')
+                AND has_table_privilege(current_user, 'atos', 'SELECT')
+                AND has_table_privilege(current_user, 'participacoes', 'SELECT')
+                AND has_table_privilege(current_user, 'eventos', 'SELECT')
+                AND has_table_privilege(current_user, 'filiacoes', 'SELECT')
+                AND has_table_privilege(current_user, 'auditoria', 'SELECT')
+                AND has_table_privilege(current_user, 'auditoria', 'INSERT')
+            """)).scalar_one()
+            # Explicit column inventory also rejects a partially migrated schema.
+            connection.execute(text("SELECT filho_id, responsavel_id, natureza, papel, data_inicio, ato_id FROM filiacoes LIMIT 0"))
+            connection.execute(text("SELECT nome_nascimento, nome_nascimento_normalizado FROM pessoas LIMIT 0"))
+            connection.execute(text("SELECT id, horario, ator_id, operacao, status, duracao_ms, request_id, trace_id FROM auditoria LIMIT 0"))
+            connection.execute(text("""SELECT pessoas.id, pessoas.nome, pessoas.nome_normalizado,
+                pessoas.data_nascimento, serventias.id, serventias.nome, atos.id, atos.tipo,
+                atos.data_registro, atos.serventia_id, participacoes.ato_id,
+                participacoes.pessoa_id, participacoes.papel, eventos.id, eventos.ato_id,
+                eventos.tipo, eventos.data_evento, eventos.descricao
+                FROM pessoas, serventias, atos, participacoes, eventos LIMIT 0"""))
+            if not ok:
+                raise HTTPException(503, "servico_indisponivel")
         return HealthResponse()
 
     app.include_router(router)

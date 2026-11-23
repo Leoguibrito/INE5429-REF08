@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 import os
+import re
 from pathlib import Path
 
 
@@ -15,6 +16,8 @@ class Settings:
     instance: str = "local"
 
     def __post_init__(self):
+        if not re.fullmatch(r"[a-z][a-z0-9-]{0,31}", self.instance):
+            raise ValueError("Identificador de instância inválido.")
         if not 0.05 <= self.similarity_threshold <= 1.0:
             raise ValueError("Limiar fora do intervalo permitido.")
 

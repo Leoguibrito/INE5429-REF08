@@ -126,7 +126,7 @@ def test_reset_transaction_rolls_back_on_invalid_population(engine, dataset):
     broken['pessoas'][0]['nome_normalizado'] = 'divergente'
     with pytest.raises(ValueError):
         with engine.begin() as connection:
-            connection.execute(text('TRUNCATE eventos, participacoes, atos, serventias, pessoas'))
+            connection.execute(text('TRUNCATE filiacoes, eventos, participacoes, atos, serventias, pessoas'))
             load_dataset(connection, broken)
     with engine.connect() as connection:
         assert connection.execute(text('SELECT count(*) FROM pessoas')).scalar_one() == 1000

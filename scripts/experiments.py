@@ -29,6 +29,7 @@ from sqlalchemy import create_engine, text
 from sqlalchemy.engine import make_url
 from bootstrap import read_env
 from minicic.data import TABLE_COLUMNS, build_manifest, canonical_hash, generate_dataset
+from minicic.legacy_data import generate_dataset
 from minicic.normalization import normalize_name
 
 OUT = ROOT / 'evidencias/parcial3'
@@ -54,7 +55,7 @@ def command(args, label):
 
 def runtime(action, instance, port, size=1000, threshold=.30, label=None):
     args = ['scripts/local_runtime.py', action, '--instance', instance, '--port', str(port),
-            '--size', str(size), '--threshold', str(threshold)]
+            '--size', str(size), '--profile', 'legado-v1', '--threshold', str(threshold)]
     if action == 'reset':
         args += ['--confirm', instance]
     command(args, label or (action + '-' + instance))
@@ -78,7 +79,7 @@ def snapshot(instance):
     try:
         with engine.connect() as connection:
             data = {name: [{key: value.isoformat() if hasattr(value, 'isoformat') else value
-                           for key, value in row.items()} for row in connection.execute(text('SELECT * FROM ' + name)).mappings()]
+                           for key, value in row.items()} for row in connection.execute(text('SELECT '+', '.join(sorted(TABLE_COLUMNS[name]))+' FROM ' + name)).mappings()]
                     for name in TABLE_COLUMNS}
         return {'counts': {name: len(rows) for name, rows in data.items()}, 'canonical_sha256': canonical_hash(data)}
     finally:

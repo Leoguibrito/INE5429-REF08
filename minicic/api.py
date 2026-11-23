@@ -9,8 +9,9 @@ from sqlalchemy.orm import Session
 
 from minicic.auth import require_consulta, require_auditoria
 from minicic.database import get_session
-from minicic.models import Ato, Evento, Participacao, Pessoa, Auditoria
+from minicic.models import Ato, Evento, Participacao, Pessoa, Auditoria, Filiacao
 from minicic.normalization import normalize_name
+from minicic.search import search, NameField
 from minicic.schemas import (
     AuditoriaResposta,
     AtoDetalhe,
@@ -21,6 +22,7 @@ from minicic.schemas import (
     ParticipacaoResposta,
     PessoaBusca,
     TipoAto,
+    FamiliaResposta, PessoaFamilia, FiliacaoResposta,
 )
 
 
@@ -154,24 +156,16 @@ def buscar_pessoas(
     pagination: PaginationDep,
     termo: Annotated[str, Query(description="Nome; entre 3 e 120 caracteres após normalização.")],
     modo: Literal["exata", "aproximada"] = "exata",
+    campo_nome: NameField = "atual",
 ) -> Paginated[PessoaBusca]:
     termo_normalizado = normalize_name(termo)
     if not 3 <= len(termo_normalizado) <= 120:
         raise HTTPException(422, "entrada_invalida")
-    scores = {}
-    if modo == "exata":
-        pessoas = session.scalars(select(Pessoa).where(Pessoa.nome_normalizado == termo_normalizado)
-            .order_by(Pessoa.id).limit(pagination.limit).offset(pagination.offset)).all()
-    else:
-        threshold = request.app.state.settings.similarity_threshold
-        session.execute(text("SELECT set_config('pg_trgm.similarity_threshold', :threshold, true)"),
-                        {"threshold": str(threshold)})
-        score = func.similarity(Pessoa.nome_normalizado, termo_normalizado)
-        rows = session.execute(select(Pessoa, score.label("score"))
-            .where(Pessoa.nome_normalizado.bool_op("%") (termo_normalizado), score >= cast(threshold, REAL))
-            .order_by(score.desc(), Pessoa.id).limit(pagination.limit).offset(pagination.offset)).all()
-        pessoas = [person for person, _ in rows]
-        scores = {person.id: value for person, value in rows}
+    hits = search(session, termo_normalizado, modo, campo_nome,
+                  request.app.state.settings.similarity_threshold, pagination.limit, pagination.offset)
+    pessoas = [hit.person for hit in hits]
+    scores = {hit.person.id: hit.score for hit in hits}
+    matches = {hit.person.id: hit.matches for hit in hits}
     atos_por_pessoa: dict[str, list[str]] = {pessoa.id: [] for pessoa in pessoas}
     if pessoas:
         participacoes = session.execute(
@@ -187,13 +181,40 @@ def buscar_pessoas(
                 pessoa_id=pessoa.id,
                 nome=pessoa.nome,
                 ato_ids=atos_por_pessoa[pessoa.id],
-                similaridade=scores.get(pessoa.id),
+                similaridade=scores[pessoa.id] if modo == "aproximada" else None,
+                correspondencias=matches[pessoa.id] if campo_nome != "atual" else None,
             )
             for pessoa in pessoas
         ],
         limit=pagination.limit,
         offset=pagination.offset,
     )
+
+
+@router.get("/pessoas/{pessoa_id}/familia", response_model=FamiliaResposta, tags=["Famílias"],
+            responses={404: {"model": ErrorResponse, "description": "Pessoa inexistente."}})
+def consultar_familia(pessoa_id: str, session: SessionDep) -> FamiliaResposta:
+    if session.get(Pessoa, pessoa_id) is None:
+        raise HTTPException(404, "nao_encontrado")
+    ids = {pessoa_id}
+    frontier = {pessoa_id}
+    links = []
+    for _ in range(2):
+        if not frontier:
+            break
+        rows = session.scalars(select(Filiacao).where(Filiacao.filho_id.in_(frontier))
+                   .order_by(Filiacao.filho_id, Filiacao.natureza, Filiacao.papel, Filiacao.responsavel_id)).all()
+        links.extend(rows)
+        next_ids = {row.responsavel_id for row in rows}
+        frontier = next_ids - ids
+        ids.update(next_ids)
+    if len(ids) > 21:
+        raise HTTPException(503, "dominio_inconsistente")
+    people = session.scalars(select(Pessoa).where(Pessoa.id.in_(ids)).order_by(Pessoa.id)).all()
+    return FamiliaResposta(pessoa_id=pessoa_id,
+        pessoas=[PessoaFamilia(pessoa_id=p.id, nome=p.nome, nome_nascimento=p.nome_nascimento or p.nome,
+                               data_nascimento=p.data_nascimento) for p in people],
+        vinculos=[FiliacaoResposta(**{field: getattr(row, field) for field in FiliacaoResposta.model_fields}) for row in links])
 
 
 audit_router = APIRouter(prefix="/api/v1", dependencies=[Depends(require_auditoria)],

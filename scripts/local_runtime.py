@@ -12,6 +12,7 @@ import os
 from pathlib import Path
 import shlex
 import signal
+import socket
 import subprocess
 import sys
 import time
@@ -21,6 +22,8 @@ from bootstrap import ROOT, bootstrap
 # CLI execution puts scripts/, not the repository root, on sys.path.
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from minicic.population import (resolve_population, population_arguments, generation_kwargs,
+                               validation_kwargs, manifest_kwargs)
 
 PACKAGES = {
     "postgresql-17": ("17.11-1.pgdg22.04+2", "pool/main/p/postgresql-17/postgresql-17_17.11-1.pgdg22.04+2_amd64.deb", "4a3db7ad8ebb016e966d5f1cc390782531f4c111fd234daaf766d18d2be885b4"),
@@ -37,6 +40,7 @@ INSTANCE = "local"
 API_PORT = 8001
 SIZE = 1000
 THRESHOLD = 0.30
+POPULATION = None
 
 def run(args, *, env=None, **kwargs):
     return subprocess.run([str(arg) for arg in args], cwd=ROOT, env=env, check=True, **kwargs)
@@ -108,19 +112,43 @@ def api_running():
         pid = int(pid_file.read_text())
         command = Path(f"/proc/{pid}/cmdline").read_bytes()
         cwd = Path(f"/proc/{pid}/cwd").resolve()
-        return b"uvicorn" in command and cwd == ROOT
+        environment = Path(f"/proc/{pid}/environ").read_bytes().split(b"\0")
+        expected = ("MINICIC_INSTANCE=" + INSTANCE).encode()
+        return b"uvicorn" in command and cwd == ROOT and expected in environment
     except (OSError, ValueError):
         return False
+
+def api_configuration():
+    inputs = sorted((ROOT / "minicic").glob("*.py")) + [ROOT / "requirements.lock"]
+    digest = hashlib.sha256()
+    for path in inputs:
+        digest.update(str(path.relative_to(ROOT)).encode())
+        digest.update(path.read_bytes())
+    return {"threshold": THRESHOLD, "size": SIZE, "port": API_PORT, "instance": INSTANCE,
+            "source_sha256": digest.hexdigest(),
+            "auth_sha256": hashlib.sha256((ROOT / ".secrets" / INSTANCE / "auth.json").read_bytes()).hexdigest()}
+
+
+def ensure_port_free(port):
+    with socket.socket() as probe:
+        probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        try:
+            probe.bind(("127.0.0.1", port))
+        except OSError:
+            raise RuntimeError("Porta da API ocupada; nenhum processo externo será encerrado.") from None
+
 
 def up(values):
     start_postgres(values)
     env = {**os.environ, "PYTHONPATH": str(ROOT), "DATABASE_URL": values["ADMIN_DATABASE_URL"], "MINICIC_READER_PASSWORD": values["MINICIC_READER_PASSWORD"]}
-    run([sys.executable, "scripts/initialize.py", "--manifest", STATE / "manifest.json", "--size", str(SIZE)], env=env)
-    config = {"threshold": THRESHOLD, "size": SIZE, "port": API_PORT}
+    population = POPULATION or resolve_population(STATE)
+    run([sys.executable, "scripts/initialize.py", "--manifest", STATE / "manifest.json", *population_arguments(population)], env=env)
+    config = api_configuration()
     config_path = STATE / "api-config.json"
     if api_running() and (not config_path.exists() or json.loads(config_path.read_text()) != config):
         stop_api()
     if not api_running():
+        ensure_port_free(API_PORT)
         api_env = {**os.environ, "DATABASE_URL": values["DATABASE_URL"], "MINICIC_AUTH_FILE": str(ROOT / ".secrets" / INSTANCE / "auth.json"),
             "MINICIC_THRESHOLD": str(THRESHOLD), "MINICIC_INSTANCE": INSTANCE,
             "MINICIC_TELEMETRY_DIR": str(STATE / "telemetry")}
@@ -132,7 +160,7 @@ def up(values):
     for _ in range(40):
         try:
             response = httpx.get(f"http://127.0.0.1:{API_PORT}/health/ready", timeout=1, trust_env=False)
-            if response.status_code == 200:
+            if response.status_code == 200 and response.headers.get("X-MiniCIC-Instance") == INSTANCE and api_running():
                 print(f"Instância {INSTANCE}: PostgreSQL 17 via socket privado; API em http://127.0.0.1:{API_PORT}.")
                 return
         except httpx.HTTPError:
@@ -152,6 +180,7 @@ def stop_api():
 
 
 def reset(values, confirm, output):
+    global POPULATION, SIZE
     if confirm != INSTANCE:
         raise ValueError("Confirme a instância com --confirm <instancia>.")
     from sqlalchemy import create_engine, text
@@ -160,53 +189,72 @@ def reset(values, confirm, output):
     start_postgres(values)
     stop_api()
     engine = create_engine(values["ADMIN_DATABASE_URL"], hide_parameters=True)
+    previous = resolve_population(STATE)
     try:
         archive = output / (INSTANCE + "-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%f"))
         archive.mkdir(parents=True)
         with engine.begin() as connection:
             # Locks also protect against a concurrent writer before export/truncate.
-            connection.execute(text("LOCK TABLE auditoria, pessoas, serventias, atos, participacoes, eventos IN ACCESS EXCLUSIVE MODE"))
+            connection.execute(text("LOCK TABLE auditoria, pessoas, serventias, atos, participacoes, eventos, filiacoes IN ACCESS EXCLUSIVE MODE"))
             records = connection.execute(text("SELECT * FROM auditoria ORDER BY horario, id")).mappings().all()
             (archive / "audit.json").write_text(json.dumps([dict(row) for row in records], default=str, indent=2) + "\n")
             import shutil
             if (STATE / "telemetry").exists():
                 shutil.copytree(STATE / "telemetry", archive / "telemetry")
-            connection.execute(text("TRUNCATE auditoria, eventos, participacoes, atos, serventias, pessoas"))
-            dataset = generate_dataset(size=SIZE)
-            load_dataset(connection, dataset)
-        (STATE / "manifest.json").write_text(json.dumps(build_manifest(dataset), indent=2) + "\n")
+            connection.execute(text("TRUNCATE auditoria, filiacoes, eventos, participacoes, atos, serventias, pessoas"))
+            dataset = generate_dataset(**generation_kwargs(POPULATION))
+            load_dataset(connection, dataset, **validation_kwargs(POPULATION))
+        (STATE / "manifest.json").write_text(json.dumps(build_manifest(dataset, **manifest_kwargs(POPULATION)), indent=2) + "\n")
+        (STATE / "population.json").write_text(json.dumps(POPULATION, indent=2) + "\n")
         # Rotate the telemetry directory after its archived snapshot.
         if (STATE / "telemetry").exists():
             import shutil
             shutil.rmtree(STATE / "telemetry")
+    except Exception:
+        POPULATION = previous
+        SIZE = previous['size']
+        up(values)
+        raise
     finally:
         engine.dispose()
     up(values)
 
 
 def main():
-    global STATE, PG_DATA, INSTANCE, API_PORT, SIZE, THRESHOLD
+    global STATE, PG_DATA, INSTANCE, API_PORT, SIZE, THRESHOLD, POPULATION
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["prepare", "up", "down", "test", "reset"])
+    parser.add_argument("command", choices=["prepare", "up", "down", "test", "reset", "db-down", "db-up"])
     parser.add_argument("--instance", default="local")
     parser.add_argument("--port", type=int, default=8001)
-    parser.add_argument("--size", type=int, choices=[1000, 10000], default=1000)
+    parser.add_argument("--size", type=int, choices=[1000, 10000])
+    parser.add_argument("--profile", choices=["legado-v1", "familiar-v2"])
+    parser.add_argument("--seed", type=int)
+    parser.add_argument("--reference-date")
+    parser.add_argument("--rules", type=Path)
     parser.add_argument("--threshold", type=float, default=0.30)
     parser.add_argument("--confirm")
-    parser.add_argument("--output", type=Path, default=ROOT / "evidencias/parcial3")
+    parser.add_argument("--output", type=Path, default=ROOT / "runtime/verificacoes")
     args = parser.parse_args()
     import re
     if not re.fullmatch(r"[a-z][a-z0-9-]{0,31}", args.instance) or not 0.05 <= args.threshold <= 1.0:
         raise ValueError("Instância ou limiar inválido.")
-    INSTANCE, API_PORT, SIZE, THRESHOLD = args.instance, args.port, args.size, args.threshold
+    INSTANCE, API_PORT, THRESHOLD = args.instance, args.port, args.threshold
     STATE = ROOT / "runtime" / INSTANCE
     PG_DATA = STATE / "pgdata"
     if args.command == "prepare":
         prepare()
         return
+    POPULATION = resolve_population(STATE, profile=args.profile, size=args.size, seed=args.seed,
+        reference_date=args.reference_date, rules=json.loads(args.rules.read_text()) if args.rules else None,
+        allow_change=args.command == 'reset')
+    SIZE = POPULATION['size']
     values = local_values()
     if args.command == "up":
         up(values)
+    elif args.command == "db-up":
+        start_postgres(values)
+    elif args.command == "db-down":
+        run([PG_BIN / "pg_ctl", "-D", PG_DATA, "-m", "fast", "-w", "stop"], env=pg_env())
     elif args.command == "reset":
         reset(values, args.confirm, args.output / "resets")
     elif args.command == "test":
@@ -217,8 +265,19 @@ def main():
         output.mkdir(parents=True, exist_ok=True)
         env = {**os.environ, "TEST_DATABASE_URL": test_url}
         result = subprocess.run([sys.executable, "-m", "pytest", "-q", f"--junitxml={output / 'pytest.xml'}"], cwd=ROOT, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        (output / "pytest.txt").write_text(result.stdout)
-        print(result.stdout)
+        secret_values = [values["POSTGRES_PASSWORD"], values["MINICIC_READER_PASSWORD"]]
+        secret_values.extend(json.loads((ROOT / ".secrets" / INSTANCE / "credentials.json").read_text()).values())
+        sanitized = result.stdout
+        for secret in secret_values:
+            sanitized = sanitized.replace(secret, "[credencial omitida]")
+        (output / "pytest.txt").write_text(sanitized)
+        xml_path = output / "pytest.xml"
+        if xml_path.exists():
+            xml_text = xml_path.read_text()
+            for secret in secret_values:
+                xml_text = xml_text.replace(secret, "[credencial omitida]")
+            xml_path.write_text(xml_text)
+        print(sanitized)
         raise SystemExit(result.returncode)
     else:
         stop_api()
