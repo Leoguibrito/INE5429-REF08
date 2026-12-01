@@ -1,0 +1,9 @@
+{
+  "live": 200,
+  "ready": 503,
+  "family": 503,
+  "recovered": 200,
+  "seconds_after_db_ready": 0.09095499199975166,
+  "api_not_restarted": true,
+  "invalid_reset_rolled_back": true
+}

@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "created_utc": "2026-11-23T00:42:40.119865+00:00",
+  "sources": {
+    "Dockerfile": "02cbdc1fbf7f1747aaa3d7a42164d23e419554d5f61aebcb835213d602f5b78c",
+    "compose.yaml": "8bad135050709be32253518314de253e005932d7581aed69921420a00426fc14",
+    "migrations/env.py": "1be8f7b01a88bef282d61029e84902cc8388f88c4f3a37853b70edadc288b6e7",
+    "migrations/versions/0001_initial.py": "fdf322155da7646f12e6885b07b4d262a2e8ba82d71b81db497f696dd4eb4e7f",
+    "migrations/versions/0002_partial3.py": "3b6c086f54c1d242fe1edaac65e712baa96fd7e6380f29aa468ed0754e55332a",
+    "migrations/versions/0003_family.py": "2fafb6a976b41d75f68e2a96bbedc432c351185a5230d76d28d992883abe57a9",
+    "migrations/versions/0004_birth_name_search.py": "9b756f31ef80d95b235dd18a13c1e5a9e6676070d50791af500d54651a2d68e9",
+    "minicic/__init__.py": "facb609e7b74633dbb01926fde1f7259d2d78baccc4976088e32ac4a81e6e714",
+    "minicic/adversarial.py": "58c7a8228425961b348d33c216604b79908b6c5c76b6d00e20c68e715baf2566",
+    "minicic/api.py": "d566b70fbb863c77196e7a6a45e9cf77e3bec1f11b9828483289f69b9ceda16b",
+    "minicic/audit.py": "f7eb3462ab52a340e79828c8d93bc7a2403f70ea0b5b3caaca183da215764377",
+    "minicic/auth.py": "acec05b96eae67d23f6f76be9b5c2028db2e340b41c88d241e6145c55cafe59f",
+    "minicic/config.py": "b75ca3c5a79ed4135072d5f0db53c272946ae176bc27610a4fe69275f93fd529",
+    "minicic/data.py": "16927580758d3132f5caad25c7454db7b3c1aab130bcdc067269d5a6a01efe64",
+    "minicic/database.py": "370cdfe9d1ce03227536acdc9497b1eb608bb2465d52b964bcd55a2ff775e741",
+    "minicic/demography.py": "7ec43abbe4061083e51a44898c0d45bd179bd32eb00227bb569d542026241a6b",
+    "minicic/diagnostics.py": "54cd90f36d350bb54c413425e6f32d01486d9295a9b77c373382530e6df7ad9b",
+    "minicic/family.py": "66fd1dab52301df7d134091abd2defffce99a55d48a20498faca373aecef8207",
+    "minicic/legacy_data.py": "2cbcde56fb433ca555b0002c83abf9488b22683855b595600701ec4365949236",
+    "minicic/limiter.py": "5d7437228ae28e8027d7adfca80a49338f67e24a74576d34173642cfc961e00f",
+    "minicic/main.py": "7ef628f082432719b615f75e5b0876eb745f54e96acd088d9edcef4ac2efaf34",
+    "minicic/models.py": "88fcbb6e1958c1f791f229bf44c0a34cb21766fd1ad9b29e69ce84c9c018f892",
+    "minicic/normalization.py": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+    "minicic/population.py": "6e11331adef3483da38d89eae0be61a0b260a3ca9ecb12fb62192cd083f9642d",
+    "minicic/schemas.py": "86431cb54594afda5cca011b63b87c386c37ca305aa5678c4f16fc9f8393bdd5",
+    "minicic/search.py": "1559778987ff8cf9a5c7754a36bb982ff5e92fe77b65438b615d3cc569caa35f",
+    "minicic/telemetry.py": "32bc6a2dd51e05bc630e6132ede7f2c0cbc76394c0c8c3e8ede41381b8abcbf0",
+    "requirements.lock": "ac1bf497ad2df659183285d4f3e0467389fa7d3fe83de0799a326ed511a86fb3",
+    "scripts/benchmark_family.py": "983c86796e8ce9d61a30620703933726b82b367516cab8bdc043829c14561272",
+    "scripts/diagnose_search.py": "14a3b798a9b2fc9d213ecc5a1eeb53e45c7639ba9e8546bbd79006c79b32e4f9",
+    "scripts/initialize.py": "2239817d97a0105527bb6e7cb722aba92204c51f64f9bdcad887a6ffafaf132c",
+    "scripts/local_runtime.py": "3a9af911bf1695eecb8a1ec1b95850bda34f4db2e91e8c1960e87fe129401e13",
+    "scripts/manage.py": "b3b52ee0af0ae6a85055a1d88b3f517974cbbb8002c0d65dbf471d2c01642e38",
+    "scripts/search_extensions.py": "2de3094e9d9cdbed5d77bc1c581ba3bb74d2a2032ef1e615043ef864ebf68cb2",
+    "tests/conftest.py": "7a18b68970102bba6a4316273bf622357ea066c1dad88e3f7fc501780eefe0a9",
+    "tests/test_api.py": "d27c58b6845c93f2114e76a05df2d6965e067c2d037a5cf0f6bff3f567a860c4",
+    "tests/test_data.py": "087f5ebf0bcb805a4e9cc117c3e9de52db51730e45c9a50b40d53ff32bfc47f5",
+    "tests/test_evaluation.py": "7d4b9ef90f4ce4e9db7bf96f8706e08f874e14a80ae0f2d4ec1af3933cd84185",
+    "tests/test_family.py": "bfdd2e19dc80c69966a59ffc87b112eed90ded8f94f94219d541692ac98205f2",
+    "tests/test_family_api.py": "1feb7c2da3fe870f9ad1e13b3bb9e613e09e40c6bbd090c1aa70966ff7a39b3c",
+    "tests/test_partial3.py": "b76c9c682f780fa0f8939f5f2ce29d76044abcab5ebba49f2f60a8bfcac5b2db",
+    "tests/test_partial4.py": "fee1ba21d72b62c7d449388b9350e06c69f66a04c44136758bcced9f5c954f7f",
+    "tests/test_runtime_config.py": "953988aab3298b997be298766dacc1fe4100e2157483762d85dc73931e8c472b",
+    "tests/test_search_extensions.py": "6196514f5bcd240e04dcf1b643d9834ce15697fe2fcd93beaf59743529eb923f"
+  },
+  "instances": {
+    "ext-dev": 8041,
+    "ext-bench": 8042,
+    "ext-docker": 8043,
+    "ext-legacy": 8044
+  },
+  "steps": {
+    "prepare": {
+      "passed": true,
+      "seconds": 18.621058290999997
+    },
+    "quality": {
+      "passed": true,
+      "seconds": 3.7529219699999885
+    },
+    "benchmark": {
+      "passed": true,
+      "seconds": 396.158870414
+    },
+    "docker": {
+      "passed": true,
+      "seconds": 42.57058677300006
+    },
+    "final": {
+      "passed": true,
+      "seconds": 0.038876899000001686
+    }
+  },
+  "finished_utc": "2026-11-23T00:50:21.265371+00:00"
+}

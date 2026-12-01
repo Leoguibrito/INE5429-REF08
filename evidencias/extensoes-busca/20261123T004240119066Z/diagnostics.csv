@@ -1,0 +1,221 @@
+stratum,target,term,original,diagnosis,rank,target_score,target_ties,candidate_count,top_score_ties,top_two_margin
+nomes_curtos,SYN-PESSOA-002220,adnilo leao,Danilo Leão,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-003560,apulo sales,Paulo Sales,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-003518,nezo martins,Enzo Martins,abaixo_do_limiar,,0.5294118,0,0,0,
+nomes_curtos,SYN-PESSOA-001470,ulan gomes,Luan Gomes,abaixo_do_limiar,,0.46666667,0,0,0,
+nomes_curtos,SYN-PESSOA-001740,arvy vargas,Ravy Vargas,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-003940,uyri sampaio,Yuri Sampaio,abaixo_do_limiar,,0.5294118,0,0,0,
+nomes_curtos,SYN-PESSOA-001597,oze sales,Zoe Sales,abaixo_do_limiar,,0.42857143,0,0,0,
+nomes_curtos,SYN-PESSOA-001862,reick alves,Erick Alves,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-001250,ayn melo,Yan Melo,abaixo_do_limiar,,0.3846154,0,0,0,
+nomes_curtos,SYN-PESSOA-001037,uliza ramos,Luiza Ramos,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-001033,ipetra moura,Pietra Moura,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-002504,arel farias,Rael Farias,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-002765,lcarice melo,Clarice Melo,abaixo_do_limiar,,0.5294118,0,0,0,
+nomes_curtos,SYN-PESSOA-001193,ulisa silva,Luísa Silva,abaixo_do_limiar,,0.5,0,1,0,
+nomes_curtos,SYN-PESSOA-001536,htomas souza,Thomas Souza,abaixo_do_limiar,,0.5294118,0,0,0,
+nomes_curtos,SYN-PESSOA-003145,naa teixeira,Ana Teixeira,abaixo_do_limiar,,0.5294118,0,0,0,
+nomes_curtos,SYN-PESSOA-001983,leoa garcia,Eloá Garcia,abaixo_do_limiar,,0.5,0,1,0,
+nomes_curtos,SYN-PESSOA-002251,alis luz,Laís Luz,abaixo_do_limiar,,0.41666666,0,0,0,
+nomes_curtos,SYN-PESSOA-003531,amria lopes,Maria Lopes,abaixo_do_limiar,,0.5,0,0,0,
+nomes_curtos,SYN-PESSOA-003726,apulo sousa,Paulo Sousa,abaixo_do_limiar,,0.5,0,0,0,
+transposicao_inicio,SYN-PESSOA-004014,alvinia duarte farias,Lavínia Duarte Farias,no_top5,1,0.6923077,1,1,0,
+transposicao_inicio,SYN-PESSOA-008026,maanda cruz mota,Amanda Cruz Mota,no_top5,1,0.65,1,1,0,
+transposicao_inicio,SYN-PESSOA-000835,natonella montenegro,Antonella Montenegro,no_top5,1,0.68,1,2,0,0.12
+transposicao_inicio,SYN-PESSOA-009048,elonardo camargo teixeira,Leonardo Camargo Teixeira,no_top5,1,0.73333335,1,1,0,
+transposicao_inicio,SYN-PESSOA-003498,advi lucca pimenta,Davi Lucca Pimenta,no_top5,1,0.65217394,2,2,0,0.0
+transposicao_inicio,SYN-PESSOA-001688,elandro silveira,Leandro Silveira,no_top5,2,0.61904764,2,2,0,0.0
+transposicao_inicio,SYN-PESSOA-008806,ipetro teixeira macedo,Pietro Teixeira Macedo,no_top5,1,0.7037037,1,2,0,0.1322751000000001
+transposicao_inicio,SYN-PESSOA-009448,amria liz siqueira cavalcante,Maria Liz Siqueira Cavalcante,no_top5,1,0.7647059,1,2,0,0.0980392000000001
+transposicao_inicio,SYN-PESSOA-007886,amrcela pires nunes,Marcela Pires Nunes,no_top5,1,0.65217394,1,1,0,
+transposicao_inicio,SYN-PESSOA-009817,arfaela barbosa novaes,Rafaela Barbosa Novaes,no_top5,1,0.7037037,1,1,0,
+transposicao_inicio,SYN-PESSOA-004483,adnilo melo macedo,Danilo Melo Macedo,no_top5,1,0.61904764,1,1,0,
+transposicao_inicio,SYN-PESSOA-006867,yala almeida sousa,Ayla Almeida Sousa,no_top5,1,0.6818182,1,2,0,0.12181819999999999
+transposicao_inicio,SYN-PESSOA-009316,natonio nogueira araujo,Antônio Nogueira Araújo,no_top5,1,0.7692308,1,1,0,
+transposicao_inicio,SYN-PESSOA-004469,meanuelly dias nunes,Emanuelly Dias Nunes,no_top5,1,0.68,1,1,0,
+transposicao_inicio,SYN-PESSOA-005916,naa luiza novaes sales,Ana Luiza Novaes Sales,no_top5,1,0.72,1,1,0,
+transposicao_inicio,SYN-PESSOA-001582,amtteo pastor,Matteo Pastor,no_top5,2,0.5555556,3,3,0,0.0
+transposicao_inicio,SYN-PESSOA-000428,ojao guilherme aparecida,João Guilherme Aparecida,no_top5,2,0.7241379,1,3,0,0.07586210000000004
+transposicao_inicio,SYN-PESSOA-007274,naa carolina pinto mata,Ana Carolina Pinto Mata,no_top5,1,0.7407407,1,2,0,0.1851851
+transposicao_inicio,SYN-PESSOA-003381,amria julia cirino,Maria Júlia Cirino,no_top5,2,0.6363636,2,3,0,0.0
+transposicao_inicio,SYN-PESSOA-007049,ebnjamim caldeira souza,Benjamim Caldeira Souza,no_top5,1,0.71428573,1,1,0,
+transposicao_meio,SYN-PESSOA-000101,gabirela silva,Gabriela Silva,no_top5,1,0.57894737,1,1,0,
+transposicao_meio,SYN-PESSOA-004539,jouse garcia camara,Josué Garcia Câmara,no_top5,1,0.6666667,1,3,0,0.05797109999999994
+transposicao_meio,SYN-PESSOA-004873,arhtur miguel sales barbosa,Arthur Miguel Sales Barbosa,no_top5,1,0.75,1,1,1,
+transposicao_meio,SYN-PESSOA-009674,heliosa cirino pires,Heloisa Cirino Pires,no_top5,1,0.68,1,1,0,
+transposicao_meio,SYN-PESSOA-006912,gabirela sampaio silveira,Gabriela Sampaio Silveira,no_top5,1,0.7241379,1,1,0,
+transposicao_meio,SYN-PESSOA-003827,aan cecilia dias,Ana Cecília Dias,no_top5,3,0.7,2,3,0,0.0647059000000001
+transposicao_meio,SYN-PESSOA-001702,cuaa caldeira,Cauã Caldeira,no_top5,1,0.5625,1,1,1,
+transposicao_meio,SYN-PESSOA-008036,jaun nunes pimenta,Juan Nunes Pimenta,no_top5,1,0.65217394,1,2,0,0.0688406399999999
+transposicao_meio,SYN-PESSOA-009811,macros vinicius marques lopes,Marcos Vinicius Marques Lopes,no_top5,1,0.76666665,1,3,0,0.13703705
+transposicao_meio,SYN-PESSOA-003258,jaoo guilherme farias,João Guilherme Farias,no_top5,1,0.6923077,1,4,0,0.09230769999999999
+transposicao_meio,SYN-PESSOA-009333,mairah sa fonseca,Mariah Sá Fonseca,no_top5,1,0.6363636,1,1,0,
+transposicao_meio,SYN-PESSOA-004761,carloine rosa barbosa,Caroline Rosa Barbosa,no_top5,1,0.6666667,1,1,0,
+transposicao_meio,SYN-PESSOA-009498,pitero camara barros,Pietro Câmara Barros,no_top5,1,0.68,1,1,0,
+transposicao_meio,SYN-PESSOA-001623,aan cecilia teixeira,Ana Cecília Teixeira,no_top5,2,0.75,1,6,0,0.059523800000000016
+transposicao_meio,SYN-PESSOA-003881,liiva azevedo,Lívia Azevedo,no_top5,2,0.5555556,2,2,0,0.0
+transposicao_meio,SYN-PESSOA-003850,dvai miguel rocha,Davi Miguel Rocha,no_top5,1,0.6363636,1,1,0,
+transposicao_meio,SYN-PESSOA-004661,jaoo brito leao,João Brito Leão,no_top5,1,0.6315789,1,1,0,
+transposicao_meio,SYN-PESSOA-007612,luacs barbosa fonseca,Lucas Barbosa Fonseca,no_top5,1,0.6923077,1,3,0,0.07692305999999993
+transposicao_meio,SYN-PESSOA-004314,liuz miguel carvalho guerra,Luiz Miguel Carvalho Guerra,no_top5,1,0.7419355,1,1,0,
+transposicao_meio,SYN-PESSOA-000029,evleyn santos,Evelyn Santos,no_top5,1,0.5555556,1,1,0,
+transposicao_fim,SYN-PESSOA-004447,hadasas barros mendes,Hadassa Barros Mendes,no_top5,1,0.76,1,1,0,
+transposicao_fim,SYN-PESSOA-003067,manuelal peixoto,Manuella Peixoto,no_top5,1,0.7,1,1,0,
+transposicao_fim,SYN-PESSOA-005370,luaan conceicao nogueira,Luana Conceição Nogueira,no_top5,1,0.78571427,1,3,0,0.15238097000000006
+transposicao_fim,SYN-PESSOA-002094,daiv rodrigues,Davi Rodrigues,no_top5,1,0.6666667,1,4,0,0.03508779999999989
+transposicao_fim,SYN-PESSOA-009122,hadasas cavalcanti albuquerque,Hadassa Cavalcanti Albuquerque,no_top5,1,0.8181818,1,6,0,0.17112295999999994
+transposicao_fim,SYN-PESSOA-006618,danile rios teixeira,Daniel Rios Teixeira,no_top5,1,0.75,1,1,1,
+transposicao_fim,SYN-PESSOA-006280,cecilai sales montenegro,Cecilia Sales Montenegro,no_top5,1,0.78571427,1,1,0,
+transposicao_fim,SYN-PESSOA-008495,erikc azevedo pimenta,Erick Azevedo Pimenta,no_top5,1,0.76,1,3,0,0.16740739999999998
+transposicao_fim,SYN-PESSOA-003630,caleeb marques,Calebe Marques,no_top5,1,0.6666667,1,1,0,
+transposicao_fim,SYN-PESSOA-009658,eduarad sampaio moura,Eduarda Sampaio Moura,no_top5,1,0.76,1,1,0,
+transposicao_fim,SYN-PESSOA-009028,gustaov costa mota,Gustavo Costa Mota,no_top5,1,0.7,1,1,0,
+transposicao_fim,SYN-PESSOA-007443,mathisa costa nogueira,Mathias Costa Nogueira,no_top5,1,0.7692308,1,1,0,
+transposicao_fim,SYN-PESSOA-000943,isabelal siqueira,Isabella Siqueira,no_top5,1,0.71428573,1,2,0,0.14285713
+transposicao_fim,SYN-PESSOA-004033,enoz gabriel camargo fonseca,Enzo Gabriel Camargo Fonseca,no_top5,1,0.8125,1,1,1,
+transposicao_fim,SYN-PESSOA-009910,yasmni fogaca camara,Yasmin Fogaça Câmara,no_top5,1,0.75,1,1,1,
+transposicao_fim,SYN-PESSOA-009303,emanule mendonca fonseca,Emanuel Mendonça Fonseca,no_top5,1,0.7777778,1,1,0,
+transposicao_fim,SYN-PESSOA-002415,hellean cirino,Hellena Cirino,no_top5,1,0.6666667,1,1,0,
+transposicao_fim,SYN-PESSOA-009473,sophei novais cardoso,Sophie Novais Cardoso,no_top5,1,0.76,1,1,0,
+transposicao_fim,SYN-PESSOA-006022,aliec souza grande,Alice Souza Grande,no_top5,1,0.72727275,1,1,0,
+transposicao_fim,SYN-PESSOA-002873,alexai conceicao,Alexia Conceição,no_top5,1,0.7,1,1,0,
+erros_combinados,SYN-PESSOA-008621,toto sampaio,Otto Sampaio Carvalho,abaixo_do_limiar,,0.34615386,0,0,0,
+erros_combinados,SYN-PESSOA-006679,ain viana,Ian Viana Marques,abaixo_do_limiar,,0.2857143,0,0,0,
+erros_combinados,SYN-PESSOA-007361,elandro ribeiro,Leandro Ribeiro Cavalcanti,abaixo_do_limiar,,0.36666667,0,0,0,
+erros_combinados,SYN-PESSOA-000506,ivtor hugo,Vitor Hugo Martins,abaixo_do_limiar,,0.3043478,0,0,0,
+erros_combinados,SYN-PESSOA-005169,alrissa dias,Larissa Dias Siqueira,abaixo_do_limiar,,0.34615386,0,0,0,
+erros_combinados,SYN-PESSOA-008689,elvi andrade,Levi Andrade Pinto,abaixo_do_limiar,,0.39130434,0,0,0,
+erros_combinados,SYN-PESSOA-009268,nezo gabriel sales,Enzo Gabriel Sales Almeida,abaixo_do_limiar,,0.48387095,0,1,0,
+erros_combinados,SYN-PESSOA-009084,amtheus vieira,Matheus Vieira Garcia,abaixo_do_limiar,,0.42307693,0,0,0,
+erros_combinados,SYN-PESSOA-004749,natonio rios,Antônio Rios Teixeira,abaixo_do_limiar,,0.34615386,0,0,0,
+erros_combinados,SYN-PESSOA-007431,avlentim freitas,Valentim Freitas Leão,abaixo_do_limiar,,0.5,0,0,0,
+erros_combinados,SYN-PESSOA-009830,amria alice ramos,Maria Alice Ramos Macedo,abaixo_do_limiar,,0.53846157,0,0,0,
+erros_combinados,SYN-PESSOA-009656,ojao pedro jesus,João Pedro Jesus Cardoso,abaixo_do_limiar,,0.4642857,0,0,0,
+erros_combinados,SYN-PESSOA-006185,actarina correia,Catarina Correia Araújo,abaixo_do_limiar,,0.53846157,0,1,0,
+erros_combinados,SYN-PESSOA-000209,amria clara,Maria Clara Vieira,abaixo_do_limiar,,0.36363637,0,0,0,
+erros_combinados,SYN-PESSOA-006991,acleb rocha,Caleb Rocha Pimenta,abaixo_do_limiar,,0.33333334,0,0,0,
+erros_combinados,SYN-PESSOA-009269,naa carolina neves,Ana Carolina Neves Garcia,abaixo_do_limiar,,0.53571427,0,1,1,
+erros_combinados,SYN-PESSOA-006379,siadora cruz,Isadora Cruz Albuquerque,abaixo_do_limiar,,0.32142857,0,0,0,
+erros_combinados,SYN-PESSOA-008260,aysmin gomes,Yasmin Gomes Luz,abaixo_do_limiar,,0.42857143,0,0,0,
+erros_combinados,SYN-PESSOA-005099,nezo gabriel campos,Enzo Gabriel Campos Sampaio,abaixo_do_limiar,,0.516129,0,2,1,0.17307689999999998
+erros_combinados,SYN-PESSOA-005534,saafe fogaca,Asafe Fogaça Fernandes,abaixo_do_limiar,,0.34615386,0,0,0,
+sobrenome_omitido,SYN-PESSOA-001667,hadassa,Hadassa Monteiro,abaixo_do_limiar,,0.47058824,0,0,0,
+sobrenome_omitido,SYN-PESSOA-000008,henrique,Henrique Conceição,abaixo_do_limiar,,0.47368422,0,6,1,0.10714287
+sobrenome_omitido,SYN-PESSOA-000929,mariane,Mariane Abreu,no_top5,5,0.5714286,2,6,0,0.11188810999999999
+sobrenome_omitido,SYN-PESSOA-003411,bianca,Bianca Rodrigues,abaixo_do_limiar,,0.4117647,0,2,0,0.0
+sobrenome_omitido,SYN-PESSOA-001447,milena,Milena Mendonça,abaixo_do_limiar,,0.46666667,0,5,0,0.0
+sobrenome_omitido,SYN-PESSOA-001204,igor,Igor Nascimento,abaixo_do_limiar,,0.3125,0,0,0,
+sobrenome_omitido,SYN-PESSOA-001550,rodrigo,Rodrigo Ferreira,abaixo_do_limiar,,0.47058824,0,3,0,0.11188810999999999
+sobrenome_omitido,SYN-PESSOA-009574,henry gabriel carvalho,Henry Gabriel Carvalho Pereira,no_top5,3,0.7419355,1,11,1,0.20689654000000002
+sobrenome_omitido,SYN-PESSOA-005459,leandro monteiro,Leandro Monteiro Luz,no_top5,1,0.84210527,1,3,0,0.20210527
+sobrenome_omitido,SYN-PESSOA-008731,marina siqueira,Marina Siqueira Dias,no_top5,1,0.7619048,1,3,0,0.16190480000000007
+sobrenome_omitido,SYN-PESSOA-005934,fernanda rocha,Fernanda Rocha Macedo,no_top5,2,0.6818182,1,2,0,0.08288770000000001
+sobrenome_omitido,SYN-PESSOA-006793,matheus machado,Matheus Machado Sá,no_top5,1,0.8235294,1,2,0,0.18716579999999994
+sobrenome_omitido,SYN-PESSOA-006830,manuella rosa,Manuella Rosa Montenegro,no_top5,1,0.5833333,1,1,0,
+sobrenome_omitido,SYN-PESSOA-001637,ana liz,Ana Liz Nunes,no_top5,5,0.5714286,4,7,0,0.05128205999999991
+sobrenome_omitido,SYN-PESSOA-002555,stephany,Stephany Porto,no_top5,5,0.6,4,9,0,0.0
+sobrenome_omitido,SYN-PESSOA-007090,ian azevedo,Ian Azevedo Albuquerque,abaixo_do_limiar,,0.54545456,0,1,1,
+sobrenome_omitido,SYN-PESSOA-003339,aurora,Aurora Farias,abaixo_do_limiar,,0.5,0,6,0,0.053030299999999975
+sobrenome_omitido,SYN-PESSOA-005455,mateus cardoso,Mateus Cardoso Rios,no_top5,1,0.75,1,1,1,
+sobrenome_omitido,SYN-PESSOA-006445,joao gabriel rocha,João Gabriel Rocha Jesus,no_top5,1,0.7916667,1,5,0,0.2083333999999999
+sobrenome_omitido,SYN-PESSOA-002849,maria fernanda,Maria Fernanda Correia,fora_top5,11,0.6818182,6,27,0,0.039473699999999945
+abreviacao,SYN-PESSOA-000191,m. costela,Manuela Costela,no_top5,1,0.6,1,2,0,0.028571400000000025
+abreviacao,SYN-PESSOA-009136,n. barbosa ramos,Nina Barbosa Ramos,no_top5,1,0.75,1,3,1,0.013157899999999945
+abreviacao,SYN-PESSOA-006861,p. macedo costa,Pietro Macedo Costa,no_top5,1,0.6666667,1,4,0,0.047619059999999935
+abreviacao,SYN-PESSOA-008561,h. gabriel souza carvalho,Henry Gabriel Souza Carvalho,no_top5,1,0.8,1,6,0,0.20000000000000007
+abreviacao,SYN-PESSOA-006444,l. gabriel pires dias,Lucas Gabriel Pires Dias,no_top5,1,0.8,1,2,0,0.16000000000000003
+abreviacao,SYN-PESSOA-009813,e. fernandes siqueira,Eloá Fernandes Siqueira,no_top5,1,0.8,1,4,0,0.18709676000000008
+abreviacao,SYN-PESSOA-007671,b. silveira marques,Benicio Silveira Marques,no_top5,1,0.6923077,1,2,0,0.038461560000000006
+abreviacao,SYN-PESSOA-009311,l. marques neves,Lorena Marques Neves,no_top5,1,0.6666667,1,5,0,0.047619059999999935
+abreviacao,SYN-PESSOA-009754,g. siqueira farias,Giovanna Siqueira Farias,no_top5,2,0.65384614,1,4,0,0.04180606000000009
+abreviacao,SYN-PESSOA-000312,m. sales,Matheus Sales,abaixo_do_limiar,,0.46666667,0,0,0,
+abreviacao,SYN-PESSOA-009942,l. rezende jesus,Liam Rezende Jesus,no_top5,1,0.75,1,3,1,0.1413044
+abreviacao,SYN-PESSOA-003664,a. miguel peixoto,Arthur Miguel Peixoto,no_top5,1,0.6956522,1,1,0,
+abreviacao,SYN-PESSOA-001547,l. fernandes,Luana Fernandes,no_top5,3,0.64705884,3,11,0,0.0
+abreviacao,SYN-PESSOA-007951,b. caldeira camargo,Benício Caldeira Camargo,no_top5,4,0.6666667,1,7,0,0.03246752999999991
+abreviacao,SYN-PESSOA-006537,v. sales guerra,Valentina Sales Guerra,no_top5,5,0.6086956,1,6,0,0.03421054000000001
+abreviacao,SYN-PESSOA-007614,r. lucca nogueira farias,Ravi Lucca Nogueira Farias,no_top5,1,0.8214286,1,1,0,
+abreviacao,SYN-PESSOA-002919,d. sampaio,Daniela Sampaio,abaixo_do_limiar,,0.5294118,0,2,0,0.0
+abreviacao,SYN-PESSOA-000466,g. henrique lima,Gael Henrique Lima,no_top5,2,0.75,1,4,1,0.125
+abreviacao,SYN-PESSOA-008497,a. julia borges brito,Ana Julia Borges Brito,no_top5,1,0.82608694,1,3,0,0.17608694000000003
+abreviacao,SYN-PESSOA-000793,m. caldeira,Maya Caldeira,no_top5,1,0.6666667,1,9,0,0.023809569999999947
+homonimos_proximos,SYN-PESSOA-005585,maria luiza pereira mendonca,Maria Luiza Pereira Mendonça,no_top5,2,1.0,2,2,2,0.0
+homonimos_proximos,SYN-PESSOA-001660,ryan duarte,Ryan Duarte,no_top5,1,1.0,1,2,1,0.35714287
+homonimos_proximos,SYN-PESSOA-001067,ana monteiro,Ana Monteiro,no_top5,2,1.0,2,6,2,0.0
+homonimos_proximos,SYN-PESSOA-003129,luana pereira,Luana Pereira,no_top5,1,1.0,1,4,1,0.3125
+homonimos_proximos,SYN-PESSOA-003538,lucca rocha,Lucca Rocha,no_top5,2,1.0,2,3,2,0.0
+homonimos_proximos,SYN-PESSOA-003790,raul borges,Raul Borges,no_top5,1,1.0,1,2,1,0.4
+homonimos_proximos,SYN-PESSOA-003553,barbara borges,Bárbara Borges,no_top5,2,1.0,2,4,2,0.0
+homonimos_proximos,SYN-PESSOA-000143,eloah garcia,Eloah Garcia,no_top5,1,1.0,1,2,1,0.21428572999999995
+homonimos_proximos,SYN-PESSOA-000782,asafe lopes,Asafe Lopes,no_top5,2,1.0,2,2,2,0.0
+homonimos_proximos,SYN-PESSOA-000644,ravi sampaio,Ravi Sampaio,no_top5,1,1.0,1,2,1,0.26666665
+homonimos_proximos,SYN-PESSOA-001975,isis garcia,Ísis Garcia,no_top5,1,1.0,2,2,2,0.0
+homonimos_proximos,SYN-PESSOA-001419,eloa barros,Eloá Barros,no_top5,1,1.0,1,4,1,0.21428572999999995
+homonimos_proximos,SYN-PESSOA-002672,gael andrade,Gael Andrade,no_top5,1,1.0,2,3,2,0.0
+homonimos_proximos,SYN-PESSOA-002271,ana liz castro,Ana Liz Castro,no_top5,2,1.0,2,5,2,0.0
+homonimos_proximos,SYN-PESSOA-003375,nina brito,Nina Brito,no_top5,2,1.0,2,3,2,0.0
+homonimos_proximos,SYN-PESSOA-000639,isabel melo,Isabel Melo,no_top5,1,1.0,1,4,1,0.21428572999999995
+homonimos_proximos,SYN-PESSOA-001128,theo carvalho,Théo Carvalho,no_top5,1,1.0,2,4,2,0.0
+homonimos_proximos,SYN-PESSOA-000202,anthony camargo,Anthony Camargo,no_top5,1,1.0,2,5,2,0.0
+homonimos_proximos,SYN-PESSOA-002611,barbara borges,Bárbara Borges,no_top5,1,1.0,2,4,2,0.0
+homonimos_proximos,SYN-PESSOA-007318,olivia costa,Olívia Costa,no_top5,1,1.0,1,6,1,0.23529409999999995
+vizinho_ausente,,lavinia duarte fariai,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,amanda cruz motu,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,danilo leai,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,antonella montenegri,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,davi lucca pimenti,,negativa_sem_alvo,,,,2,0,0.0
+vizinho_ausente,,pietro teixeira macedi,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,maria liz siqueira cavalcanta,,negativa_sem_alvo,,,,2,2,0.0
+vizinho_ausente,,marcela pires nunei,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,rafaela barbosa novaei,,negativa_sem_alvo,,,,3,0,0.2566666999999999
+vizinho_ausente,,ayla almeida souso,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,paulo salei,,negativa_sem_alvo,,,,2,0,0.09890108999999991
+vizinho_ausente,,antonio nogueira arauje,,negativa_sem_alvo,,,,2,0,0.27333334
+vizinho_ausente,,enzo martini,,negativa_sem_alvo,,,,1,0,
+vizinho_ausente,,emanuelly dias nunei,,negativa_sem_alvo,,,,2,0,0.1118012100000001
+vizinho_ausente,,ana luiza novaes salee,,negativa_sem_alvo,,,,2,1,0.13586955999999994
+vizinho_ausente,,matteo pastoa,,negativa_sem_alvo,,,,3,3,0.0
+vizinho_ausente,,joao guilherme aparecidi,,negativa_sem_alvo,,,,2,0,0.18518520000000005
+vizinho_ausente,,ana carolina pinto mate,,negativa_sem_alvo,,,,2,0,0.05739129999999992
+vizinho_ausente,,benjamim caldeira souzu,,negativa_sem_alvo,,,,2,0,0.23076922
+vizinho_ausente,,gabriela silvi,,negativa_sem_alvo,,,,4,0,0.15359480000000003
+abreviado_ausente,,lavinia f.,,negativa_sem_alvo,,,,1,0,
+abreviado_ausente,,amanda m.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,danilo l.,,negativa_sem_alvo,,,,1,0,
+abreviado_ausente,,antonella m.,,negativa_sem_alvo,,,,5,1,0.0625
+abreviado_ausente,,leonardo t.,,negativa_sem_alvo,,,,1,1,
+abreviado_ausente,,davi p.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,leandro s.,,negativa_sem_alvo,,,,2,0,0.06666669999999997
+abreviado_ausente,,pietro m.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,maria c.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,marcela n.,,negativa_sem_alvo,,,,2,0,0.03749999999999998
+abreviado_ausente,,rafaela n.,,negativa_sem_alvo,,,,2,0,0.0
+abreviado_ausente,,danilo m.,,negativa_sem_alvo,,,,2,0,0.043956040000000085
+abreviado_ausente,,ayla s.,,negativa_sem_alvo,,,,1,0,
+abreviado_ausente,,paulo s.,,negativa_sem_alvo,,,,1,0,
+abreviado_ausente,,antonio a.,,negativa_sem_alvo,,,,2,0,0.0
+abreviado_ausente,,enzo m.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,emanuelly n.,,negativa_sem_alvo,,,,5,0,0.035947740000000006
+abreviado_ausente,,ana s.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,matteo p.,,negativa_sem_alvo,,,,0,0,
+abreviado_ausente,,joao a.,,negativa_sem_alvo,,,,0,0,
+recombinado_ausente,,lavinia mota,,negativa_sem_alvo,,,,1,0,
+recombinado_ausente,,amanda leao,,negativa_sem_alvo,,,,1,0,
+recombinado_ausente,,danilo montenegro,,negativa_sem_alvo,,,,2,0,0.17532466999999996
+recombinado_ausente,,antonella teixeira,,negativa_sem_alvo,,,,2,0,0.0
+recombinado_ausente,,leonardo pimenta,,negativa_sem_alvo,,,,0,0,
+recombinado_ausente,,pietro cavalcante,,negativa_sem_alvo,,,,3,0,0.050000000000000044
+recombinado_ausente,,maria nunes,,negativa_sem_alvo,,,,2,0,0.15588239999999998
+recombinado_ausente,,rafaela macedo,,negativa_sem_alvo,,,,2,0,0.061764700000000006
+recombinado_ausente,,danilo sousa,,negativa_sem_alvo,,,,4,0,0.0
+recombinado_ausente,,ayla sales,,negativa_sem_alvo,,,,1,0,
+recombinado_ausente,,paulo araujo,,negativa_sem_alvo,,,,1,0,
+recombinado_ausente,,antonio martins,,negativa_sem_alvo,,,,1,0,
+recombinado_ausente,,enzo nunes,,negativa_sem_alvo,,,,0,0,
+recombinado_ausente,,ana pastor,,negativa_sem_alvo,,,,3,0,0.08627450999999997
+recombinado_ausente,,matteo aparecida,,negativa_sem_alvo,,,,3,0,0.03079714
+recombinado_ausente,,joao mata,,negativa_sem_alvo,,,,1,1,
+recombinado_ausente,,ana cirino,,negativa_sem_alvo,,,,3,0,0.009287930000000055
+recombinado_ausente,,maria souza,,negativa_sem_alvo,,,,1,1,
+recombinado_ausente,,benjamim silva,,negativa_sem_alvo,,,,0,0,
+recombinado_ausente,,gabriela camara,,negativa_sem_alvo,,,,3,0,0.053030299999999975

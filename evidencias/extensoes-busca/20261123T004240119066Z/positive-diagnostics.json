@@ -1,0 +1,6113 @@
+[
+  {
+    "target": "SYN-PESSOA-002220",
+    "original": "Danilo Leão",
+    "term": "adnilo leao",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003560",
+    "original": "Paulo Sales",
+    "term": "apulo sales",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003518",
+    "original": "Enzo Martins",
+    "term": "nezo martins",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5294118
+    },
+    "target_score": 0.5294118,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001470",
+    "original": "Luan Gomes",
+    "term": "ulan gomes",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.46666667
+    },
+    "target_score": 0.46666667,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001740",
+    "original": "Ravy Vargas",
+    "term": "arvy vargas",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003940",
+    "original": "Yuri Sampaio",
+    "term": "uyri sampaio",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5294118
+    },
+    "target_score": 0.5294118,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001597",
+    "original": "Zoe Sales",
+    "term": "oze sales",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.42857143
+    },
+    "target_score": 0.42857143,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001862",
+    "original": "Erick Alves",
+    "term": "reick alves",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001250",
+    "original": "Yan Melo",
+    "term": "ayn melo",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.3846154
+    },
+    "target_score": 0.3846154,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001037",
+    "original": "Luiza Ramos",
+    "term": "uliza ramos",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001033",
+    "original": "Pietra Moura",
+    "term": "ipetra moura",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002504",
+    "original": "Rael Farias",
+    "term": "arel farias",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002765",
+    "original": "Clarice Melo",
+    "term": "lcarice melo",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5294118
+    },
+    "target_score": 0.5294118,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001193",
+    "original": "Luísa Silva",
+    "term": "ulisa silva",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003207",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001536",
+    "original": "Thomas Souza",
+    "term": "htomas souza",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5294118
+    },
+    "target_score": 0.5294118,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003145",
+    "original": "Ana Teixeira",
+    "term": "naa teixeira",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5294118
+    },
+    "target_score": 0.5294118,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001983",
+    "original": "Eloá Garcia",
+    "term": "leoa garcia",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003252",
+        "score": 0.7692308
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002251",
+    "original": "Laís Luz",
+    "term": "alis luz",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.41666666
+    },
+    "target_score": 0.41666666,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003531",
+    "original": "Maria Lopes",
+    "term": "amria lopes",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003726",
+    "original": "Paulo Sousa",
+    "term": "apulo sousa",
+    "stratum": "nomes_curtos",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004014",
+    "original": "Lavínia Duarte Farias",
+    "term": "alvinia duarte farias",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004014",
+        "score": 0.6923077
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6923077
+    },
+    "target_score": 0.6923077,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008026",
+    "original": "Amanda Cruz Mota",
+    "term": "maanda cruz mota",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008026",
+        "score": 0.65
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.65
+    },
+    "target_score": 0.65,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000835",
+    "original": "Antonella Montenegro",
+    "term": "natonella montenegro",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000835",
+        "score": 0.68
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000707",
+        "score": 0.56
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.12,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.68
+    },
+    "target_score": 0.68,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009048",
+    "original": "Leonardo Camargo Teixeira",
+    "term": "elonardo camargo teixeira",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009048",
+        "score": 0.73333335
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.73333335
+    },
+    "target_score": 0.73333335,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003498",
+    "original": "Davi Lucca Pimenta",
+    "term": "advi lucca pimenta",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003498",
+        "score": 0.65217394
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008853",
+        "score": 0.65217394
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.65217394
+    },
+    "target_score": 0.65217394,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001688",
+    "original": "Leandro Silveira",
+    "term": "elandro silveira",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001272",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001688",
+        "score": 0.61904764
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.61904764
+    },
+    "target_score": 0.61904764,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008806",
+    "original": "Pietro Teixeira Macedo",
+    "term": "ipetro teixeira macedo",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008806",
+        "score": 0.7037037
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008807",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.1322751000000001,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7037037
+    },
+    "target_score": 0.7037037,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009448",
+    "original": "Maria Liz Siqueira Cavalcante",
+    "term": "amria liz siqueira cavalcante",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009448",
+        "score": 0.7647059
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004366",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0980392000000001,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7647059
+    },
+    "target_score": 0.7647059,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007886",
+    "original": "Marcela Pires Nunes",
+    "term": "amrcela pires nunes",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007886",
+        "score": 0.65217394
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.65217394
+    },
+    "target_score": 0.65217394,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009817",
+    "original": "Rafaela Barbosa Novaes",
+    "term": "arfaela barbosa novaes",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009817",
+        "score": 0.7037037
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7037037
+    },
+    "target_score": 0.7037037,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004483",
+    "original": "Danilo Melo Macedo",
+    "term": "adnilo melo macedo",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004483",
+        "score": 0.61904764
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.61904764
+    },
+    "target_score": 0.61904764,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006867",
+    "original": "Ayla Almeida Sousa",
+    "term": "yala almeida sousa",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006867",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006866",
+        "score": 0.56
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.12181819999999999,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6818182
+    },
+    "target_score": 0.6818182,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009316",
+    "original": "Antônio Nogueira Araújo",
+    "term": "natonio nogueira araujo",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009316",
+        "score": 0.7692308
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7692308
+    },
+    "target_score": 0.7692308,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004469",
+    "original": "Emanuelly Dias Nunes",
+    "term": "meanuelly dias nunes",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004469",
+        "score": 0.68
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.68
+    },
+    "target_score": 0.68,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005916",
+    "original": "Ana Luiza Novaes Sales",
+    "term": "naa luiza novaes sales",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005916",
+        "score": 0.72
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.72
+    },
+    "target_score": 0.72,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001582",
+    "original": "Matteo Pastor",
+    "term": "amtteo pastor",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 3,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000336",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001582",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001756",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5555556
+    },
+    "target_score": 0.5555556,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 3,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000428",
+    "original": "João Guilherme Aparecida",
+    "term": "ojao guilherme aparecida",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000956",
+        "score": 0.8
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000428",
+        "score": 0.7241379
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008276",
+        "score": 0.625
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.07586210000000004,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7241379
+    },
+    "target_score": 0.7241379,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007274",
+    "original": "Ana Carolina Pinto Mata",
+    "term": "naa carolina pinto mata",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007274",
+        "score": 0.7407407
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000567",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.1851851,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7407407
+    },
+    "target_score": 0.7407407,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003381",
+    "original": "Maria Júlia Cirino",
+    "term": "amria julia cirino",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003311",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003381",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002719",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6363636
+    },
+    "target_score": 0.6363636,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007049",
+    "original": "Benjamim Caldeira Souza",
+    "term": "ebnjamim caldeira souza",
+    "stratum": "transposicao_inicio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007049",
+        "score": 0.71428573
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.71428573
+    },
+    "target_score": 0.71428573,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000101",
+    "original": "Gabriela Silva",
+    "term": "gabirela silva",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000101",
+        "score": 0.57894737
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.57894737
+    },
+    "target_score": 0.57894737,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004539",
+    "original": "Josué Garcia Câmara",
+    "term": "jouse garcia camara",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004539",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005810",
+        "score": 0.6086956
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004540",
+        "score": 0.56
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.05797109999999994,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004873",
+    "original": "Arthur Miguel Sales Barbosa",
+    "term": "arhtur miguel sales barbosa",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004873",
+        "score": 0.75
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009674",
+    "original": "Heloisa Cirino Pires",
+    "term": "heliosa cirino pires",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009674",
+        "score": 0.68
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.68
+    },
+    "target_score": 0.68,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006912",
+    "original": "Gabriela Sampaio Silveira",
+    "term": "gabirela sampaio silveira",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006912",
+        "score": 0.7241379
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7241379
+    },
+    "target_score": 0.7241379,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003827",
+    "original": "Ana Cecília Dias",
+    "term": "aan cecilia dias",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001077",
+        "score": 0.7647059
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003037",
+        "score": 0.7
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003827",
+        "score": 0.7
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0647059000000001,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7
+    },
+    "target_score": 0.7,
+    "eligible": true,
+    "rank": 3,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001702",
+    "original": "Cauã Caldeira",
+    "term": "cuaa caldeira",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001702",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5625
+    },
+    "target_score": 0.5625,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008036",
+    "original": "Juan Nunes Pimenta",
+    "term": "jaun nunes pimenta",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008036",
+        "score": 0.65217394
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008035",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0688406399999999,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.65217394
+    },
+    "target_score": 0.65217394,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009811",
+    "original": "Marcos Vinicius Marques Lopes",
+    "term": "macros vinicius marques lopes",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009811",
+        "score": 0.76666665
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000556",
+        "score": 0.6296296
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004617",
+        "score": 0.58064514
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.13703705,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.76666665
+    },
+    "target_score": 0.76666665,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003258",
+    "original": "João Guilherme Farias",
+    "term": "jaoo guilherme farias",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003258",
+        "score": 0.6923077
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009065",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009160",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008461",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.09230769999999999,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6923077
+    },
+    "target_score": 0.6923077,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009333",
+    "original": "Mariah Sá Fonseca",
+    "term": "mairah sa fonseca",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009333",
+        "score": 0.6363636
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6363636
+    },
+    "target_score": 0.6363636,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004761",
+    "original": "Caroline Rosa Barbosa",
+    "term": "carloine rosa barbosa",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004761",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009498",
+    "original": "Pietro Câmara Barros",
+    "term": "pitero camara barros",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009498",
+        "score": 0.68
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.68
+    },
+    "target_score": 0.68,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001623",
+    "original": "Ana Cecília Teixeira",
+    "term": "aan cecilia teixeira",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000911",
+        "score": 0.8095238
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001623",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001461",
+        "score": 0.65384614
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003673",
+        "score": 0.65384614
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009125",
+        "score": 0.6296296
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007220",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.059523800000000016,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.6296296,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003881",
+    "original": "Lívia Azevedo",
+    "term": "liiva azevedo",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000845",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003881",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5555556
+    },
+    "target_score": 0.5555556,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003850",
+    "original": "Davi Miguel Rocha",
+    "term": "dvai miguel rocha",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003850",
+        "score": 0.6363636
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6363636
+    },
+    "target_score": 0.6363636,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004661",
+    "original": "João Brito Leão",
+    "term": "jaoo brito leao",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004661",
+        "score": 0.6315789
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6315789
+    },
+    "target_score": 0.6315789,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007612",
+    "original": "Lucas Barbosa Fonseca",
+    "term": "luacs barbosa fonseca",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007612",
+        "score": 0.6923077
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008598",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008599",
+        "score": 0.58064514
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.07692305999999993,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6923077
+    },
+    "target_score": 0.6923077,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004314",
+    "original": "Luiz Miguel Carvalho Guerra",
+    "term": "liuz miguel carvalho guerra",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004314",
+        "score": 0.7419355
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7419355
+    },
+    "target_score": 0.7419355,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000029",
+    "original": "Evelyn Santos",
+    "term": "evleyn santos",
+    "stratum": "transposicao_meio",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000029",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5555556
+    },
+    "target_score": 0.5555556,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004447",
+    "original": "Hadassa Barros Mendes",
+    "term": "hadasas barros mendes",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004447",
+        "score": 0.76
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.76
+    },
+    "target_score": 0.76,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003067",
+    "original": "Manuella Peixoto",
+    "term": "manuelal peixoto",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003067",
+        "score": 0.7
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7
+    },
+    "target_score": 0.7,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005370",
+    "original": "Luana Conceição Nogueira",
+    "term": "luaan conceicao nogueira",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005370",
+        "score": 0.78571427
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005371",
+        "score": 0.6333333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005369",
+        "score": 0.61764705
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.15238097000000006,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.78571427
+    },
+    "target_score": 0.78571427,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002094",
+    "original": "Davi Rodrigues",
+    "term": "daiv rodrigues",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002094",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002164",
+        "score": 0.6315789
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003638",
+        "score": 0.6315789
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000719",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.03508779999999989,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009122",
+    "original": "Hadassa Cavalcanti Albuquerque",
+    "term": "hadasas cavalcanti albuquerque",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009122",
+        "score": 0.8181818
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009093",
+        "score": 0.64705884
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009092",
+        "score": 0.6388889
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009094",
+        "score": 0.62857145
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009123",
+        "score": 0.6111111
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009124",
+        "score": 0.575
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.17112295999999994,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8181818
+    },
+    "target_score": 0.8181818,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.6111111,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006618",
+    "original": "Daniel Rios Teixeira",
+    "term": "danile rios teixeira",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006618",
+        "score": 0.75
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006280",
+    "original": "Cecilia Sales Montenegro",
+    "term": "cecilai sales montenegro",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006280",
+        "score": 0.78571427
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.78571427
+    },
+    "target_score": 0.78571427,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008495",
+    "original": "Erick Azevedo Pimenta",
+    "term": "erikc azevedo pimenta",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008495",
+        "score": 0.76
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008686",
+        "score": 0.5925926
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008688",
+        "score": 0.5925926
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.16740739999999998,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.76
+    },
+    "target_score": 0.76,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003630",
+    "original": "Calebe Marques",
+    "term": "caleeb marques",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003630",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009658",
+    "original": "Eduarda Sampaio Moura",
+    "term": "eduarad sampaio moura",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009658",
+        "score": 0.76
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.76
+    },
+    "target_score": 0.76,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009028",
+    "original": "Gustavo Costa Mota",
+    "term": "gustaov costa mota",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009028",
+        "score": 0.7
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7
+    },
+    "target_score": 0.7,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007443",
+    "original": "Mathias Costa Nogueira",
+    "term": "mathisa costa nogueira",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007443",
+        "score": 0.7692308
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7692308
+    },
+    "target_score": 0.7692308,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000943",
+    "original": "Isabella Siqueira",
+    "term": "isabelal siqueira",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000943",
+        "score": 0.71428573
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003536",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.14285713,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.71428573
+    },
+    "target_score": 0.71428573,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004033",
+    "original": "Enzo Gabriel Camargo Fonseca",
+    "term": "enoz gabriel camargo fonseca",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004033",
+        "score": 0.8125
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8125
+    },
+    "target_score": 0.8125,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009910",
+    "original": "Yasmin Fogaça Câmara",
+    "term": "yasmni fogaca camara",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009910",
+        "score": 0.75
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009303",
+    "original": "Emanuel Mendonça Fonseca",
+    "term": "emanule mendonca fonseca",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009303",
+        "score": 0.7777778
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7777778
+    },
+    "target_score": 0.7777778,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002415",
+    "original": "Hellena Cirino",
+    "term": "hellean cirino",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002415",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009473",
+    "original": "Sophie Novais Cardoso",
+    "term": "sophei novais cardoso",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009473",
+        "score": 0.76
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.76
+    },
+    "target_score": 0.76,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006022",
+    "original": "Alice Souza Grande",
+    "term": "aliec souza grande",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006022",
+        "score": 0.72727275
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.72727275
+    },
+    "target_score": 0.72727275,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002873",
+    "original": "Alexia Conceição",
+    "term": "alexai conceicao",
+    "stratum": "transposicao_fim",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002873",
+        "score": 0.7
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7
+    },
+    "target_score": 0.7,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008621",
+    "original": "Otto Sampaio Carvalho",
+    "term": "toto sampaio",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.34615386
+    },
+    "target_score": 0.34615386,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006679",
+    "original": "Ian Viana Marques",
+    "term": "ain viana",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.2857143
+    },
+    "target_score": 0.2857143,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007361",
+    "original": "Leandro Ribeiro Cavalcanti",
+    "term": "elandro ribeiro",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.36666667
+    },
+    "target_score": 0.36666667,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000506",
+    "original": "Vitor Hugo Martins",
+    "term": "ivtor hugo",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.3043478
+    },
+    "target_score": 0.3043478,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005169",
+    "original": "Larissa Dias Siqueira",
+    "term": "alrissa dias",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.34615386
+    },
+    "target_score": 0.34615386,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008689",
+    "original": "Levi Andrade Pinto",
+    "term": "elvi andrade",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.39130434
+    },
+    "target_score": 0.39130434,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009268",
+    "original": "Enzo Gabriel Sales Almeida",
+    "term": "nezo gabriel sales",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002633",
+        "score": 0.59090906
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.48387095
+    },
+    "target_score": 0.48387095,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009084",
+    "original": "Matheus Vieira Garcia",
+    "term": "amtheus vieira",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.42307693
+    },
+    "target_score": 0.42307693,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-004749",
+    "original": "Antônio Rios Teixeira",
+    "term": "natonio rios",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.34615386
+    },
+    "target_score": 0.34615386,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007431",
+    "original": "Valentim Freitas Leão",
+    "term": "avlentim freitas",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009830",
+    "original": "Maria Alice Ramos Macedo",
+    "term": "amria alice ramos",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.53846157
+    },
+    "target_score": 0.53846157,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009656",
+    "original": "João Pedro Jesus Cardoso",
+    "term": "ojao pedro jesus",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.4642857
+    },
+    "target_score": 0.4642857,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006185",
+    "original": "Catarina Correia Araújo",
+    "term": "actarina correia",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001605",
+        "score": 0.65
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.53846157
+    },
+    "target_score": 0.53846157,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000209",
+    "original": "Maria Clara Vieira",
+    "term": "amria clara",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.36363637
+    },
+    "target_score": 0.36363637,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006991",
+    "original": "Caleb Rocha Pimenta",
+    "term": "acleb rocha",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.33333334
+    },
+    "target_score": 0.33333334,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009269",
+    "original": "Ana Carolina Neves Garcia",
+    "term": "naa carolina neves",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008240",
+        "score": 0.625
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.53571427
+    },
+    "target_score": 0.53571427,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006379",
+    "original": "Isadora Cruz Albuquerque",
+    "term": "siadora cruz",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.32142857
+    },
+    "target_score": 0.32142857,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008260",
+    "original": "Yasmin Gomes Luz",
+    "term": "aysmin gomes",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.42857143
+    },
+    "target_score": 0.42857143,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005099",
+    "original": "Enzo Gabriel Campos Sampaio",
+    "term": "nezo gabriel campos",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000666",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001024",
+        "score": 0.5769231
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.17307689999999998,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.516129
+    },
+    "target_score": 0.516129,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005534",
+    "original": "Asafe Fogaça Fernandes",
+    "term": "saafe fogaca",
+    "stratum": "erros_combinados",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.34615386
+    },
+    "target_score": 0.34615386,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001667",
+    "original": "Hadassa Monteiro",
+    "term": "hadassa",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.47058824
+    },
+    "target_score": 0.47058824,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000008",
+    "original": "Henrique Conceição",
+    "term": "henrique",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002424",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001666",
+        "score": 0.64285713
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002776",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003982",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000150",
+        "score": 0.5625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003232",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.10714287,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.47368422
+    },
+    "target_score": 0.47368422,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": 0.5625,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000929",
+    "original": "Mariane Abreu",
+    "term": "mariane",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001775",
+        "score": 0.72727275
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000717",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001563",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001719",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000929",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001569",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.11188810999999999,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5714286
+    },
+    "target_score": 0.5714286,
+    "eligible": true,
+    "rank": 5,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.5714286,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003411",
+    "original": "Bianca Rodrigues",
+    "term": "bianca",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001403",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003245",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.4117647
+    },
+    "target_score": 0.4117647,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001447",
+    "original": "Milena Mendonça",
+    "term": "milena",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001841",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002177",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003081",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001085",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001553",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.46666667
+    },
+    "target_score": 0.46666667,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": 0.5833333,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001204",
+    "original": "Igor Nascimento",
+    "term": "igor",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.3125
+    },
+    "target_score": 0.3125,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001550",
+    "original": "Rodrigo Ferreira",
+    "term": "rodrigo",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003960",
+        "score": 0.72727275
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000420",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003088",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.11188810999999999,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.47058824
+    },
+    "target_score": 0.47058824,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009574",
+    "original": "Henry Gabriel Carvalho Pereira",
+    "term": "henry gabriel carvalho",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 11,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000864",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008561",
+        "score": 0.79310346
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009574",
+        "score": 0.7419355
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002476",
+        "score": 0.65217394
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001843",
+        "score": 0.64
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003135",
+        "score": 0.64
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003771",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001186",
+        "score": 0.60714287
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001024",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009411",
+        "score": 0.56666666
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000522",
+        "score": 0.55172414
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.20689654000000002,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7419355
+    },
+    "target_score": 0.7419355,
+    "eligible": true,
+    "rank": 3,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.64,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005459",
+    "original": "Leandro Monteiro Luz",
+    "term": "leandro monteiro",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005459",
+        "score": 0.84210527
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009967",
+        "score": 0.64
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002732",
+        "score": 0.57894737
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.20210527,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.84210527
+    },
+    "target_score": 0.84210527,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008731",
+    "original": "Marina Siqueira Dias",
+    "term": "marina siqueira",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008731",
+        "score": 0.7619048
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001881",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003213",
+        "score": 0.5652174
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.16190480000000007,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7619048
+    },
+    "target_score": 0.7619048,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005934",
+    "original": "Fernanda Rocha Macedo",
+    "term": "fernanda rocha",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002148",
+        "score": 0.7647059
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005934",
+        "score": 0.6818182
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.08288770000000001,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6818182
+    },
+    "target_score": 0.6818182,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006793",
+    "original": "Matheus Machado Sá",
+    "term": "matheus machado",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006793",
+        "score": 0.8235294
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004092",
+        "score": 0.6363636
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.18716579999999994,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8235294
+    },
+    "target_score": 0.8235294,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006830",
+    "original": "Manuella Rosa Montenegro",
+    "term": "manuella rosa",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006830",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5833333
+    },
+    "target_score": 0.5833333,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001637",
+    "original": "Ana Liz Nunes",
+    "term": "ana liz",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 7,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003093",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003713",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003965",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001383",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001637",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002025",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002917",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.05128205999999991,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5714286
+    },
+    "target_score": 0.5714286,
+    "eligible": true,
+    "rank": 5,
+    "target_ties": 4,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.5714286,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002555",
+    "original": "Stephany Porto",
+    "term": "stephany",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 9,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000165",
+        "score": 0.64285713
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000695",
+        "score": 0.64285713
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002287",
+        "score": 0.64285713
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002049",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002555",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002631",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003807",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000447",
+        "score": 0.5625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002899",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6
+    },
+    "target_score": 0.6,
+    "eligible": true,
+    "rank": 5,
+    "target_ties": 4,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.6,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007090",
+    "original": "Ian Azevedo Albuquerque",
+    "term": "ian azevedo",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001388",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.54545456
+    },
+    "target_score": 0.54545456,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003339",
+    "original": "Aurora Farias",
+    "term": "aurora",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002471",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001893",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002679",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002913",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003367",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003473",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.053030299999999975,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5
+    },
+    "target_score": 0.5,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": 0.5833333,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005455",
+    "original": "Mateus Cardoso Rios",
+    "term": "mateus cardoso",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005455",
+        "score": 0.75
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006445",
+    "original": "João Gabriel Rocha Jesus",
+    "term": "joao gabriel rocha",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006445",
+        "score": 0.7916667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000762",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000526",
+        "score": 0.5652174
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003884",
+        "score": 0.5652174
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009253",
+        "score": 0.56
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.2083333999999999,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.7916667
+    },
+    "target_score": 0.7916667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.56,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002849",
+    "original": "Maria Fernanda Correia",
+    "term": "maria fernanda",
+    "stratum": "sobrenome_omitido",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 27,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000841",
+        "score": 0.7894737
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000103",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000999",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001249",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001831",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002435",
+        "score": 0.71428573
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003781",
+        "score": 0.71428573
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001117",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001409",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002757",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002849",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003161",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005002",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001771",
+        "score": 0.65217394
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003075",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009324",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001487",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001539",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001871",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009029",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.039473699999999945,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6818182
+    },
+    "target_score": 0.6818182,
+    "eligible": true,
+    "rank": 11,
+    "target_ties": 6,
+    "has_target_tie": true,
+    "diagnosis": "fora_top5",
+    "cutoff_top5": 0.75,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000191",
+    "original": "Manuela Costela",
+    "term": "m. costela",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000191",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001725",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.028571400000000025,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6
+    },
+    "target_score": 0.6,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009136",
+    "original": "Nina Barbosa Ramos",
+    "term": "n. barbosa ramos",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009136",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007884",
+        "score": 0.7368421
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007885",
+        "score": 0.6086956
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.013157899999999945,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006861",
+    "original": "Pietro Macedo Costa",
+    "term": "p. macedo costa",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006861",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004053",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004603",
+        "score": 0.59090906
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006860",
+        "score": 0.5652174
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.047619059999999935,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008561",
+    "original": "Henry Gabriel Souza Carvalho",
+    "term": "h. gabriel souza carvalho",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008561",
+        "score": 0.8
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000864",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001843",
+        "score": 0.5925926
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003135",
+        "score": 0.5925926
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003771",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001186",
+        "score": 0.56666666
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.20000000000000007,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8
+    },
+    "target_score": 0.8,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.5714286,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006444",
+    "original": "Lucas Gabriel Pires Dias",
+    "term": "l. gabriel pires dias",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006444",
+        "score": 0.8
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002174",
+        "score": 0.64
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.16000000000000003,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8
+    },
+    "target_score": 0.8,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009813",
+    "original": "Eloá Fernandes Siqueira",
+    "term": "e. fernandes siqueira",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009813",
+        "score": 0.8
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009814",
+        "score": 0.61290324
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009559",
+        "score": 0.56666666
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006334",
+        "score": 0.55172414
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.18709676000000008,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8
+    },
+    "target_score": 0.8,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007671",
+    "original": "Benicio Silveira Marques",
+    "term": "b. silveira marques",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007671",
+        "score": 0.6923077
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007670",
+        "score": 0.65384614
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.038461560000000006,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6923077
+    },
+    "target_score": 0.6923077,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009311",
+    "original": "Lorena Marques Neves",
+    "term": "l. marques neves",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009311",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005838",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006418",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005839",
+        "score": 0.59090906
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006417",
+        "score": 0.59090906
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.047619059999999935,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.59090906,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009754",
+    "original": "Giovanna Siqueira Farias",
+    "term": "g. siqueira farias",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008879",
+        "score": 0.6956522
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009754",
+        "score": 0.65384614
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008878",
+        "score": 0.64
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008880",
+        "score": 0.64
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.04180606000000009,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.65384614
+    },
+    "target_score": 0.65384614,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000312",
+    "original": "Matheus Sales",
+    "term": "m. sales",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.46666667
+    },
+    "target_score": 0.46666667,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-009942",
+    "original": "Liam Rezende Jesus",
+    "term": "l. rezende jesus",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009942",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008773",
+        "score": 0.6086956
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009943",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.1413044,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003664",
+    "original": "Arthur Miguel Peixoto",
+    "term": "a. miguel peixoto",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003664",
+        "score": 0.6956522
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6956522
+    },
+    "target_score": 0.6956522,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001547",
+    "original": "Luana Fernandes",
+    "term": "l. fernandes",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 2,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 11,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000343",
+        "score": 0.64705884
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000743",
+        "score": 0.64705884
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001547",
+        "score": 0.64705884
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003122",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000947",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002694",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001669",
+        "score": 0.57894737
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000561",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001986",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003079",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004062",
+        "score": 0.55
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.64705884
+    },
+    "target_score": 0.64705884,
+    "eligible": true,
+    "rank": 3,
+    "target_ties": 3,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.5882353,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007951",
+    "original": "Benício Caldeira Camargo",
+    "term": "b. caldeira camargo",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 7,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004284",
+        "score": 0.71428573
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004283",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007952",
+        "score": 0.6818182
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007951",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008118",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008119",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008120",
+        "score": 0.625
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.03246752999999991,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 4,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.625,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-006537",
+    "original": "Valentina Sales Guerra",
+    "term": "v. sales guerra",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009514",
+        "score": 0.68421054
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005259",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006539",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009513",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006537",
+        "score": 0.6086956
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005260",
+        "score": 0.5652174
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.03421054000000001,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6086956
+    },
+    "target_score": 0.6086956,
+    "eligible": true,
+    "rank": 5,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.6086956,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007614",
+    "original": "Ravi Lucca Nogueira Farias",
+    "term": "r. lucca nogueira farias",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007614",
+        "score": 0.8214286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.8214286
+    },
+    "target_score": 0.8214286,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002919",
+    "original": "Daniela Sampaio",
+    "term": "d. sampaio",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000475",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001401",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.5294118
+    },
+    "target_score": 0.5294118,
+    "eligible": false,
+    "rank": null,
+    "target_ties": 0,
+    "has_target_tie": false,
+    "diagnosis": "abaixo_do_limiar",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000466",
+    "original": "Gael Henrique Lima",
+    "term": "g. henrique lima",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001666",
+        "score": 0.875
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000466",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007321",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005015",
+        "score": 0.56
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.125,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.75
+    },
+    "target_score": 0.75,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-008497",
+    "original": "Ana Julia Borges Brito",
+    "term": "a. julia borges brito",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008497",
+        "score": 0.82608694
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002011",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001991",
+        "score": 0.5652174
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.17608694000000003,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.82608694
+    },
+    "target_score": 0.82608694,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000793",
+    "original": "Maya Caldeira",
+    "term": "m. caldeira",
+    "stratum": "abreviacao",
+    "normalization_only": false,
+    "exact_homonyms": 1,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 9,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000793",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001702",
+        "score": 0.64285713
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000019",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002335",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000833",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001533",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000892",
+        "score": 0.5625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002518",
+        "score": 0.5625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000638",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.023809569999999947,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 0.6666667
+    },
+    "target_score": 0.6666667,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.5882353,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-005585",
+    "original": "Maria Luiza Pereira Mendonça",
+    "term": "maria luiza pereira mendonca",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-005584",
+      "nome": "Maria Luiza Pereira Mendonça",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005584",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005585",
+        "score": 1.0
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001660",
+    "original": "Ryan Duarte",
+    "term": "ryan duarte",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-003286",
+      "nome": "Yan Duarte",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001660",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003286",
+        "score": 0.64285713
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.35714287,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001067",
+    "original": "Ana Monteiro",
+    "term": "ana monteiro",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-000391",
+      "nome": "Ana Monteiro",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000391",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001067",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000775",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007700",
+        "score": 0.61904764
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002875",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003633",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.5555556,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003129",
+    "original": "Luana Pereira",
+    "term": "luana pereira",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-000481",
+      "nome": "Luna Pereira",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003129",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000481",
+        "score": 0.6875
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001495",
+        "score": 0.6875
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002997",
+        "score": 0.6875
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.3125,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003538",
+    "original": "Lucca Rocha",
+    "term": "lucca rocha",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-003292",
+      "nome": "Lucca Rocha",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003292",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003538",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001138",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003790",
+    "original": "Raul Borges",
+    "term": "raul borges",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-003196",
+      "nome": "Rael Borges",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003790",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003196",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.4,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003553",
+    "original": "Bárbara Borges",
+    "term": "barbara borges",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-002611",
+      "nome": "Bárbara Borges",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002611",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003553",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004992",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006356",
+        "score": 0.61904764
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000143",
+    "original": "Eloah Garcia",
+    "term": "eloah garcia",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-001983",
+      "nome": "Eloá Garcia",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000143",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001983",
+        "score": 0.78571427
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.21428572999999995,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000782",
+    "original": "Asafe Lopes",
+    "term": "asafe lopes",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-000480",
+      "nome": "Asafe Lopes",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000480",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000782",
+        "score": 1.0
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000644",
+    "original": "Ravi Sampaio",
+    "term": "ravi sampaio",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-000910",
+      "nome": "Ravy Sampaio",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000644",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000910",
+        "score": 0.73333335
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.26666665,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001975",
+    "original": "Ísis Garcia",
+    "term": "isis garcia",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-002887",
+      "nome": "Isis Garcia",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001975",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002887",
+        "score": 1.0
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001419",
+    "original": "Eloá Barros",
+    "term": "eloa barros",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-001611",
+      "nome": "Eloah Barros",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001419",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001611",
+        "score": 0.78571427
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009597",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007641",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.21428572999999995,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002672",
+    "original": "Gael Andrade",
+    "term": "gael andrade",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-003548",
+      "nome": "Gael Andrade",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002672",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003548",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000822",
+        "score": 0.625
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002271",
+    "original": "Ana Liz Castro",
+    "term": "ana liz castro",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-000455",
+      "nome": "Anna Liz Castro",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001073",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002271",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000455",
+        "score": 0.8235294
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002795",
+        "score": 0.8235294
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004666",
+        "score": 0.6086956
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.6086956,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-003375",
+    "original": "Nina Brito",
+    "term": "nina brito",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-001361",
+      "nome": "Nina Brito",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001361",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003375",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008134",
+        "score": 0.6111111
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 2,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000639",
+    "original": "Isabel Melo",
+    "term": "isabel melo",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-002029",
+      "nome": "Isabela Melo",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000639",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002029",
+        "score": 0.78571427
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008524",
+        "score": 0.6111111
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004328",
+        "score": 0.57894737
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.21428572999999995,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-001128",
+    "original": "Théo Carvalho",
+    "term": "theo carvalho",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-002540",
+      "nome": "Théo Carvalho",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001128",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002540",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009410",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001214",
+        "score": 0.57894737
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-000202",
+    "original": "Anthony Camargo",
+    "term": "anthony camargo",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-000088",
+      "nome": "Antony Camargo",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000202",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002426",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000088",
+        "score": 0.7222222
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002112",
+        "score": 0.7222222
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005425",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.6666667,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-002611",
+    "original": "Bárbara Borges",
+    "term": "barbara borges",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 2,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-003553",
+      "nome": "Bárbara Borges",
+      "kind": "homonimo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002611",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003553",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004992",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006356",
+        "score": 0.61904764
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 2,
+    "has_target_tie": true,
+    "diagnosis": "no_top5",
+    "cutoff_top5": null,
+    "http_status": 200
+  },
+  {
+    "target": "SYN-PESSOA-007318",
+    "original": "Olívia Costa",
+    "term": "olivia costa",
+    "stratum": "homonimos_proximos",
+    "normalization_only": true,
+    "exact_homonyms": 1,
+    "controlled_neighbor": {
+      "id": "SYN-PESSOA-003371",
+      "nome": "Lívia Costa",
+      "kind": "nome_proximo"
+    },
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 6,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007318",
+        "score": 1.0
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-004766",
+        "score": 0.7647059
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005378",
+        "score": 0.68421054
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003371",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006758",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009958",
+        "score": 0.5652174
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.23529409999999995,
+    "identity_decision": false,
+    "target_scores": {
+      "atual": 1.0
+    },
+    "target_score": 1.0,
+    "eligible": true,
+    "rank": 1,
+    "target_ties": 1,
+    "has_target_tie": false,
+    "diagnosis": "no_top5",
+    "cutoff_top5": 0.65,
+    "http_status": 200
+  }
+]

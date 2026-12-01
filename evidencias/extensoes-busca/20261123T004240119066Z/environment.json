@@ -1,0 +1,88 @@
+{
+  "git_revision": "9ac779462b5ff12f6f227bcf1170ae7fe955a148",
+  "local_changes": " M Dockerfile\n M Makefile\n M README.md\n M compose.yaml\n M minicic/api.py\n M minicic/config.py\n M minicic/data.py\n M minicic/main.py\n M minicic/models.py\n M minicic/schemas.py\n M scripts/collect_evidence.py\n M scripts/demo.py\n M scripts/experiments.py\n M scripts/initialize.py\n M scripts/local_runtime.py\n M scripts/manage.py\n M tests/conftest.py\n M tests/test_api.py\n M tests/test_data.py\n M tests/test_evaluation.py\n M tests/test_partial3.py\n?? Apresentacao/\n?? RelatorioREF08Parcial4.pdf\n?? dados/\n?? docs/DOCKER_WORKSHOP.md\n?? docs/PARCIAL4.md\n?? docs/POPULACAO_FAMILIAR.md\n?? evidencias/docker-workshop/\n?? evidencias/extensoes-busca/\n?? evidencias/familiar-v2/\n?? evidencias/parcial4/\n?? migrations/versions/0003_family.py\n?? migrations/versions/0004_birth_name_search.py\n?? minicic/adversarial.py\n?? minicic/demography.py\n?? minicic/diagnostics.py\n?? minicic/family.py\n?? minicic/legacy_data.py\n?? minicic/population.py\n?? minicic/search.py\n?? requirements-analysis.txt\n?? scripts/benchmark_family.py\n?? scripts/diagnose_search.py\n?? scripts/family_evaluation.py\n?? scripts/partial4.py\n?? scripts/plot_search_extensions.py\n?? scripts/reset_population.py\n?? scripts/search_extensions.py\n?? tests/test_family.py\n?? tests/test_family_api.py\n?? tests/test_partial4.py\n?? tests/test_search_extensions.py\n",
+  "python": "3.10.12",
+  "platform": "Linux-6.12.3-061203-generic-x86_64-with-glibc2.35",
+  "postgresql": "17.11 (Ubuntu 17.11-1.pgdg22.04+2)",
+  "dependencies": {
+    "fastapi": "0.143.0",
+    "Faker": "40.43.0",
+    "SQLAlchemy": "2.0.54",
+    "psycopg": "3.3.6",
+    "httpx": "0.28.1",
+    "psutil": "7.2.0"
+  },
+  "population": {
+    "ext-dev": {
+      "profile": "familiar-v2",
+      "size": 1000,
+      "seed": 42,
+      "reference_date": "2026-01-01",
+      "rules": {
+        "union_min_age": 18,
+        "union_max_age": 75,
+        "max_partner_gap": 15,
+        "mother_min_age": 18,
+        "mother_max_age": 45,
+        "father_min_age": 18,
+        "father_max_age": 65,
+        "sibling_spacing_days": 300,
+        "children_weights": [
+          0.3,
+          0.5,
+          0.2
+        ],
+        "marriage_fraction": 0.7,
+        "adoption_fraction": 0.05,
+        "adoption_min_days": 30,
+        "adoption_max_age": 18,
+        "adopter_min_age": 18,
+        "adopter_child_gap": 18,
+        "generation_targets": [
+          0.4,
+          0.35,
+          0.25
+        ]
+      }
+    },
+    "ext-bench": {
+      "profile": "familiar-v2",
+      "size": 10000,
+      "seed": 42,
+      "reference_date": "2026-01-01",
+      "rules": {
+        "union_min_age": 18,
+        "union_max_age": 75,
+        "max_partner_gap": 15,
+        "mother_min_age": 18,
+        "mother_max_age": 45,
+        "father_min_age": 18,
+        "father_max_age": 65,
+        "sibling_spacing_days": 300,
+        "children_weights": [
+          0.3,
+          0.5,
+          0.2
+        ],
+        "marriage_fraction": 0.7,
+        "adoption_fraction": 0.05,
+        "adoption_min_days": 30,
+        "adoption_max_age": 18,
+        "adopter_min_age": 18,
+        "adopter_child_gap": 18,
+        "generation_targets": [
+          0.4,
+          0.35,
+          0.25
+        ]
+      }
+    },
+    "ext-legacy": {
+      "profile": "legado-v1",
+      "size": 1000,
+      "seed": 42,
+      "reference_date": "2026-01-01",
+      "rules": {}
+    }
+  }
+}

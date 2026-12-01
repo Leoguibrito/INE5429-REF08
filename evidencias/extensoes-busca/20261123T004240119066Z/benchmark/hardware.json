@@ -1,0 +1,8 @@
+{
+  "platform": "Linux-6.12.3-061203-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "cpu_logical": 16,
+  "cpu_physical": 8,
+  "memory_bytes": 33239793664,
+  "cpu_model": "AMD Ryzen 7 9700X 8-Core Processor"
+}

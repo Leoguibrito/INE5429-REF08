@@ -1,7 +1,0 @@
-{
-  "domain_select": "allowed",
-  "domain_update": "denied",
-  "audit_update": "denied",
-  "audit_delete": "denied",
-  "audit_select": "allowed"
-}

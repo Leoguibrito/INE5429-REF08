@@ -1,0 +1,32 @@
+{
+  "tests": {
+    "tests": 110,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "goals": {
+    "exact_correct": true,
+    "recall_at_5": true,
+    "p95_exact": true,
+    "p95_approximate": true,
+    "benchmark_http_success": true
+  },
+  "all_goals_met": true,
+  "functional_acceptance": true,
+  "operation_coverage": 1.0,
+  "history_preserved": true,
+  "secrets_scan": "passed",
+  "telemetry_valid": true,
+  "physical_failures_and_recovery": "passed",
+  "startup_and_role_checks": "passed",
+  "cleanup": {
+    "stopped_instances": [
+      "p4a",
+      "p4b",
+      "p4eval",
+      "p4falha"
+    ],
+    "errors": []
+  }
+}

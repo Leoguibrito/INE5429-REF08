@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "tests": 174,
+  "mortality_passed": true,
+  "quality": {
+    "overall": {
+      "n": 100,
+      "Recall@5": 1.0,
+      "MRR@20": 0.99
+    },
+    "by_stratum": {
+      "acentos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 1.0
+      },
+      "espacos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.95
+      },
+      "insercao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 1.0
+      },
+      "remocao_substituicao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 1.0
+      },
+      "transposicao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 1.0
+      }
+    },
+    "normalization_only": {
+      "n": 40,
+      "Recall@5": 1.0,
+      "MRR@20": 0.975
+    },
+    "requires_approximation": {
+      "n": 60,
+      "Recall@5": 1.0,
+      "MRR@20": 1.0
+    },
+    "negatives": {
+      "n": 20,
+      "with_candidates": 0
+    },
+    "exact_correct": 100,
+    "recall_goal_met": true,
+    "historical_benchmark": "not repeated; no latency claims for familiar-v2"
+  },
+  "preservation": true,
+  "docker": true,
+  "benchmark_new_profile": "not measured",
+  "slides": "see slides-review.json"
+}

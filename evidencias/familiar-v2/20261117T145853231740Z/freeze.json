@@ -1,0 +1,11 @@
+{
+  "profile": "familiar-v2",
+  "size": 10000,
+  "dataset_sha256": "8102ffd4198fd24a6c845254ddbb44ea1d756a16f0ee36ea3143ab78c597e8b8",
+  "query_seed": 405,
+  "queries_sha256": "e7f8e5105fa1a00f582fe38998655ba964a32f94173c298a77eb873a6b59d59c",
+  "threshold": 0.55,
+  "normalizer_sha256": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+  "created_utc": "2026-11-17T14:59:12.135429+00:00",
+  "selection": "100 positives; distinct targets; 20 per stratum; 20 negatives; no threshold tuning"
+}

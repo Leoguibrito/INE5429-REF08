@@ -1,0 +1,94 @@
+{
+  "rounds": [
+    {
+      "phase": "warmup",
+      "start_ns": 1794005028375080473,
+      "end_ns": 1794005058376263226,
+      "seconds": 30.0011826330001,
+      "requests": 150,
+      "rps": 4.999802902269793
+    },
+    {
+      "phase": "round1",
+      "start_ns": 1794005058376275139,
+      "end_ns": 1794005178376647116,
+      "seconds": 120.00037151599963,
+      "requests": 600,
+      "rps": 4.999984520214607
+    },
+    {
+      "phase": "round2",
+      "start_ns": 1794005178376656944,
+      "end_ns": 1794005298377700425,
+      "seconds": 120.00104213799978,
+      "requests": 600,
+      "rps": 4.9999565779604405
+    },
+    {
+      "phase": "round3",
+      "start_ns": 1794005298377714982,
+      "end_ns": 1794005418378810231,
+      "seconds": 120.00109389699992,
+      "requests": 600,
+      "rps": 4.999954421373823
+    }
+  ],
+  "by_round": {
+    "round1": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 5.240436499889256,
+        "p95_ms": 8.427109550143541
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.210232499824997,
+        "p95_ms": 9.157718350206778
+      }
+    },
+    "round2": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 5.319625500078473,
+        "p95_ms": 7.695732700153712
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.17420250023315,
+        "p95_ms": 8.633330099814884
+      }
+    },
+    "round3": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 5.357251000077667,
+        "p95_ms": 8.361355600072784
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.253095500142081,
+        "p95_ms": 9.179870949878932
+      }
+    }
+  },
+  "status_counts": {
+    "200": 1950
+  },
+  "resources": {
+    "api": {
+      "peak_pss_bytes": 63112192,
+      "peak_cpu_percent": 3.0
+    },
+    "postgresql": {
+      "peak_pss_bytes": 28971008,
+      "peak_cpu_percent": 2.0
+    }
+  },
+  "workload": "100 distinct exact targets; corresponding perturbed names for approximate; same sequence each round"
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.12.3-061203-generic-x86_64-with-glibc2.35",
+  "dependencies": {
+    "Faker": "40.43.0",
+    "fastapi": "0.143.0",
+    "SQLAlchemy": "2.0.54",
+    "alembic": "1.20.0",
+    "psycopg": "3.3.6",
+    "httpx": "0.28.1"
+  },
+  "git_revision": "9ac779462b5ff12f6f227bcf1170ae7fe955a148",
+  "git_status": " M Dockerfile\n M Makefile\n M README.md\n M compose.yaml\n M minicic/api.py\n M minicic/config.py\n M minicic/data.py\n M minicic/main.py\n M minicic/models.py\n M minicic/schemas.py\n M scripts/collect_evidence.py\n M scripts/demo.py\n M scripts/experiments.py\n M scripts/initialize.py\n M scripts/local_runtime.py\n M scripts/manage.py\n M tests/conftest.py\n M tests/test_api.py\n M tests/test_data.py\n M tests/test_evaluation.py\n M tests/test_partial3.py\n?? Apresentacao/\n?? RelatorioREF08Parcial4.pdf\n?? dados/\n?? docs/DOCKER_WORKSHOP.md\n?? docs/PARCIAL4.md\n?? docs/POPULACAO_FAMILIAR.md\n?? evidencias/docker-workshop/\n?? evidencias/familiar-v2/\n?? evidencias/parcial4/\n?? migrations/versions/0003_family.py\n?? minicic/demography.py\n?? minicic/family.py\n?? minicic/legacy_data.py\n?? minicic/population.py\n?? scripts/family_evaluation.py\n?? scripts/partial4.py\n?? scripts/reset_population.py\n?? tests/test_family.py\n?? tests/test_family_api.py\n?? tests/test_partial4.py\n",
+  "threshold": 0.55
+}

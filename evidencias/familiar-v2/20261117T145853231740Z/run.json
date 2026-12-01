@@ -1,0 +1,74 @@
+{
+  "status": "complete",
+  "created_utc": "2026-11-17T14:58:53.231794+00:00",
+  "instances": {
+    "familia-a": 8031,
+    "familia-b": 8032,
+    "familia-eval": 8033,
+    "familia-docker": 8034,
+    "familia-docker-legado": 8035
+  },
+  "source_hashes": {
+    "minicic/__init__.py": "facb609e7b74633dbb01926fde1f7259d2d78baccc4976088e32ac4a81e6e714",
+    "minicic/api.py": "3d36eb8668b8baa9eb1ef72329ba1fab9264dc59eb4ce32ceb3d7cfc6ea703c2",
+    "minicic/audit.py": "f7eb3462ab52a340e79828c8d93bc7a2403f70ea0b5b3caaca183da215764377",
+    "minicic/auth.py": "acec05b96eae67d23f6f76be9b5c2028db2e340b41c88d241e6145c55cafe59f",
+    "minicic/config.py": "b75ca3c5a79ed4135072d5f0db53c272946ae176bc27610a4fe69275f93fd529",
+    "minicic/data.py": "98ab4632e989f57f51fa3b800432d014ce01fc5a856374d64ce3f2f123d2be15",
+    "minicic/database.py": "370cdfe9d1ce03227536acdc9497b1eb608bb2465d52b964bcd55a2ff775e741",
+    "minicic/demography.py": "7ec43abbe4061083e51a44898c0d45bd179bd32eb00227bb569d542026241a6b",
+    "minicic/family.py": "66fd1dab52301df7d134091abd2defffce99a55d48a20498faca373aecef8207",
+    "minicic/legacy_data.py": "2cbcde56fb433ca555b0002c83abf9488b22683855b595600701ec4365949236",
+    "minicic/limiter.py": "5d7437228ae28e8027d7adfca80a49338f67e24a74576d34173642cfc961e00f",
+    "minicic/main.py": "10a19ea4717408a54368a7589262cb436fa644802432dc1c8d209611e3ffda74",
+    "minicic/models.py": "d003f4266fcfffc213b1d81a83dc83d36bec577becff991ca39bb4e7baacc0c4",
+    "minicic/normalization.py": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+    "minicic/population.py": "6e11331adef3483da38d89eae0be61a0b260a3ca9ecb12fb62192cd083f9642d",
+    "minicic/schemas.py": "a29f55e636fd12e6ef8b4b61588e6a230ea4676478c915a2d7aa67953f34720b",
+    "minicic/telemetry.py": "32bc6a2dd51e05bc630e6132ede7f2c0cbc76394c0c8c3e8ede41381b8abcbf0",
+    "scripts/bootstrap.py": "3bddcb75b21cfa91cfec552fe122f1a2a805e8d3566a037d405344039001f197",
+    "scripts/collect_evidence.py": "9687977ef1a3cd93704520e5745443a2a889d5cde56a12be3adde753a235e79b",
+    "scripts/demo.py": "cf25c7a15e4ad31668a9a75123d8a0021f12ebafae51112a06b3fb604342e501",
+    "scripts/experiments.py": "a5c8b401a88d058d802d61b7427af9879aedfc4276191337b3d50f33b997b577",
+    "scripts/family_evaluation.py": "7fa9804395a40c4fd00a97e58bf0b264f6743cf6512d4700b1a5764a77bcab56",
+    "scripts/initialize.py": "2239817d97a0105527bb6e7cb722aba92204c51f64f9bdcad887a6ffafaf132c",
+    "scripts/local_runtime.py": "3a9af911bf1695eecb8a1ec1b95850bda34f4db2e91e8c1960e87fe129401e13",
+    "scripts/manage.py": "b3b52ee0af0ae6a85055a1d88b3f517974cbbb8002c0d65dbf471d2c01642e38",
+    "scripts/partial4.py": "a366e7a204bdaebddeff9742b85a75cb8dfc07e3a6dbb976e00ce58c0f9ff670",
+    "scripts/reset_population.py": "7be8f565cfd97f326dd2744932164a745e6283f23dd404c3f71237259186330e",
+    "scripts/verify_partial3.py": "e8d26bfef3420c107abdb6128a4270d222b7cff539dae7b42725d09851bf543e",
+    "tests/conftest.py": "7a18b68970102bba6a4316273bf622357ea066c1dad88e3f7fc501780eefe0a9",
+    "tests/test_api.py": "d27c58b6845c93f2114e76a05df2d6965e067c2d037a5cf0f6bff3f567a860c4",
+    "tests/test_data.py": "087f5ebf0bcb805a4e9cc117c3e9de52db51730e45c9a50b40d53ff32bfc47f5",
+    "tests/test_evaluation.py": "7d4b9ef90f4ce4e9db7bf96f8706e08f874e14a80ae0f2d4ec1af3933cd84185",
+    "tests/test_family.py": "bfdd2e19dc80c69966a59ffc87b112eed90ded8f94f94219d541692ac98205f2",
+    "tests/test_family_api.py": "1feb7c2da3fe870f9ad1e13b3bb9e613e09e40c6bbd090c1aa70966ff7a39b3c",
+    "tests/test_partial3.py": "b76c9c682f780fa0f8939f5f2ce29d76044abcab5ebba49f2f60a8bfcac5b2db",
+    "tests/test_partial4.py": "fee1ba21d72b62c7d449388b9350e06c69f66a04c44136758bcced9f5c954f7f",
+    "tests/test_runtime_config.py": "953988aab3298b997be298766dacc1fe4100e2157483762d85dc73931e8c472b",
+    "migrations/env.py": "1be8f7b01a88bef282d61029e84902cc8388f88c4f3a37853b70edadc288b6e7",
+    "migrations/versions/0001_initial.py": "fdf322155da7646f12e6885b07b4d262a2e8ba82d71b81db497f696dd4eb4e7f",
+    "migrations/versions/0002_partial3.py": "3b6c086f54c1d242fe1edaac65e712baa96fd7e6380f29aa468ed0754e55332a",
+    "migrations/versions/0003_family.py": "2fafb6a976b41d75f68e2a96bbedc432c351185a5230d76d28d992883abe57a9",
+    "dados/demografia/ibge_tcm_2024_ambos.json": "70fa3a82b335c193d39adf9d0c8547c071fb2cc0a2e4e9aa6117d74d316f79c5",
+    "dados/demografia/ibge_tcm_2024_ambos.xlsx": "46271f7a0b3529a817cd912e4a2f86e9e6acca89b18746c9049fa9da1244dd36",
+    "Dockerfile": "02cbdc1fbf7f1747aaa3d7a42164d23e419554d5f61aebcb835213d602f5b78c",
+    "compose.yaml": "8bad135050709be32253518314de253e005932d7581aed69921420a00426fc14",
+    "requirements.lock": "ac1bf497ad2df659183285d4f3e0467389fa7d3fe83de0799a326ed511a86fb3"
+  },
+  "steps": {
+    "native": {
+      "passed": true,
+      "seconds": 26.028840269000284
+    },
+    "docker": {
+      "passed": true,
+      "seconds": 45.88544686900059
+    },
+    "final": {
+      "passed": true,
+      "seconds": 0.03405975399982708
+    }
+  },
+  "finished_utc": "2026-11-17T15:03:36.061547+00:00"
+}

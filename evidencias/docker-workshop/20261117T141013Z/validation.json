@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-17T14:10:13.442886+00:00",
+  "instance": "workshopdocker",
+  "port": 8021,
+  "threshold": 0.55,
+  "scope": "Docker Compose functional validation; historical native quality/performance unchanged",
+  "success": true,
+  "authentication_workaround": "temporary anonymous Docker config; user config unchanged",
+  "compose_version": "2.23.0-desktop.1",
+  "postgres_version": "17.11 (Debian 17.11-1.pgdg12+2)",
+  "api_uid": 1000,
+  "api_binding": "127.0.0.1:8021",
+  "http_cases": 14,
+  "recovery_seconds_after_database_healthy": 0.008123211000111041,
+  "api_pid_preserved": true,
+  "counts": {
+    "atos": 1200,
+    "eventos": 1200,
+    "participacoes": 1300,
+    "pessoas": 1000,
+    "serventias": 10
+  },
+  "cleanup": "containers and network stopped; named volumes retained",
+  "finished_utc": "2026-11-17T14:10:18.482845+00:00"
+}

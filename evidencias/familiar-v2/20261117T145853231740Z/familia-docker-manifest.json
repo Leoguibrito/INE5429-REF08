@@ -1,0 +1,81 @@
+{
+  "generator_version": "2.0.0",
+  "profile": "familiar-v2",
+  "python_version": "3.12.11",
+  "faker_version": "40.43.0",
+  "locale": "pt_BR",
+  "seed": 42,
+  "size": 1000,
+  "reference_date": "2026-01-01",
+  "rules": {
+    "union_min_age": 18,
+    "union_max_age": 75,
+    "max_partner_gap": 15,
+    "mother_min_age": 18,
+    "mother_max_age": 45,
+    "father_min_age": 18,
+    "father_max_age": 65,
+    "sibling_spacing_days": 300,
+    "children_weights": [
+      0.3,
+      0.5,
+      0.2
+    ],
+    "marriage_fraction": 0.7,
+    "adoption_fraction": 0.05,
+    "adoption_min_days": 30,
+    "adoption_max_age": 18,
+    "adopter_min_age": 18,
+    "adopter_child_gap": 18,
+    "generation_targets": [
+      0.4,
+      0.35,
+      0.25
+    ]
+  },
+  "demography": {
+    "source_url": "https://ftp.ibge.gov.br/Tabuas_Completas_de_Mortalidade/Tabuas_Completas_de_Mortalidade_2024/xlsx/ambos_os_sexos.xlsx",
+    "source_sha256": "46271f7a0b3529a817cd912e4a2f86e9e6acca89b18746c9049fa9da1244dd36",
+    "year": 2024,
+    "population": "ambos os sexos",
+    "units": "qx por mil; lx por 100000; ex anos",
+    "tail": "exponential residual at age 90 with mean ex(90)",
+    "normalized_sha256": "70fa3a82b335c193d39adf9d0c8547c071fb2cc0a2e4e9aa6117d74d316f79c5"
+  },
+  "counts": {
+    "atos": 1727,
+    "eventos": 1730,
+    "filiacoes": 1206,
+    "participacoes": 3290,
+    "pessoas": 1000,
+    "serventias": 10
+  },
+  "act_counts": {
+    "casamento": 275,
+    "nascimento": 1000,
+    "obito": 364,
+    "uniao_estavel": 88
+  },
+  "statistics": {
+    "generation_counts": {
+      "0": 400,
+      "1": 350,
+      "2": 250
+    },
+    "generation_target_fractions": [
+      0.4,
+      0.35,
+      0.25
+    ],
+    "adopted_people": 3,
+    "act_counts": {
+      "casamento": 275,
+      "nascimento": 1000,
+      "obito": 364,
+      "uniao_estavel": 88
+    },
+    "structural_violations": 0
+  },
+  "canonical_sha256": "688127022151fb8c0672cee469c166bcffeada58ae151a8d6cdb9871d665e183",
+  "canonical_format": "UTF-8 JSON; sorted tables, fields, keys; ISO dates; no operational data"
+}

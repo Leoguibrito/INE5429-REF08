@@ -1,0 +1,97 @@
+{
+  "cycles": [
+    {
+      "cycle": 1,
+      "seconds": 1.4896897629996602,
+      "a": {
+        "counts": {
+          "pessoas": 1000,
+          "serventias": 10,
+          "atos": 1200,
+          "participacoes": 1300,
+          "eventos": 1200
+        },
+        "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+      },
+      "b": {
+        "counts": {
+          "pessoas": 1000,
+          "serventias": 10,
+          "atos": 1200,
+          "participacoes": 1300,
+          "eventos": 1200
+        },
+        "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+      },
+      "b_credentials_unchanged": true
+    },
+    {
+      "cycle": 2,
+      "seconds": 1.4667275479996533,
+      "a": {
+        "counts": {
+          "pessoas": 1000,
+          "serventias": 10,
+          "atos": 1200,
+          "participacoes": 1300,
+          "eventos": 1200
+        },
+        "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+      },
+      "b": {
+        "counts": {
+          "pessoas": 1000,
+          "serventias": 10,
+          "atos": 1200,
+          "participacoes": 1300,
+          "eventos": 1200
+        },
+        "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+      },
+      "b_credentials_unchanged": true
+    },
+    {
+      "cycle": 3,
+      "seconds": 1.1855176140002186,
+      "a": {
+        "counts": {
+          "pessoas": 1000,
+          "serventias": 10,
+          "atos": 1200,
+          "participacoes": 1300,
+          "eventos": 1200
+        },
+        "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+      },
+      "b": {
+        "counts": {
+          "pessoas": 1000,
+          "serventias": 10,
+          "atos": 1200,
+          "participacoes": 1300,
+          "eventos": 1200
+        },
+        "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+      },
+      "b_credentials_unchanged": true
+    }
+  ],
+  "b_responses_during_reset": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "b_failures": [],
+  "cross_statuses": [
+    401,
+    401
+  ]
+}

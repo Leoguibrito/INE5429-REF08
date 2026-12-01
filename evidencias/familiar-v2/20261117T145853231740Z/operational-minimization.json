@@ -1,0 +1,14 @@
+{
+  "familia-a": {
+    "files_scanned": 5,
+    "forbidden_values_found": false
+  },
+  "familia-b": {
+    "files_scanned": 5,
+    "forbidden_values_found": false
+  },
+  "familia-eval": {
+    "files_scanned": 5,
+    "forbidden_values_found": false
+  }
+}

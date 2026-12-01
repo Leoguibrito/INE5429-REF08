@@ -1,0 +1,26 @@
+{
+  "pessoas": {
+    "SELECT": true,
+    "INSERT": false,
+    "UPDATE": false,
+    "DELETE": false
+  },
+  "filiacoes": {
+    "SELECT": true,
+    "INSERT": false,
+    "UPDATE": false,
+    "DELETE": false
+  },
+  "atos": {
+    "SELECT": true,
+    "INSERT": false,
+    "UPDATE": false,
+    "DELETE": false
+  },
+  "auditoria": {
+    "SELECT": true,
+    "INSERT": true,
+    "UPDATE": false,
+    "DELETE": false
+  }
+}

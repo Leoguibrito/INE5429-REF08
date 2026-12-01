@@ -1,0 +1,11 @@
+{
+  "threshold": 0.55,
+  "normalizer_sha256": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+  "api_sha256": "3f473fa888f71c2bd07a2aa44a0d8cffcd705345f6e95469420747bf7399162b",
+  "dataset_sha256": "6f76d86cf07b23e631cf70d7aeef36d13cadb076b190c5197dcd46e2460e000b",
+  "requirements_sha256": "ac1bf497ad2df659183285d4f3e0467389fa7d3fe83de0799a326ed511a86fb3",
+  "queries_sha256": "f90cb2b62ea4a4de29af9b1c2192157a9058589951c0c150e59e50062e0de427",
+  "previous_queries_sha256": "11da4f9f680a098b047b93380a0f514450cc6ad3372a6c8b16879d4b1cde9ac7",
+  "seed": 404,
+  "before_evaluation_utc": "2026-11-06T22:43:44.236040+00:00"
+}

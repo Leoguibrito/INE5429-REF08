@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-23T00:42:59.490095+00:00",
+  "profile": "familiar-v2",
+  "size": 10000,
+  "dataset_sha256": "8102ffd4198fd24a6c845254ddbb44ea1d756a16f0ee36ea3143ab78c597e8b8",
+  "queries_sha256": "27585d622a3ab39907294a6a35e690fb58a52030767ca17afd7074c8e0036912",
+  "benchmark_sequence_sha256": "067559b3bbe9219e398f14ba88aa5b877bf488d68d36460febd87cde3f000687",
+  "threshold": 0.55,
+  "campo_nome": "atual",
+  "seed": 2206,
+  "normalizer_sha256": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+  "configuration": "No fitting to these results; diagnostics use known targets only offline."
+}

@@ -1,7 +1,0 @@
-{
-  "credenciais_presentes_nas_evidencias_ou_logs": false,
-  "termo_de_busca_presente_no_log_api": false,
-  "uvicorn_access_log": false,
-  "privilegios_domino_api": "SELECT; INSERT/UPDATE/DELETE recusados por permissões",
-  "limite": "Verificação dos arquivos desta execução, sem garantia geral de auditoria ou imutabilidade."
-}

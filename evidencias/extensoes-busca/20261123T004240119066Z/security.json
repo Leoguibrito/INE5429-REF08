@@ -1,0 +1,12 @@
+{
+  "statuses": {
+    "401": 401,
+    "403": 403,
+    "422": 422,
+    "503": 503,
+    "429": 429
+  },
+  "recovered": 200,
+  "retry_after": 60,
+  "injection": "real INSERT revocation; restored in finally"
+}

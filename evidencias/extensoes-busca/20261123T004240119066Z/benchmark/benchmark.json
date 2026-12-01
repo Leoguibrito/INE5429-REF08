@@ -1,0 +1,144 @@
+{
+  "rounds": [
+    {
+      "phase": "warmup",
+      "seconds": 30.00108007,
+      "start_ns": 1795394587208196719,
+      "end_ns": 1795394617209276909,
+      "requests": 150,
+      "effective_rps": 4.99981999481394
+    },
+    {
+      "phase": "round1",
+      "seconds": 120.00728491799998,
+      "start_ns": 1795394617209456788,
+      "end_ns": 1795394737216742258,
+      "requests": 600,
+      "effective_rps": 4.999696480175976
+    },
+    {
+      "phase": "round2",
+      "seconds": 120.00068313399998,
+      "start_ns": 1795394737216908333,
+      "end_ns": 1795394857217592099,
+      "requests": 600,
+      "effective_rps": 4.999971536245372
+    },
+    {
+      "phase": "round3",
+      "seconds": 120.00175402599996,
+      "start_ns": 1795394857217762230,
+      "end_ns": 1795394977219516886,
+      "requests": 600,
+      "effective_rps": 4.999926916651586
+    }
+  ],
+  "by_round": {
+    "round1": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.721387499979414,
+        "p95_ms": 9.627990699971178,
+        "status_counts": {
+          "200": 300
+        },
+        "successful_rps": 2.499848240087988
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 7.691436499982274,
+        "p95_ms": 10.510904250017461,
+        "status_counts": {
+          "200": 300
+        },
+        "successful_rps": 2.499848240087988
+      }
+    },
+    "round2": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.441959499994709,
+        "p95_ms": 9.30251554999586,
+        "status_counts": {
+          "200": 300
+        },
+        "successful_rps": 2.499985768122686
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 7.429991999970298,
+        "p95_ms": 10.287906650037826,
+        "status_counts": {
+          "200": 300
+        },
+        "successful_rps": 2.499985768122686
+      }
+    },
+    "round3": {
+      "exata": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 6.509119499980898,
+        "p95_ms": 9.15841555001009,
+        "status_counts": {
+          "200": 300
+        },
+        "successful_rps": 2.499963458325793
+      },
+      "aproximada": {
+        "requests": 300,
+        "success": 300,
+        "p50_ms": 7.512845500002641,
+        "p95_ms": 10.789995499985142,
+        "status_counts": {
+          "200": 300
+        },
+        "successful_rps": 2.499963458325793
+      }
+    }
+  },
+  "status_counts": {
+    "200": 1950
+  },
+  "resources": {
+    "api": {
+      "peak_cpu_percent": 4.0,
+      "mean_cpu_percent": 2.0794871794871796,
+      "peak_pss_bytes": 64790528,
+      "peak_sum_rss_bytes": 83410944,
+      "complete_cpu_samples": 390,
+      "complete_pss_samples": 391
+    },
+    "postgresql": {
+      "peak_cpu_percent": 2.0,
+      "mean_cpu_percent": 0.5358974358974359,
+      "peak_pss_bytes": 32961536,
+      "peak_sum_rss_bytes": 116903936,
+      "complete_cpu_samples": 390,
+      "complete_pss_samples": 391
+    }
+  },
+  "goals": {
+    "p95_exata_ms": 500,
+    "p95_aproximada_ms": 1000
+  },
+  "latency_goals_met": true,
+  "all_http_200": true,
+  "configuration": {
+    "people": 10000,
+    "profile": "familiar-v2",
+    "threshold": 0.55,
+    "rps": 5,
+    "actors": 10,
+    "warmup_seconds": 30,
+    "round_seconds": 120,
+    "rounds": 3,
+    "telemetry": true,
+    "campo_nome": "atual",
+    "name_history_cost": "birth/all-name latency not measured by this benchmark"
+  }
+}

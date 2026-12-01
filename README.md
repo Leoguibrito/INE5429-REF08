@@ -6,7 +6,17 @@ Laboratório acadêmico INE5448/UFSC com dados inteiramente sintéticos. Impleme
 
 A busca agora aceita `campo_nome=atual|nascimento|todos`, em modo exato ou aproximado. O padrão mantém o contrato anterior. Nos modos novos, `correspondencias` informa qual nome correspondeu, preservando o nome atual e o identificador da pessoa; deduplicação ocorre antes da paginação.
 
-O protocolo `make extensions PYTHON=.venv/bin/python` prepara 160 positivos adversos, 60 negativas plausíveis, diagnósticos offline por consulta e o benchmark completo de dez mil pessoas familiares, além de testar nomes de nascimento no Linux e no Compose. Os resultados ficam em coleção independente, sem alterar as evidências anteriores. [Contrato, metodologia e comandos](docs/EXTENSOES_BUSCA.md). A coleta de 22/11/2026 aprovou 197 testes e 1.950 respostas HTTP 200 no benchmark. O conjunto adverso recuperou 109/160 alvos no top-5; são consultas diferentes da avaliação familiar anterior de 100/100. Gráficos e diagnósticos acompanham as evidências.
+O protocolo `make extensions PYTHON=.venv/bin/python` prepara 160 positivos adversos, 60 negativas plausíveis, diagnósticos offline por consulta e o benchmark completo de dez mil pessoas familiares, além de testar nomes de nascimento no Linux e no Compose. Os resultados ficam em coleção independente, sem alterar as evidências anteriores. [Contrato, metodologia e comandos](docs/EXTENSOES_BUSCA.md). A coleta de 22/11/2026 aprovou 197 testes e 1.950 respostas HTTP 200 no benchmark. O conjunto adverso recuperou 109/160 alvos no top-5; são consultas diferentes da avaliação familiar anterior de 100/100. Os diagnósticos e registros numéricos selecionados acompanham o repositório; os gráficos podem ser gerados com os scripts.
+
+## Evidências publicadas e reprodução
+
+O repositório mantém apenas uma [seleção documentada de evidências](evidencias/README.md): resultados consolidados, configuração/versões, consultas congeladas, demonstrações relevantes e registros numéricos que permitem conferir as métricas do artigo. Verifique a seleção sem iniciar serviços com `python3 evidencias/verificar.py`. O inventário `evidencias/artifact-hashes.json` registra tamanho e SHA-256 de cada arquivo selecionado.
+
+Tentativas incompletas, telemetria bruta, exportações operacionais dos resets, logs e gráficos duplicados ficam fora do versionamento. As cópias locais existentes são preservadas. Novas coletas geradas pelos scripts também ficam ignoradas até seleção explícita. As pastas publicadas são recortes de execuções concluídas, não diretórios completos para retomada; para repetir os experimentos, crie novas execuções pelos comandos documentados.
+
+Há duas entradas históricas necessárias: `evidencias/parcial3/queries.json`, lida pelos testes e protocolos de regressão, e `evidencias/familiar-v2/20261117T145853231740Z/queries.json`, usada para fixar a sequência do benchmark familiar. Elas permanecem versionadas. As evidências da Parcial 2 e os demais arquivos da Parcial 3 não são necessários à execução atual. Na Parcial 4 foi mantida apenas a seleção da coleta concluída.
+
+Código, dependências, configurações, fonte IBGE e sementes permitem reproduzir o procedimento. Dados determinísticos devem repetir contagens e hashes nas mesmas condições; latência e consumo de recursos variam conforme a máquina e a carga. Os scripts são a receita, e as evidências publicadas registram os resultados medidos. Credenciais nunca devem ser versionadas.
 
 ## População familiar: novas instâncias
 
@@ -37,6 +47,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/local_runtime.py prepare
 make unit PYTHON=.venv/bin/python
 make partial4 PYTHON=.venv/bin/python
+make report4
 ```
 
 Reserve **8011–8014**. O protocolo usa somente `p4a`, `p4b`, `p4eval` e `p4falha`; não opera sobre as instâncias das entregas anteriores. Executa migração/carga, testes PostgreSQL, parada real do banco, revogação/restauração de INSERT na auditoria, teste real da janela de 60 s, avaliação da busca, três rodadas de carga e três resets de A com B atendendo. Reconstrói somente a instância nomeada `p4a`, confirmando explicitamente seu nome. Auditoria e telemetria são arquivadas antes dos resets. A limpeza encerra os serviços do laboratório inclusive em falhas; as permissões temporariamente revogadas são restauradas.
@@ -109,20 +120,19 @@ A carga usa 5 req/s, dez credenciais, 30 s de aquecimento e três rodadas de 120
 
 As metas são locais e experimentais. Dados e perturbações artificiais, tamanho da amostra, homônimos e transposições limitam conclusões. Não há resolução de identidade, proteção contra administrador, limitador distribuído ou comprovação de conformidade jurídica. Redis, interface gráfica, Collector, federação e integração com outra PoC não foram incluídos.
 
-## Docker e relatório
+## Docker, relatório e histórico
 
 ```bash
 make up EQUIPE=a PORTA=8001
 make demo EQUIPE=a PORTA=8001 PYTHON=.venv/bin/python
 make down EQUIPE=a
-make report
+make report4
 ```
 
 Compose mantém dois serviços, API em loopback e banco sem porta publicada; o transporte de credenciais é selecionado sem reescrever arquivos nativos. Autenticação e arquivos operacionais usam volumes nomeados, evitando a diferença de UID dos bind mounts do Docker Desktop. Um contêiner temporário prepara esses volumes; a API permanente executa sem root. Os arquivos operacionais são copiados para `runtime/<equipe>/` após a inicialização e antes do encerramento. `down` preserva os volumes.
 
 **Execução com Docker validada em 17/11/2026:** PostgreSQL 17.11, perfil de mil pessoas, limiar 0,55, 14 casos HTTP aprovados, carga idempotente e recuperação após parada real do banco sem reinício da API. As métricas de qualidade e desempenho da Parcial 4 continuam sendo do Linux nativo. [Comandos e correções para Docker Desktop](docs/DOCKER_WORKSHOP.md). Evidências independentes em `evidencias/docker-workshop/20261117T141013Z/`. Não execute APIs nativas e Compose na mesma porta.
 
+O artigo final é entregue separadamente, com o endereço do repositório em anexo. As pastas `Relatorio/` e `Apresentacao/` ficam fora do Git; compilar documentos acadêmicos exige seus arquivos locais, `latexmk`, pdfLaTeX e Biber e não é requisito para executar a PoC. As entregas anteriores permanecem locais. A política da seleção versionada está em [evidencias/README.md](evidencias/README.md).
+
 `experiments.py`, `verify_partial3.py` e `collect_evidence.py` são executores históricos com destinos antigos; não são necessários para a Parcial 4. Não os execute para atualizar a entrega atual. O protocolo novo cria seu próprio inventário de preservação e não exige atualizar manualmente arquivos de entregas anteriores.
-
-O relatório utiliza o novo template em `Relatorio/main.tex`, bibliografia `ref.bib` e PDF `main.pdf`. Requer LaTeX, `latexmk` e Biber. Toda a pasta `Relatorio/` continua ignorada pelo Git conforme solicitado anteriormente; mantenha cópia dos artefatos ao distribuir a entrega. O limite antigo de três páginas não se aplica ao novo template integral.
-

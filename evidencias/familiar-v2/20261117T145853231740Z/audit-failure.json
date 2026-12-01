@@ -1,0 +1,12 @@
+{
+  "injection": "real PostgreSQL privilege revocation",
+  "failed": {
+    "ready": 503,
+    "family": 503,
+    "body": {
+      "error": "auditoria_indisponivel",
+      "request_id": "43bdd124-daa9-42a8-b57c-8283a9c2efc1"
+    }
+  },
+  "recovered": 200
+}

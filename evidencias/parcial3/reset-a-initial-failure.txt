@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/home/leoguibrito/Documents/UFSC/INE-TopicosEspeciais/TrabalhoREF08/scripts/local_runtime.py", line 228, in <module>
-    main()
-  File "/home/leoguibrito/Documents/UFSC/INE-TopicosEspeciais/TrabalhoREF08/scripts/local_runtime.py", line 208, in main
-    reset(values, args.confirm, args.output / "resets")
-  File "/home/leoguibrito/Documents/UFSC/INE-TopicosEspeciais/TrabalhoREF08/scripts/local_runtime.py", line 155, in reset
-    from minicic.data import generate_dataset, load_dataset, build_manifest
-ModuleNotFoundError: No module named 'minicic'

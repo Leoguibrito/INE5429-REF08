@@ -1,0 +1,69 @@
+{
+  "Client": {
+    "Platform": {
+      "Name": "Docker Engine - Community"
+    },
+    "CloudIntegration": "v1.0.35+desktop.5",
+    "Version": "28.1.1",
+    "ApiVersion": "1.43",
+    "DefaultAPIVersion": "1.49",
+    "GitCommit": "4eba377",
+    "GoVersion": "go1.23.8",
+    "Os": "linux",
+    "Arch": "amd64",
+    "BuildTime": "Fri Apr 18 09:52:18 2025",
+    "Context": "default"
+  },
+  "Server": {
+    "Platform": {
+      "Name": "Docker Desktop 4.25.1 (128006)"
+    },
+    "Components": [
+      {
+        "Name": "Engine",
+        "Version": "24.0.6",
+        "Details": {
+          "ApiVersion": "1.43",
+          "Arch": "amd64",
+          "BuildTime": "Mon Sep  4 12:32:16 2023",
+          "Experimental": "false",
+          "GitCommit": "1a79695",
+          "GoVersion": "go1.20.7",
+          "KernelVersion": "6.4.16-linuxkit",
+          "MinAPIVersion": "1.12",
+          "Os": "linux"
+        }
+      },
+      {
+        "Name": "containerd",
+        "Version": "1.6.22",
+        "Details": {
+          "GitCommit": "8165feabfdfe38c65b599c4993d227328c231fca"
+        }
+      },
+      {
+        "Name": "runc",
+        "Version": "1.1.8",
+        "Details": {
+          "GitCommit": "v1.1.8-0-g82f18fe"
+        }
+      },
+      {
+        "Name": "docker-init",
+        "Version": "0.19.0",
+        "Details": {
+          "GitCommit": "de40ad0"
+        }
+      }
+    ],
+    "Version": "24.0.6",
+    "ApiVersion": "1.43",
+    "MinAPIVersion": "1.12",
+    "GitCommit": "1a79695",
+    "GoVersion": "go1.20.7",
+    "Os": "linux",
+    "Arch": "amd64",
+    "KernelVersion": "6.4.16-linuxkit",
+    "BuildTime": "2023-09-04T12:32:16.000000000+00:00"
+  }
+}

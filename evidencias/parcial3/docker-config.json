@@ -1,7 +1,0 @@
-{
-  "configuration_valid": {
-    "a": true,
-    "b": true
-  },
-  "daemon_execution": "pending permission; not executed"
-}

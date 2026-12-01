@@ -1,0 +1,1571 @@
+[
+  {
+    "term": "lavinia duarte fariai",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004014",
+        "score": 0.8333333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "amanda cruz motu",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008026",
+        "score": 0.7894737
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "danilo leai",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002220",
+        "score": 0.71428573
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "antonella montenegri",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000835",
+        "score": 0.82608694
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "davi lucca pimenti",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003498",
+        "score": 0.8095238
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008853",
+        "score": 0.8095238
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "pietro teixeira macedi",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008806",
+        "score": 0.84
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "maria liz siqueira cavalcanta",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004366",
+        "score": 0.875
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009448",
+        "score": 0.875
+      }
+    ],
+    "top_score_ties": 2,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "marcela pires nunei",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007886",
+        "score": 0.85714287
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "rafaela barbosa novaei",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009817",
+        "score": 0.84
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000464",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001072",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.2566666999999999,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ayla almeida souso",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006867",
+        "score": 0.8
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "paulo salei",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003560",
+        "score": 0.71428573
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003758",
+        "score": 0.61538464
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.09890108999999991,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "antonio nogueira arauje",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-009316",
+        "score": 0.84
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006927",
+        "score": 0.56666666
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.27333334,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "enzo martini",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003518",
+        "score": 0.73333335
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "emanuelly dias nunei",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004469",
+        "score": 0.82608694
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002175",
+        "score": 0.71428573
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.1118012100000001,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ana luiza novaes salee",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005916",
+        "score": 0.875
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001019",
+        "score": 0.73913044
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.13586955999999994,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "matteo pastoa",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000336",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001582",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001756",
+        "score": 0.75
+      }
+    ],
+    "top_score_ties": 3,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "joao guilherme aparecidi",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000428",
+        "score": 0.8518519
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000956",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.18518520000000005,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ana carolina pinto mate",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007274",
+        "score": 0.84
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000567",
+        "score": 0.7826087
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.05739129999999992,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "benjamim caldeira souzu",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-007049",
+        "score": 0.84615386
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003262",
+        "score": 0.61538464
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.23076922,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "gabriela silvi",
+    "stratum": "vizinho_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000101",
+        "score": 0.7647059
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002334",
+        "score": 0.6111111
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001199",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003169",
+        "score": 0.5882353
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.15359480000000003,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "lavinia f.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003845",
+        "score": 0.61538464
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "amanda m.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "danilo l.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002220",
+        "score": 0.61538464
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "antonella m.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003049",
+        "score": 0.6875
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000271",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000755",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001587",
+        "score": 0.5555556
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003605",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": 0.0625,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "leonardo t.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000254",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "davi p.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "leandro s.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002156",
+        "score": 0.6666667
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002114",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.06666669999999997,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "pietro m.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "maria c.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "marcela n.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003945",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003355",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.03749999999999998,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "rafaela n.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002273",
+        "score": 0.6
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003905",
+        "score": 0.6
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "danilo m.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001620",
+        "score": 0.61538464
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000802",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.043956040000000085,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ayla s.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000061",
+        "score": 0.6666667
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "paulo s.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003758",
+        "score": 0.7
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "antonio a.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001294",
+        "score": 0.5714286
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001980",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "enzo m.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "emanuelly n.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 5,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003409",
+        "score": 0.64705884
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002981",
+        "score": 0.6111111
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000425",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002175",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-002345",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.035947740000000006,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ana s.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "matteo p.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "joao a.",
+    "stratum": "abreviado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "lavinia mota",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000525",
+        "score": 0.5555556
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "amanda leao",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005548",
+        "score": 0.6315789
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "danilo montenegro",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004514",
+        "score": 0.85714287
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003937",
+        "score": 0.6818182
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.17532466999999996,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "antonella teixeira",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000320",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000484",
+        "score": 0.6363636
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "leonardo pimenta",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "pietro cavalcante",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-001145",
+        "score": 0.8
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005691",
+        "score": 0.75
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008845",
+        "score": 0.64
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.050000000000000044,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "maria nunes",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000995",
+        "score": 0.7058824
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006293",
+        "score": 0.55
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.15588239999999998,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "rafaela macedo",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 2,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004008",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000448",
+        "score": 0.5882353
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.061764700000000006,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "danilo sousa",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 4,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-008324",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008584",
+        "score": 0.65
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000688",
+        "score": 0.625
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-003276",
+        "score": 0.5625
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.0,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ayla sales",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000061",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "paulo araujo",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-006109",
+        "score": 0.59090906
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "antonio martins",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-005449",
+        "score": 0.72727275
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "enzo nunes",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ana pastor",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000725",
+        "score": 0.73333335
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-009177",
+        "score": 0.64705884
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-008185",
+        "score": 0.57894737
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.08627450999999997,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "matteo aparecida",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-004653",
+        "score": 0.73913044
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-005632",
+        "score": 0.7083333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-000875",
+        "score": 0.5714286
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.03079714,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "joao mata",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002870",
+        "score": 0.625
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "ana cirino",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-000157",
+        "score": 0.5882353
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-001955",
+        "score": 0.57894737
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006073",
+        "score": 0.55
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.009287930000000055,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "maria souza",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 1,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-003299",
+        "score": 0.75
+      }
+    ],
+    "top_score_ties": 1,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "benjamim silva",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 0,
+    "top20": [],
+    "top_score_ties": 0,
+    "top_two_margin": null,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  },
+  {
+    "term": "gabriela camara",
+    "stratum": "recombinado_ausente",
+    "target": null,
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "threshold_configured": 0.55,
+    "threshold_real": 0.55,
+    "candidate_count": 3,
+    "top20": [
+      {
+        "pessoa_id": "SYN-PESSOA-002594",
+        "score": 0.6363636
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-006858",
+        "score": 0.5833333
+      },
+      {
+        "pessoa_id": "SYN-PESSOA-007347",
+        "score": 0.5833333
+      }
+    ],
+    "top_score_ties": 0,
+    "top_two_margin": 0.053030299999999975,
+    "identity_decision": false,
+    "diagnosis": "negativa_sem_alvo",
+    "rank": null,
+    "target_scores": null,
+    "target_ties": null,
+    "http_status": 200
+  }
+]

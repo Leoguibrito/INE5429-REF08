@@ -1,0 +1,12 @@
+{
+  "export": {
+    "export_failures": 0,
+    "queue_drops": 0,
+    "queue_capacity": 2048,
+    "sampling": "100%",
+    "metric_interval_seconds": 5
+  },
+  "http_counter": 1950,
+  "http_raw_count": 1950,
+  "valid": true
+}

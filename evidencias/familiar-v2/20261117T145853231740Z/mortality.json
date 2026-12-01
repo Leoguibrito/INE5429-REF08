@@ -1,0 +1,476 @@
+{
+  "n": 100000,
+  "seed": 404,
+  "mean_years": 76.70358757466288,
+  "ibge_e0": 76.6078836791978,
+  "mean_absolute_error": 0.0957038954650784,
+  "max_survival_deviation": 0.0019184495782949007,
+  "survival": [
+    {
+      "age": 0,
+      "observed": 1.0,
+      "expected": 1.0
+    },
+    {
+      "age": 1,
+      "observed": 0.98791,
+      "expected": 0.9877448708574613
+    },
+    {
+      "age": 2,
+      "observed": 0.98723,
+      "expected": 0.9870093916478917
+    },
+    {
+      "age": 3,
+      "observed": 0.9867,
+      "expected": 0.9864245439584312
+    },
+    {
+      "age": 4,
+      "observed": 0.98632,
+      "expected": 0.985957361193126
+    },
+    {
+      "age": 5,
+      "observed": 0.986,
+      "expected": 0.985580630657376
+    },
+    {
+      "age": 6,
+      "observed": 0.98568,
+      "expected": 0.985272092062423
+    },
+    {
+      "age": 7,
+      "observed": 0.9855,
+      "expected": 0.9850134227466383
+    },
+    {
+      "age": 8,
+      "observed": 0.9853,
+      "expected": 0.9847895233757566
+    },
+    {
+      "age": 9,
+      "observed": 0.98509,
+      "expected": 0.9845875125833317
+    },
+    {
+      "age": 10,
+      "observed": 0.98486,
+      "expected": 0.9843956891503666
+    },
+    {
+      "age": 11,
+      "observed": 0.98466,
+      "expected": 0.9842021306672499
+    },
+    {
+      "age": 12,
+      "observed": 0.98446,
+      "expected": 0.9839931035198678
+    },
+    {
+      "age": 13,
+      "observed": 0.98423,
+      "expected": 0.9837512619161587
+    },
+    {
+      "age": 14,
+      "observed": 0.98398,
+      "expected": 0.983452856092614
+    },
+    {
+      "age": 15,
+      "observed": 0.98354,
+      "expected": 0.9830667796213703
+    },
+    {
+      "age": 16,
+      "observed": 0.9829600000000001,
+      "expected": 0.982554387124795
+    },
+    {
+      "age": 17,
+      "observed": 0.98224,
+      "expected": 0.981877641920844
+    },
+    {
+      "age": 18,
+      "observed": 0.98148,
+      "expected": 0.9810128370437281
+    },
+    {
+      "age": 19,
+      "observed": 0.98056,
+      "expected": 0.9799617933651741
+    },
+    {
+      "age": 20,
+      "observed": 0.97941,
+      "expected": 0.9787583774642811
+    },
+    {
+      "age": 21,
+      "observed": 0.9779,
+      "expected": 0.9774489340397106
+    },
+    {
+      "age": 22,
+      "observed": 0.97662,
+      "expected": 0.9760768696381541
+    },
+    {
+      "age": 23,
+      "observed": 0.97548,
+      "expected": 0.9746699269676056
+    },
+    {
+      "age": 24,
+      "observed": 0.97405,
+      "expected": 0.9732374469160944
+    },
+    {
+      "age": 25,
+      "observed": 0.97231,
+      "expected": 0.9717803615010828
+    },
+    {
+      "age": 26,
+      "observed": 0.97107,
+      "expected": 0.9702953015225722
+    },
+    {
+      "age": 27,
+      "observed": 0.9695,
+      "expected": 0.9687819493307085
+    },
+    {
+      "age": 28,
+      "observed": 0.96799,
+      "expected": 0.967244564042743
+    },
+    {
+      "age": 29,
+      "observed": 0.96653,
+      "expected": 0.965689340948915
+    },
+    {
+      "age": 30,
+      "observed": 0.9652000000000001,
+      "expected": 0.9641227764143816
+    },
+    {
+      "age": 31,
+      "observed": 0.96365,
+      "expected": 0.9625475725890975
+    },
+    {
+      "age": 32,
+      "observed": 0.96204,
+      "expected": 0.9609614047109256
+    },
+    {
+      "age": 33,
+      "observed": 0.96058,
+      "expected": 0.9593570859029461
+    },
+    {
+      "age": 34,
+      "observed": 0.95918,
+      "expected": 0.9577228790994748
+    },
+    {
+      "age": 35,
+      "observed": 0.95744,
+      "expected": 0.9560447140287812
+    },
+    {
+      "age": 36,
+      "observed": 0.95593,
+      "expected": 0.9543069575041946
+    },
+    {
+      "age": 37,
+      "observed": 0.95416,
+      "expected": 0.9524939368458945
+    },
+    {
+      "age": 38,
+      "observed": 0.952,
+      "expected": 0.9505905758269487
+    },
+    {
+      "age": 39,
+      "observed": 0.95003,
+      "expected": 0.9485828796024167
+    },
+    {
+      "age": 40,
+      "observed": 0.94781,
+      "expected": 0.9464583923592284
+    },
+    {
+      "age": 41,
+      "observed": 0.94568,
+      "expected": 0.9442066268331405
+    },
+    {
+      "age": 42,
+      "observed": 0.94321,
+      "expected": 0.9418194701587673
+    },
+    {
+      "age": 43,
+      "observed": 0.94057,
+      "expected": 0.9392903541838906
+    },
+    {
+      "age": 44,
+      "observed": 0.93797,
+      "expected": 0.9366136802854287
+    },
+    {
+      "age": 45,
+      "observed": 0.93508,
+      "expected": 0.933782535528926
+    },
+    {
+      "age": 46,
+      "observed": 0.93199,
+      "expected": 0.9307870425518942
+    },
+    {
+      "age": 47,
+      "observed": 0.92879,
+      "expected": 0.9276128596862904
+    },
+    {
+      "age": 48,
+      "observed": 0.92528,
+      "expected": 0.9242400102552358
+    },
+    {
+      "age": 49,
+      "observed": 0.92171,
+      "expected": 0.9206440746325031
+    },
+    {
+      "age": 50,
+      "observed": 0.91783,
+      "expected": 0.9167969697860099
+    },
+    {
+      "age": 51,
+      "observed": 0.91403,
+      "expected": 0.9126692137216208
+    },
+    {
+      "age": 52,
+      "observed": 0.90943,
+      "expected": 0.9082318775748313
+    },
+    {
+      "age": 53,
+      "observed": 0.90412,
+      "expected": 0.9034578567231515
+    },
+    {
+      "age": 54,
+      "observed": 0.89894,
+      "expected": 0.898323264893259
+    },
+    {
+      "age": 55,
+      "observed": 0.89357,
+      "expected": 0.8928079349837538
+    },
+    {
+      "age": 56,
+      "observed": 0.88786,
+      "expected": 0.8868959469528287
+    },
+    {
+      "age": 57,
+      "observed": 0.88146,
+      "expected": 0.8805739972002493
+    },
+    {
+      "age": 58,
+      "observed": 0.87457,
+      "expected": 0.8738294600544072
+    },
+    {
+      "age": 59,
+      "observed": 0.86741,
+      "expected": 0.8666444570417872
+    },
+    {
+      "age": 60,
+      "observed": 0.8591,
+      "expected": 0.8589895009761475
+    },
+    {
+      "age": 61,
+      "observed": 0.85109,
+      "expected": 0.8508172058268294
+    },
+    {
+      "age": 62,
+      "observed": 0.84261,
+      "expected": 0.84205583377901
+    },
+    {
+      "age": 63,
+      "observed": 0.83342,
+      "expected": 0.8326163528011195
+    },
+    {
+      "age": 64,
+      "observed": 0.8230999999999999,
+      "expected": 0.8224018524135113
+    },
+    {
+      "age": 65,
+      "observed": 0.81256,
+      "expected": 0.8113298395717049
+    },
+    {
+      "age": 66,
+      "observed": 0.8008,
+      "expected": 0.7993612368830338
+    },
+    {
+      "age": 67,
+      "observed": 0.78843,
+      "expected": 0.7865115504217051
+    },
+    {
+      "age": 68,
+      "observed": 0.77439,
+      "expected": 0.7728581269226604
+    },
+    {
+      "age": 69,
+      "observed": 0.76004,
+      "expected": 0.7585059259406877
+    },
+    {
+      "age": 70,
+      "observed": 0.74427,
+      "expected": 0.7435381120988833
+    },
+    {
+      "age": 71,
+      "observed": 0.72865,
+      "expected": 0.7279741812472608
+    },
+    {
+      "age": 72,
+      "observed": 0.7127,
+      "expected": 0.7117243372117296
+    },
+    {
+      "age": 73,
+      "observed": 0.69558,
+      "expected": 0.6946064707255761
+    },
+    {
+      "age": 74,
+      "observed": 0.6777299999999999,
+      "expected": 0.67637456121823
+    },
+    {
+      "age": 75,
+      "observed": 0.6581600000000001,
+      "expected": 0.6567684843621928
+    },
+    {
+      "age": 76,
+      "observed": 0.63739,
+      "expected": 0.6355972286199183
+    },
+    {
+      "age": 77,
+      "observed": 0.61453,
+      "expected": 0.6127733007673393
+    },
+    {
+      "age": 78,
+      "observed": 0.58978,
+      "expected": 0.5883485607583543
+    },
+    {
+      "age": 79,
+      "observed": 0.56357,
+      "expected": 0.5624738361315273
+    },
+    {
+      "age": 80,
+      "observed": 0.53557,
+      "expected": 0.5353006743408335
+    },
+    {
+      "age": 81,
+      "observed": 0.50725,
+      "expected": 0.5069185765579795
+    },
+    {
+      "age": 82,
+      "observed": 0.47768999999999995,
+      "expected": 0.47727270487161877
+    },
+    {
+      "age": 83,
+      "observed": 0.4474,
+      "expected": 0.4462150209197351
+    },
+    {
+      "age": 84,
+      "observed": 0.41418,
+      "expected": 0.41362312666747236
+    },
+    {
+      "age": 85,
+      "observed": 0.38056999999999996,
+      "expected": 0.3795277655108593
+    },
+    {
+      "age": 86,
+      "observed": 0.34504999999999997,
+      "expected": 0.34431821052869727
+    },
+    {
+      "age": 87,
+      "observed": 0.30949000000000004,
+      "expected": 0.3087428745104004
+    },
+    {
+      "age": 88,
+      "observed": 0.275,
+      "expected": 0.27379900832697635
+    },
+    {
+      "age": 89,
+      "observed": 0.24114999999999998,
+      "expected": 0.24049227328312928
+    },
+    {
+      "age": 90,
+      "observed": 0.21116999999999997,
+      "expected": 0.2095158581867781
+    }
+  ],
+  "passed": true,
+  "scope": "Unconditional sampler; not the censored family population",
+  "source": {
+    "source_url": "https://ftp.ibge.gov.br/Tabuas_Completas_de_Mortalidade/Tabuas_Completas_de_Mortalidade_2024/xlsx/ambos_os_sexos.xlsx",
+    "source_sha256": "46271f7a0b3529a817cd912e4a2f86e9e6acca89b18746c9049fa9da1244dd36",
+    "year": 2024,
+    "population": "ambos os sexos",
+    "units": "qx por mil; lx por 100000; ex anos",
+    "tail": "exponential residual at age 90 with mean ex(90)",
+    "normalized_sha256": "70fa3a82b335c193d39adf9d0c8547c071fb2cc0a2e4e9aa6117d74d316f79c5"
+  }
+}

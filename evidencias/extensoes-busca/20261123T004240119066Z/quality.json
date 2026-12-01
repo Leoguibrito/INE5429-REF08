@@ -1,0 +1,74 @@
+{
+  "overall": {
+    "n": 160,
+    "Recall@5": 0.68125,
+    "MRR@20": 0.5946306818181819
+  },
+  "by_stratum": {
+    "abreviacao": {
+      "n": 20,
+      "Recall@5": 0.9,
+      "MRR@20": 0.7391666666666666
+    },
+    "erros_combinados": {
+      "n": 20,
+      "Recall@5": 0.0,
+      "MRR@20": 0.0
+    },
+    "homonimos_proximos": {
+      "n": 20,
+      "Recall@5": 1.0,
+      "MRR@20": 0.825
+    },
+    "nomes_curtos": {
+      "n": 20,
+      "Recall@5": 0.0,
+      "MRR@20": 0.0
+    },
+    "sobrenome_omitido": {
+      "n": 20,
+      "Recall@5": 0.55,
+      "MRR@20": 0.3762121212121212
+    },
+    "transposicao_fim": {
+      "n": 20,
+      "Recall@5": 1.0,
+      "MRR@20": 1.0
+    },
+    "transposicao_inicio": {
+      "n": 20,
+      "Recall@5": 1.0,
+      "MRR@20": 0.9
+    },
+    "transposicao_meio": {
+      "n": 20,
+      "Recall@5": 1.0,
+      "MRR@20": 0.9166666666666666
+    }
+  },
+  "diagnoses": {
+    "abaixo_do_limiar": 50,
+    "no_top5": 109,
+    "fora_top5": 1
+  },
+  "positives_with_target_ties": 23,
+  "negatives": {
+    "n": 60,
+    "with_candidates": 49,
+    "by_stratum": {
+      "abreviado_ausente": {
+        "n": 20,
+        "with_candidates": 12
+      },
+      "recombinado_ausente": {
+        "n": 20,
+        "with_candidates": 17
+      },
+      "vizinho_ausente": {
+        "n": 20,
+        "with_candidates": 20
+      }
+    }
+  },
+  "scope": "Retrieval only. Hard negatives have no exact corpus name. A returned candidate is not an identity decision."
+}

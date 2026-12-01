@@ -1,0 +1,24 @@
+{
+  "export": {
+    "export_failures": 0,
+    "queue_drops": 0,
+    "queue_capacity": 2048,
+    "sampling": "100%",
+    "metric_interval_seconds": 5
+  },
+  "windows": {
+    "round1": {
+      "counter_difference": 600,
+      "alignment": "periodic five-second export; HTTP is exact reference"
+    },
+    "round2": {
+      "counter_difference": 600,
+      "alignment": "periodic five-second export; HTTP is exact reference"
+    },
+    "round3": {
+      "counter_difference": 600,
+      "alignment": "periodic five-second export; HTTP is exact reference"
+    }
+  },
+  "valid": true
+}

@@ -1,0 +1,14 @@
+{
+  "domain_read": "allowed",
+  "audit_read": "allowed",
+  "domain_update": "denied",
+  "audit_update": "denied",
+  "audit_delete": "denied",
+  "audit_insert": "allowed",
+  "elevated_role_flags": {
+    "rolsuper": false,
+    "rolcreatedb": false,
+    "rolcreaterole": false,
+    "rolreplication": false
+  }
+}

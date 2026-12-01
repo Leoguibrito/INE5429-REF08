@@ -1,1 +1,0 @@
-Demonstração aprovada: 14 requisições; evidência em evidencias/parcial3/demo.json.

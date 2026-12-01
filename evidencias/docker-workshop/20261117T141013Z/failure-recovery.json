@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/health/ready",
+    "status": 200,
+    "instance": "workshopdocker"
+  },
+  {
+    "path": "/health/live",
+    "status": 200,
+    "instance": "workshopdocker"
+  },
+  {
+    "path": "/health/ready",
+    "status": 503,
+    "instance": "workshopdocker"
+  },
+  {
+    "path": "/api/v1/atos",
+    "status": 503,
+    "instance": "workshopdocker"
+  },
+  {
+    "path": "/health/ready",
+    "status": 200,
+    "instance": "workshopdocker"
+  },
+  {
+    "path": "/api/v1/atos",
+    "status": 200,
+    "instance": "workshopdocker"
+  }
+]

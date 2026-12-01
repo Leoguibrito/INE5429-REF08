@@ -1,0 +1,41 @@
+{
+  "familia-a": {
+    "ready": 200,
+    "instance": "familia-a",
+    "operations": 8,
+    "api_version": "0.5.0",
+    "postgres": "17.11 (Ubuntu 17.11-1.pgdg22.04+2)"
+  },
+  "familia-b": {
+    "ready": 200,
+    "instance": "familia-b",
+    "operations": 8,
+    "api_version": "0.5.0",
+    "postgres": "17.11 (Ubuntu 17.11-1.pgdg22.04+2)"
+  },
+  "familia-eval": {
+    "ready": 200,
+    "instance": "familia-eval",
+    "operations": 8,
+    "api_version": "0.5.0",
+    "postgres": "17.11 (Ubuntu 17.11-1.pgdg22.04+2)"
+  },
+  "familia-docker": {
+    "ready": 200,
+    "instance": "familia-docker",
+    "operations": 8,
+    "api_version": "0.5.0",
+    "uid": 1000,
+    "python": "3.12.11",
+    "threshold": "0.55"
+  },
+  "familia-docker-legado": {
+    "ready": 200,
+    "instance": "familia-docker-legado",
+    "operations": 8,
+    "api_version": "0.5.0",
+    "uid": 1000,
+    "python": "3.12.11",
+    "threshold": "0.55"
+  }
+}

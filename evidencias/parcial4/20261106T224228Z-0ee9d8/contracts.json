@@ -1,0 +1,1581 @@
+{
+  "operation_count": 7,
+  "coverage": 1.0,
+  "matrix": {
+    "GET /api/v1/atos": [
+      200,
+      401,
+      403,
+      422,
+      429,
+      503
+    ],
+    "GET /api/v1/atos/{ato_id}": [
+      200,
+      401,
+      403,
+      404,
+      429,
+      503
+    ],
+    "GET /api/v1/atos/{ato_id}/eventos": [
+      200,
+      401,
+      403,
+      404,
+      422,
+      429,
+      503
+    ],
+    "GET /api/v1/auditoria": [
+      200,
+      401,
+      403,
+      422,
+      429,
+      503
+    ],
+    "GET /api/v1/busca": [
+      200,
+      401,
+      403,
+      422,
+      429,
+      503
+    ],
+    "GET /health/live": [
+      200
+    ],
+    "GET /health/ready": [
+      200,
+      503
+    ]
+  },
+  "not_applicable": {
+    "GET /health/live": "Process-only probe; database failures do not change its response",
+    "404": "Only individual act/event operations address a potentially absent resource"
+  },
+  "records": [
+    {
+      "case": "/api/v1/atos",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "3149bcdb-b572-4ea6-9eca-9a1aee42b9b6",
+      "error": null
+    },
+    {
+      "case": "/api/v1/atos",
+      "operation": "GET /api/v1/atos",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4a",
+      "request_id": "520e1d8c-bfa4-4fca-8174-0f96db5099e4",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "/api/v1/atos",
+      "operation": "GET /api/v1/atos",
+      "status": 403,
+      "expected": 403,
+      "instance": "p4a",
+      "request_id": "20cba359-0013-49b7-98c3-2e908cb078f5",
+      "error": "acesso_negado"
+    },
+    {
+      "case": "/api/v1/atos",
+      "operation": "GET /api/v1/atos",
+      "status": 422,
+      "expected": 422,
+      "instance": "p4a",
+      "request_id": "812f5820-715a-4337-a067-93438cc3e5af",
+      "error": "entrada_invalida"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "11fe257e-d219-44f5-9221-a17f5fd87b88",
+      "error": null
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4a",
+      "request_id": "0cabe85a-38ce-42f5-957e-694d8e3f7c92",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 403,
+      "expected": 403,
+      "instance": "p4a",
+      "request_id": "d92a4647-da3f-42a7-8cd1-1613c39ac44b",
+      "error": "acesso_negado"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001/eventos",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b56fb935-952e-4fac-8b77-0ced6f16ad5e",
+      "error": null
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001/eventos",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4a",
+      "request_id": "b5c8b847-5e0b-4efd-95ef-92b894fc223d",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001/eventos",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 403,
+      "expected": 403,
+      "instance": "p4a",
+      "request_id": "689d63c7-1271-4ace-9e00-7f61e049dde6",
+      "error": "acesso_negado"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-000001/eventos",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 422,
+      "expected": 422,
+      "instance": "p4a",
+      "request_id": "497a13c3-64d6-4a31-8096-eecc81e86588",
+      "error": "entrada_invalida"
+    },
+    {
+      "case": "/api/v1/busca",
+      "operation": "GET /api/v1/busca",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "f311b134-c603-4afe-bfc6-364fa42e52c4",
+      "error": null
+    },
+    {
+      "case": "/api/v1/busca",
+      "operation": "GET /api/v1/busca",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4a",
+      "request_id": "f768d1bf-10fd-48d4-a30c-41f26b6f2501",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "/api/v1/busca",
+      "operation": "GET /api/v1/busca",
+      "status": 403,
+      "expected": 403,
+      "instance": "p4a",
+      "request_id": "9ecb475b-d839-4db8-9962-f2b9395434eb",
+      "error": "acesso_negado"
+    },
+    {
+      "case": "/api/v1/busca",
+      "operation": "GET /api/v1/busca",
+      "status": 422,
+      "expected": 422,
+      "instance": "p4a",
+      "request_id": "7ad347c4-072c-4324-8241-153dcf58cd18",
+      "error": "entrada_invalida"
+    },
+    {
+      "case": "/api/v1/auditoria",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1df99fcf-4c64-461d-8d01-3723bbee5f00",
+      "error": null
+    },
+    {
+      "case": "/api/v1/auditoria",
+      "operation": "GET /api/v1/auditoria",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4a",
+      "request_id": "a9a5644f-7e14-4a07-9311-9edb6929a9e9",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "/api/v1/auditoria",
+      "operation": "GET /api/v1/auditoria",
+      "status": 403,
+      "expected": 403,
+      "instance": "p4a",
+      "request_id": "c49e23eb-19f8-4fa4-9349-80d4aaa42bc2",
+      "error": "acesso_negado"
+    },
+    {
+      "case": "/api/v1/auditoria",
+      "operation": "GET /api/v1/auditoria",
+      "status": 422,
+      "expected": 422,
+      "instance": "p4a",
+      "request_id": "2b3758dd-2dd8-41e0-9309-d6dbb31691bb",
+      "error": "entrada_invalida"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-999999",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 404,
+      "expected": 404,
+      "instance": "p4a",
+      "request_id": "2d5e3dc8-3c98-45ca-ae6a-2a6b5b8b981f",
+      "error": "nao_encontrado"
+    },
+    {
+      "case": "/api/v1/atos/SYN-ATO-999999/eventos",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 404,
+      "expected": 404,
+      "instance": "p4a",
+      "request_id": "bb56f3a5-23f9-40dc-a2db-b6e17f7eef0d",
+      "error": "nao_encontrado"
+    },
+    {
+      "case": "minimization_marker",
+      "operation": "GET /api/v1/busca",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "fb7cc595-2142-4005-a110-5fd49a99d2cf",
+      "error": null
+    },
+    {
+      "case": "parameterized_injection_probe",
+      "operation": "GET /api/v1/busca",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2438dc84-a535-4f82-81a8-0c2ade88d1aa",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b1a9ab27-7731-4252-800d-ab4aaf98b286",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "8a237593-b3bd-4ff0-b0c6-ab9ce65f13a9",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "69d61736-10c2-44ce-86a9-5e6dc3ae4a89",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "73205824-2e95-4b91-9ac4-fd7e983cba19",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "fd3dcd66-80e9-4e7a-a6ce-bd9405a57f7e",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c275ec76-822b-4956-bccb-3061d41e49e2",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1361ab75-e688-4649-adb0-53118f888bff",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b6f2eac0-4a8e-4022-9d56-a3a8b0522829",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "985f8ddd-a583-4c0a-9cd3-8ecc1f773ab6",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7ffe2e59-c7da-4746-8679-d411f70d8c70",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "af9cab11-36bc-4cf8-a985-662ea8649884",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "58b712cc-a020-49e6-87ad-f04e57de99d1",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b7109732-d63c-4e59-a289-669f47f2c092",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "5ab39d55-2a9b-4a44-8b5b-8f819dd5c281",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "4f98a6f7-efb9-4c4c-9ff5-81c0d037e3a7",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "dd706253-3aa8-4fb5-97bd-920b106ffeed",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "a8804286-1741-4759-b5d3-a8f475e67caa",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "5e1c42b9-5f84-47ed-80b9-de95c52d5fef",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2076e542-61a6-4b7a-a51d-6e2aed1af284",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "ae1ec9ac-8daa-435e-bf69-7ad55e1279a8",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "ffbe94c2-7202-4dd7-839c-68d1cc602810",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "3b402a02-9e0d-49eb-a035-2019c7ad7426",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "35f454bf-9aac-44b6-ba05-81210916bf12",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "06a6c134-e0e1-4d3b-8fa7-af3f3d5aed68",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "860a0a75-f074-42ac-92cb-5d646a64485a",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "51aa30d4-25f6-4d40-97f7-6d2d134ee489",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "36b3be34-3d89-4f0d-82b7-11f34a968d9b",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b661e8a7-c535-4525-bb59-7a394975ee57",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b83ae5c9-8427-4b94-910c-82d7d61b5d92",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7583e4d9-afdc-4d79-b2c1-2aa959ad8de7",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "32c5bb7f-d363-4503-a641-7873f759a57f",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "5b9a6720-af3d-4cfc-94e8-d21b25fa76d1",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1210b2c7-cb86-41a1-b2c1-77e9450a2998",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "e08c7373-7380-4423-acd7-4239f9260f22",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c10e33f5-87ea-4c80-93ee-ef57a4b43e25",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "98344dec-3e72-4506-a753-73588b2b7225",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "a2986245-e1a7-408b-9aa6-84e929a8dc2d",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2db4efed-1934-40f4-a28b-8c1626c34c86",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "35deca66-2e95-4cb3-baae-6a5dbe523660",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c9e880ca-48c3-414d-97e5-9506e9a3aabb",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "3ec70bf1-6536-497d-bc74-28ea4e73c55c",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "93097780-c99f-4204-9cce-28d0579aba70",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "fdc324b8-7953-4adc-91c2-bf1fa4ec038a",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "a086f828-deea-4153-8bd3-6ab013e27496",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b2736409-e201-41ef-9d83-c225769073e8",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "6623d88c-9b55-44ae-9014-310393a0216e",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "e0ae9084-bf17-4e95-9cff-bae55b51fad6",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b43606a8-3415-4dc8-a636-59eb1ecea49a",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2c80cae1-419a-4ff1-99b1-7c389e5bff61",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "34fc4f32-bc33-4ed2-ae2b-58dd98f89079",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "8f263557-6a4e-4cf6-a056-b395364f2113",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "80538943-b4c5-4ec6-8129-189dafa6fd1e",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7de09f4d-2151-4f7f-938c-e111f6eff1c4",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c666e13d-8c36-47e5-8bc5-4c1368079576",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7ac9fbc2-2217-4533-a194-0adac774c5a7",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "60b73903-e3b6-49c3-bc1a-699a6f0375ea",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "0fede620-4783-42f0-b3f3-eb81fbfa3052",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "d84e8718-c37b-4ebb-8fa9-6bbb6c2ad02d",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "6b4bcb47-b702-478c-a22f-87777cb2816f",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7363103e-ef95-4f0a-8d86-978011766b8c",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "71e6699a-9c0b-4fef-ae43-91a02a7bc323",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2767fa56-93c0-434f-a7f6-f0f779e1c573",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "5b392aef-e7f8-4e42-95b9-3e18ed802147",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "0980c16a-6d59-4b2e-b3c5-d17e60dae3ca",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "46117ab9-9d46-4707-b74f-089a646141a9",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "eb5ca312-3d96-42d8-9385-8fd4a41cb2ba",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "541ee06d-f18e-427a-b399-27833c348a01",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "f175ac31-063a-4d21-bdaa-dcde3b004c45",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "292f9924-5aef-4811-9684-6ec7bf3d16e7",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "e852fd68-aa20-4faf-8729-36a8218f9919",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "3952fda8-d641-40c0-89af-a9f5636ec9b7",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "88dfc668-53cb-4018-9b22-064a3d277218",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "d7dea3d4-dade-498a-97f6-43e46d83dbea",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "fa1cbcd1-c39e-40c2-aa61-8d9456a31b6b",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "fee5544d-53d2-45b4-bd34-f014bd45c142",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c62cf278-f60b-4069-ad26-7af09d8d3ec5",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1c517066-e5e8-4b82-920c-ae98d0237c44",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2ad047aa-887b-41bb-ad8a-b214e460b653",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "efcb5b37-7167-4b59-8c18-c7651de68ab4",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "d1d0c8cd-0e41-411b-92f1-66f14c06f1af",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "ccbafa5a-dbe3-41da-9646-281b3cc228f6",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "350790db-7f63-40aa-befb-8c379c88d1eb",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2d650814-2cb7-4221-9323-9260ea69f50d",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2a7feacf-6f33-4200-b2c1-1406b23d1ac9",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1d3ed657-2301-4a83-a875-39343e9508c1",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "209482ff-43ee-40d3-bef3-843fe7ab6c76",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "d784d622-9e63-4d8d-b21c-18ad7f5ae603",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7ba6a523-0ad4-4f6b-93b6-710d9b23e83f",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "01d52588-0304-4411-bab5-4176361ac0a1",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "bcf98ddf-5f6b-491f-bf1f-3b336d725f4e",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "bff5ffd8-2adf-475b-883e-1898cf7f19cb",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "903b9e36-b18f-4ed3-8c06-dc062aecc3ad",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2abb5f23-a406-45f2-ba1d-5a9beb214fe8",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "2fcbebea-fc60-43f9-a4a5-cd32be800e5e",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "b99b383f-a5d0-4ff8-9039-7c1589e16310",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "0b303128-f0f1-465f-a9ea-83090121da2d",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c72fd46a-cd16-4efc-a319-53f26f99f0b2",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "f1ebda68-c4d4-47a0-9cd2-b0ce496d7f5b",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "ada5a585-1171-4c0d-a4dd-dafd5d42c0b8",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "df73ac53-3e93-472d-b5ab-5df7d24c8472",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "e96f4f5b-9748-47a0-91c6-1be4ca4348a6",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "e7805cce-3d75-4129-a26f-1e0a4ea83034",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1d16f129-9a94-4b9d-838f-44361acc3d35",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1ae54fa7-67c0-49d1-b7f0-d4ac0bb2343f",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "d39bba34-2681-4a01-b8b8-d61dc8a804cb",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "37663e83-babd-4b6a-a3fc-770fc05544cc",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "4a50facf-f5ec-4779-a2d3-f6455c2a218c",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "53c5d47e-b657-4bb3-bdf4-18ec5f20f467",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "bfb25d15-fcdb-4364-b375-fec5b24ec765",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "60ece068-ddc9-48ed-93e7-1a09c0b204be",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "8a42f17e-f2ac-4eb9-a5fb-f0c4e47408b9",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "5c9e5b28-0964-4206-9135-445d59506b98",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "23ff8e3b-a419-42f0-a450-d597dc435a8c",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7e4fdeef-59b2-4950-8554-f3e36b4c3bbc",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "0b8b936a-959b-4389-b395-12ca744c79f7",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "1f5f0a11-84e8-4cf7-a790-96d6656a1e0c",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "caf2e8dc-8673-41f0-aa7d-934feaaf954e",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "f2176848-ee62-46f0-be3e-b9f5487b34c7",
+      "error": null
+    },
+    {
+      "case": "quota_accepted",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "c4c575ed-650a-4cf5-a5c4-48f215e54216",
+      "error": null
+    },
+    {
+      "case": "audit_quota_accepted",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "ab6e00ba-de7a-4cb4-8462-607912662a18",
+      "error": null
+    },
+    {
+      "case": "shared_quota_refusal",
+      "operation": "GET /api/v1/atos",
+      "status": 429,
+      "expected": 429,
+      "instance": "p4a",
+      "request_id": "8ef77008-d871-4edd-9d05-54c91397aeaf",
+      "error": "limite_excedido"
+    },
+    {
+      "case": "shared_quota_refusal",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 429,
+      "expected": 429,
+      "instance": "p4a",
+      "request_id": "b34a47e6-cbe5-4fc9-a846-42cac8acb1b2",
+      "error": "limite_excedido"
+    },
+    {
+      "case": "shared_quota_refusal",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 429,
+      "expected": 429,
+      "instance": "p4a",
+      "request_id": "a8fd637d-63cd-4734-82ac-011d87dd37ec",
+      "error": "limite_excedido"
+    },
+    {
+      "case": "shared_quota_refusal",
+      "operation": "GET /api/v1/busca",
+      "status": 429,
+      "expected": 429,
+      "instance": "p4a",
+      "request_id": "d961d682-718b-45d0-8ef5-09133c65e037",
+      "error": "limite_excedido"
+    },
+    {
+      "case": "shared_quota_refusal",
+      "operation": "GET /api/v1/auditoria",
+      "status": 429,
+      "expected": 429,
+      "instance": "p4a",
+      "request_id": "ea7c1a42-3bff-48bc-ae77-d0f328992c7e",
+      "error": "limite_excedido"
+    },
+    {
+      "case": "quota_recovered",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "7bcfa1d2-7ca9-4e45-a6ea-391192da2b6f",
+      "error": null
+    },
+    {
+      "case": "audit_quota_recovered",
+      "operation": "GET /api/v1/auditoria",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4a",
+      "request_id": "474ad191-15de-461f-83fd-ed1c1221b58a",
+      "error": null
+    },
+    {
+      "case": "/health/ready",
+      "operation": "GET /health/ready",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "1351300c-3630-48ac-8879-e515f6a903d0",
+      "error": null
+    },
+    {
+      "case": "process_alive_without_database",
+      "operation": "GET /health/live",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "6da4c1f6-0559-49c1-a2b3-4a6286c2cf05",
+      "error": null
+    },
+    {
+      "case": "ready_without_database",
+      "operation": "GET /health/ready",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "bf7720ac-4bef-44af-b30f-7d15943b0322",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "unauthenticated_stays_refused_during_outage",
+      "operation": "GET /api/v1/atos",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4falha",
+      "request_id": "e9d7d7b3-5539-412d-b11d-2a39b93941af",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/atos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "cb17424c-b684-45b0-8647-2292e2a5830d",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "7764e34e-3507-469d-bab6-a0fdd2d8aa52",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "f947045d-4c40-440c-91dd-e5bf140753ea",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/busca",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "b9a48a59-eaa2-4d7a-9795-6f43ac917efe",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/auditoria",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "23985eec-4b02-4fa8-b1fa-7ec2b61e6ac5",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "recovered_without_api_restart",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "798b5a0b-c339-45ee-ac11-67ab3ce4c69b",
+      "error": null
+    },
+    {
+      "case": "/health/live",
+      "operation": "GET /health/live",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "af053698-b5eb-427c-8385-f253945b6126",
+      "error": null
+    },
+    {
+      "case": "audit_insert_revoked",
+      "operation": "GET /health/ready",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "f5d58dde-a516-4ce2-bc2c-197c9414933b",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/atos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "ce994f84-a089-49dc-8cb9-04640b93ef30",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "7caf52af-3554-4536-a226-e972f5cc7b58",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "ff26b436-d061-42c3-8a27-6f047006c34c",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/busca",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "16c22df0-d7fa-4cde-8fde-07a629d0e172",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/auditoria",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "4c0bc15e-a003-4817-9ff2-5e68d2ea49a2",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_permission_restored",
+      "operation": "GET /health/ready",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "39fc3f58-e665-4a6d-ab8b-8e68bc9e6bef",
+      "error": null
+    },
+    {
+      "case": "consultation_after_permission_restore",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "b82ccd21-fc1c-4940-ac34-72674a4ea3bf",
+      "error": null
+    }
+  ]
+}

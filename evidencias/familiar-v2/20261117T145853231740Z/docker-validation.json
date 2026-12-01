@@ -1,0 +1,15 @@
+{
+  "profiles": [
+    "familiar-v2",
+    "legado-v1"
+  ],
+  "same_native_hashes": true,
+  "idempotent": true,
+  "reset_reproducible": true,
+  "api_ports": [
+    8034,
+    8035
+  ],
+  "postgres": "17.11",
+  "telemetry_active": true
+}

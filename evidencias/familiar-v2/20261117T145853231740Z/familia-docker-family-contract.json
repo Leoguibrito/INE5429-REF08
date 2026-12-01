@@ -1,0 +1,9 @@
+{
+  "success": 200,
+  "denials": {
+    "None": 401,
+    "auditoria": 403,
+    "not_found": 404
+  },
+  "stable_unions": 20
+}

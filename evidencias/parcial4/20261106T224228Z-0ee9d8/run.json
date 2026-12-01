@@ -1,0 +1,104 @@
+{
+  "run_id": "20261106T224228Z-0ee9d8",
+  "created_at_utc": "2026-11-06T22:42:28.835629+00:00",
+  "status": "complete",
+  "config": {
+    "instances": {
+      "a": "p4a",
+      "b": "p4b",
+      "eval": "p4eval",
+      "fault": "p4falha"
+    },
+    "ports": {
+      "a": 8011,
+      "b": 8012,
+      "eval": 8013,
+      "fault": 8014
+    },
+    "threshold": 0.55,
+    "dataset_seed": 42,
+    "new_query_seed": 404,
+    "profile_people": 10000,
+    "rate_per_second": 5,
+    "warmup_seconds": 30,
+    "round_seconds": 120,
+    "rounds": 3
+  },
+  "source_hashes": {
+    "Makefile": "6b4e43034b3ae07fe005fd72090c91634a31e216a00c56cb63117ddbc2dd23bb",
+    "compose.yaml": "f3a81d01348a7733c73ac163c9893240d3ab280855a88674b599562056697dc9",
+    "migrations/env.py": "1be8f7b01a88bef282d61029e84902cc8388f88c4f3a37853b70edadc288b6e7",
+    "migrations/versions/0001_initial.py": "fdf322155da7646f12e6885b07b4d262a2e8ba82d71b81db497f696dd4eb4e7f",
+    "migrations/versions/0002_partial3.py": "3b6c086f54c1d242fe1edaac65e712baa96fd7e6380f29aa468ed0754e55332a",
+    "minicic/__init__.py": "facb609e7b74633dbb01926fde1f7259d2d78baccc4976088e32ac4a81e6e714",
+    "minicic/api.py": "3f473fa888f71c2bd07a2aa44a0d8cffcd705345f6e95469420747bf7399162b",
+    "minicic/audit.py": "f7eb3462ab52a340e79828c8d93bc7a2403f70ea0b5b3caaca183da215764377",
+    "minicic/auth.py": "acec05b96eae67d23f6f76be9b5c2028db2e340b41c88d241e6145c55cafe59f",
+    "minicic/config.py": "b75ca3c5a79ed4135072d5f0db53c272946ae176bc27610a4fe69275f93fd529",
+    "minicic/data.py": "bbcc256333d528b90ecf5c06bb499e2a870ed2e9438f7ddd33c6973a51105a4f",
+    "minicic/database.py": "370cdfe9d1ce03227536acdc9497b1eb608bb2465d52b964bcd55a2ff775e741",
+    "minicic/limiter.py": "5d7437228ae28e8027d7adfca80a49338f67e24a74576d34173642cfc961e00f",
+    "minicic/main.py": "d95556c5c6c2a71c3db766407786a9d9e27ed211503b657df1989a10d8917f14",
+    "minicic/models.py": "e93b99fe476ae1bd4fc7896faaea31ebfc83f628ed4c87e96a01d3e7e73071f4",
+    "minicic/normalization.py": "bc0458bc0e98e704e15c229633d9224dd3a648e3e3c51ea08f3ef153f390d420",
+    "minicic/schemas.py": "46cc1387462a8f71891da01bd7bc04b1a15caa7a9ef5766aa1a08c80b6eaedbd",
+    "minicic/telemetry.py": "32bc6a2dd51e05bc630e6132ede7f2c0cbc76394c0c8c3e8ede41381b8abcbf0",
+    "requirements.in": "6f8c2a57c8f440675516d63d66741dd17cdb8ed922417e1f62fec929e81a8f7e",
+    "requirements.lock": "ac1bf497ad2df659183285d4f3e0467389fa7d3fe83de0799a326ed511a86fb3",
+    "scripts/bootstrap.py": "3bddcb75b21cfa91cfec552fe122f1a2a805e8d3566a037d405344039001f197",
+    "scripts/collect_evidence.py": "81d0058682ffaecb28c98b09fbdbcd522b290b7367e4c4eec8608ae378443a94",
+    "scripts/demo.py": "cf25c7a15e4ad31668a9a75123d8a0021f12ebafae51112a06b3fb604342e501",
+    "scripts/experiments.py": "ae967d3da396a6c4976fff457446fcce231d59d11c25958f36e34bed935cfe36",
+    "scripts/initialize.py": "8af44c08378cb9e6e882ebc8bc08621a49ac4a2226f3e4963f6f5d95ea4e3b6b",
+    "scripts/local_runtime.py": "7eda08fff3b1d7c525d5dfe3d2a2ba2b0d9663e3d56a9b8061cec85f66a99e58",
+    "scripts/manage.py": "76956fb8346230197a131cc5b91101cf774c4220c8bddbbf303aee5769580517",
+    "scripts/partial4.py": "609fa1068924352c916606310ccb3d510cd74609ae2542c5a8c0081043a3b9e2",
+    "scripts/verify_partial3.py": "e8d26bfef3420c107abdb6128a4270d222b7cff539dae7b42725d09851bf543e",
+    "tests/conftest.py": "16c828d7755038cb96014d3479f313b15fdda8d717dc518e2c10899890b21948",
+    "tests/test_api.py": "a2a755030b5d830277ed130be8485dfe7590007954bf9927155f4a5f11e74caf",
+    "tests/test_data.py": "3099cec25471e0cc03eea18e0d62b3180f4cef6f0f014bf50adddc19ee589c35",
+    "tests/test_evaluation.py": "5b72c3a837b3f87e681472e7d8c2216fcbe1479f3ef5d78af233346f16776363",
+    "tests/test_partial3.py": "52a79a3f64a02fde4ec306bde9ecc6250b928484ec3c8fbebabf5fbc6a1013cd",
+    "tests/test_partial4.py": "444518b834f6c46b009834a99313ed61b6ededbddb1ab74b11f4825d4857170f",
+    "tests/test_runtime_config.py": "953988aab3298b997be298766dacc1fe4100e2157483762d85dc73931e8c472b"
+  },
+  "steps": {
+    "setup": {
+      "status": "complete",
+      "seconds": 4.941998374000377
+    },
+    "tests": {
+      "status": "complete",
+      "seconds": 1.9881958060000215
+    },
+    "failures": {
+      "status": "complete",
+      "seconds": 0.5999884410002778
+    },
+    "startup": {
+      "status": "complete",
+      "seconds": 4.070432789000279
+    },
+    "privileges": {
+      "status": "complete",
+      "seconds": 0.0075406330001897
+    },
+    "contracts": {
+      "status": "complete",
+      "seconds": 63.448255473000245
+    },
+    "quality": {
+      "status": "complete",
+      "seconds": 2.3113692249999076
+    },
+    "benchmark": {
+      "status": "complete",
+      "seconds": 393.0399260260001
+    },
+    "isolation": {
+      "status": "complete",
+      "seconds": 4.44645491700021
+    }
+  },
+  "completed_at_utc": "2026-11-06T22:50:25.087600+00:00"
+}

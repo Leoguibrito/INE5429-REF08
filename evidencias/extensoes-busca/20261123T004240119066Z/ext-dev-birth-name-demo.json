@@ -1,0 +1,308 @@
+[
+  {
+    "target": "SYN-PESSOA-000774",
+    "mode": "exata",
+    "campo_nome": "atual",
+    "status": 200,
+    "target_matches": []
+  },
+  {
+    "target": "SYN-PESSOA-000774",
+    "mode": "exata",
+    "campo_nome": "nascimento",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000774",
+        "nome": "Cecília Araújo Ribeiro",
+        "ato_ids": [
+          "SYN-ATO-000774"
+        ],
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Cecília Teixeira Fogaça"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000774",
+    "mode": "exata",
+    "campo_nome": "todos",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000774",
+        "nome": "Cecília Araújo Ribeiro",
+        "ato_ids": [
+          "SYN-ATO-000774"
+        ],
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Cecília Teixeira Fogaça"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000774",
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "status": 200,
+    "target_matches": []
+  },
+  {
+    "target": "SYN-PESSOA-000774",
+    "mode": "aproximada",
+    "campo_nome": "nascimento",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000774",
+        "nome": "Cecília Araújo Ribeiro",
+        "ato_ids": [
+          "SYN-ATO-000774"
+        ],
+        "similaridade": 1.0,
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Cecília Teixeira Fogaça",
+            "similaridade": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000774",
+    "mode": "aproximada",
+    "campo_nome": "todos",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000774",
+        "nome": "Cecília Araújo Ribeiro",
+        "ato_ids": [
+          "SYN-ATO-000774"
+        ],
+        "similaridade": 1.0,
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Cecília Teixeira Fogaça",
+            "similaridade": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000877",
+    "mode": "exata",
+    "campo_nome": "atual",
+    "status": 200,
+    "target_matches": []
+  },
+  {
+    "target": "SYN-PESSOA-000877",
+    "mode": "exata",
+    "campo_nome": "nascimento",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000877",
+        "nome": "Luiz Miguel Azevedo Mendonça",
+        "ato_ids": [
+          "SYN-ATO-000877"
+        ],
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Luiz Miguel Lopes Fonseca"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000877",
+    "mode": "exata",
+    "campo_nome": "todos",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000877",
+        "nome": "Luiz Miguel Azevedo Mendonça",
+        "ato_ids": [
+          "SYN-ATO-000877"
+        ],
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Luiz Miguel Lopes Fonseca"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000877",
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "status": 200,
+    "target_matches": []
+  },
+  {
+    "target": "SYN-PESSOA-000877",
+    "mode": "aproximada",
+    "campo_nome": "nascimento",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000877",
+        "nome": "Luiz Miguel Azevedo Mendonça",
+        "ato_ids": [
+          "SYN-ATO-000877"
+        ],
+        "similaridade": 1.0,
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Luiz Miguel Lopes Fonseca",
+            "similaridade": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000877",
+    "mode": "aproximada",
+    "campo_nome": "todos",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000877",
+        "nome": "Luiz Miguel Azevedo Mendonça",
+        "ato_ids": [
+          "SYN-ATO-000877"
+        ],
+        "similaridade": 1.0,
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Luiz Miguel Lopes Fonseca",
+            "similaridade": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000989",
+    "mode": "exata",
+    "campo_nome": "atual",
+    "status": 200,
+    "target_matches": []
+  },
+  {
+    "target": "SYN-PESSOA-000989",
+    "mode": "exata",
+    "campo_nome": "nascimento",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000989",
+        "nome": "Emanuel Cruz Barbosa",
+        "ato_ids": [
+          "SYN-ATO-000989"
+        ],
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Emanuel Araújo Ribeiro"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000989",
+    "mode": "exata",
+    "campo_nome": "todos",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000989",
+        "nome": "Emanuel Cruz Barbosa",
+        "ato_ids": [
+          "SYN-ATO-000989"
+        ],
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Emanuel Araújo Ribeiro"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000989",
+    "mode": "aproximada",
+    "campo_nome": "atual",
+    "status": 200,
+    "target_matches": []
+  },
+  {
+    "target": "SYN-PESSOA-000989",
+    "mode": "aproximada",
+    "campo_nome": "nascimento",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000989",
+        "nome": "Emanuel Cruz Barbosa",
+        "ato_ids": [
+          "SYN-ATO-000989"
+        ],
+        "similaridade": 1.0,
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Emanuel Araújo Ribeiro",
+            "similaridade": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "SYN-PESSOA-000989",
+    "mode": "aproximada",
+    "campo_nome": "todos",
+    "status": 200,
+    "target_matches": [
+      {
+        "pessoa_id": "SYN-PESSOA-000989",
+        "nome": "Emanuel Cruz Barbosa",
+        "ato_ids": [
+          "SYN-ATO-000989"
+        ],
+        "similaridade": 1.0,
+        "correspondencias": [
+          {
+            "campo": "nascimento",
+            "nome": "Emanuel Araújo Ribeiro",
+            "similaridade": 1.0
+          }
+        ]
+      }
+    ]
+  }
+]

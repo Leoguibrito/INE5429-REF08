@@ -1,0 +1,112 @@
+{
+  "regression-development": {
+    "metrics": {
+      "n": 100,
+      "Recall@5": 0.92,
+      "MRR@20": 0.8483333333333333
+    },
+    "by_stratum": {
+      "acentos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.925
+      },
+      "espacos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.85
+      },
+      "insercao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 1.0
+      },
+      "remocao_substituicao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.95
+      },
+      "transposicao": {
+        "n": 20,
+        "Recall@5": 0.6,
+        "MRR@20": 0.5166666666666666
+      }
+    }
+  },
+  "regression-holdout": {
+    "metrics": {
+      "n": 100,
+      "Recall@5": 0.96,
+      "MRR@20": 0.8778333333333334
+    },
+    "by_stratum": {
+      "acentos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.95
+      },
+      "espacos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.9
+      },
+      "insercao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.95
+      },
+      "remocao_substituicao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.95
+      },
+      "transposicao": {
+        "n": 20,
+        "Recall@5": 0.8,
+        "MRR@20": 0.6391666666666667
+      }
+    }
+  },
+  "new-holdout": {
+    "metrics": {
+      "n": 100,
+      "Recall@5": 0.94,
+      "MRR@20": 0.8583333333333332
+    },
+    "by_stratum": {
+      "acentos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.975
+      },
+      "espacos": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.9166666666666666
+      },
+      "insercao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.8916666666666666
+      },
+      "remocao_substituicao": {
+        "n": 20,
+        "Recall@5": 1.0,
+        "MRR@20": 0.8916666666666666
+      },
+      "transposicao": {
+        "n": 20,
+        "Recall@5": 0.7,
+        "MRR@20": 0.6166666666666667
+      }
+    }
+  },
+  "exact": {
+    "n": 100,
+    "correct": 100
+  },
+  "negative": {
+    "n": 20,
+    "with_candidates": 0
+  }
+}

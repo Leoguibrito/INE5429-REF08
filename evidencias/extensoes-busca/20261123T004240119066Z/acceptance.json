@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "requirements": {
+    "adversarial_sets": {
+      "positives": 160,
+      "negatives": 60,
+      "evidence": "queries.json, freeze.json, quality.json"
+    },
+    "per_query_diagnosis": {
+      "evidence": "positive-diagnostics.json, negative-diagnostics.json, diagnostics.csv",
+      "http_agreement": true
+    },
+    "family_benchmark": {
+      "evidence": "benchmark/",
+      "http_requests": 1950,
+      "telemetry_valid": true,
+      "latency_goals_met": true
+    },
+    "birth_name_search": {
+      "evidence": "ext-dev-birth-name-demo.json, ext-docker-birth-name-demo.json, migration-*.json, security.json",
+      "same_ids": true
+    }
+  },
+  "tests": {
+    "tests": 197,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preservation": true,
+  "scope": "Local synthetic experimental environment; no identity or population-representativeness claim."
+}

@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "pessoa_id": "SYN-PESSOA-000001",
+      "nome": "José da Silva",
+      "ato_ids": [
+        "SYN-ATO-000001",
+        "SYN-ATO-004400",
+        "SYN-ATO-010222",
+        "SYN-ATO-013631"
+      ],
+      "similaridade": 1.0
+    },
+    {
+      "pessoa_id": "SYN-PESSOA-000002",
+      "nome": "José da Silva",
+      "ato_ids": [
+        "SYN-ATO-000002",
+        "SYN-ATO-006872",
+        "SYN-ATO-011575",
+        "SYN-ATO-013632"
+      ],
+      "similaridade": 1.0
+    },
+    {
+      "pessoa_id": "SYN-PESSOA-006597",
+      "nome": "José Silva Sales",
+      "ato_ids": [
+        "SYN-ATO-006597",
+        "SYN-ATO-007994",
+        "SYN-ATO-012222"
+      ],
+      "similaridade": 0.57894737
+    }
+  ],
+  "limit": 20,
+  "offset": 0
+}

@@ -1,0 +1,203 @@
+{
+  "database_stop": "real pg_ctl fast stop",
+  "audit_failure": "real privilege revocation",
+  "api_pid_unchanged": true,
+  "timings": {
+    "database_recovery_seconds": 0.012940523999986908
+  },
+  "domain_before": {
+    "counts": {
+      "pessoas": 1000,
+      "serventias": 10,
+      "atos": 1200,
+      "participacoes": 1300,
+      "eventos": 1200
+    },
+    "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+  },
+  "domain_after": {
+    "counts": {
+      "pessoas": 1000,
+      "serventias": 10,
+      "atos": 1200,
+      "participacoes": 1300,
+      "eventos": 1200
+    },
+    "canonical_sha256": "1928a50971a2b3ef0f8201631325c26e928be0c4deea17420843a7f30acc8974"
+  },
+  "invalid_reset_rolled_back": true,
+  "exporter_failure": "controlled injection in pytest; test_failed_telemetry_export_does_not_block_data",
+  "records": [
+    {
+      "case": "/health/ready",
+      "operation": "GET /health/ready",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "1351300c-3630-48ac-8879-e515f6a903d0",
+      "error": null
+    },
+    {
+      "case": "process_alive_without_database",
+      "operation": "GET /health/live",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "6da4c1f6-0559-49c1-a2b3-4a6286c2cf05",
+      "error": null
+    },
+    {
+      "case": "ready_without_database",
+      "operation": "GET /health/ready",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "bf7720ac-4bef-44af-b30f-7d15943b0322",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "unauthenticated_stays_refused_during_outage",
+      "operation": "GET /api/v1/atos",
+      "status": 401,
+      "expected": 401,
+      "instance": "p4falha",
+      "request_id": "e9d7d7b3-5539-412d-b11d-2a39b93941af",
+      "error": "credencial_invalida"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/atos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "cb17424c-b684-45b0-8647-2292e2a5830d",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "7764e34e-3507-469d-bab6-a0fdd2d8aa52",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "f947045d-4c40-440c-91dd-e5bf140753ea",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/busca",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "b9a48a59-eaa2-4d7a-9795-6f43ac917efe",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "database_down",
+      "operation": "GET /api/v1/auditoria",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "23985eec-4b02-4fa8-b1fa-7ec2b61e6ac5",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "recovered_without_api_restart",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "798b5a0b-c339-45ee-ac11-67ab3ce4c69b",
+      "error": null
+    },
+    {
+      "case": "/health/live",
+      "operation": "GET /health/live",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "af053698-b5eb-427c-8385-f253945b6126",
+      "error": null
+    },
+    {
+      "case": "audit_insert_revoked",
+      "operation": "GET /health/ready",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "f5d58dde-a516-4ce2-bc2c-197c9414933b",
+      "error": "servico_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/atos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "ce994f84-a089-49dc-8cb9-04640b93ef30",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/atos/{ato_id}",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "7caf52af-3554-4536-a226-e972f5cc7b58",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/atos/{ato_id}/eventos",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "ff26b436-d061-42c3-8a27-6f047006c34c",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/busca",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "16c22df0-d7fa-4cde-8fde-07a629d0e172",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_failure_blocks_data",
+      "operation": "GET /api/v1/auditoria",
+      "status": 503,
+      "expected": 503,
+      "instance": "p4falha",
+      "request_id": "4c0bc15e-a003-4817-9ff2-5e68d2ea49a2",
+      "error": "auditoria_indisponivel"
+    },
+    {
+      "case": "audit_permission_restored",
+      "operation": "GET /health/ready",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "39fc3f58-e665-4a6d-ab8b-8e68bc9e6bef",
+      "error": null
+    },
+    {
+      "case": "consultation_after_permission_restore",
+      "operation": "GET /api/v1/atos",
+      "status": 200,
+      "expected": 200,
+      "instance": "p4falha",
+      "request_id": "b82ccd21-fc1c-4940-ac34-72674a4ea3bf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "time_utc": "2026-11-06T22:42:28.839479+00:00",
+  "platform": "Linux-6.12.3-061203-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "logical_cpus": 16,
+  "physical_cpus": 8,
+  "memory_bytes": 33240154112,
+  "cpu_model": "AMD Ryzen 7 9700X 8-Core Processor",
+  "versions": {
+    "fastapi": "0.143.0",
+    "SQLAlchemy": "2.0.54",
+    "psycopg": "3.3.6",
+    "Faker": "40.43.0",
+    "httpx": "0.28.1",
+    "opentelemetry-sdk": "1.45.1",
+    "psutil": "7.2.0"
+  },
+  "revision": "9ac779462b5ff12f6f227bcf1170ae7fe955a148",
+  "git_status": " M Makefile\n M README.md\n M minicic/config.py\n M minicic/main.py\n M scripts/demo.py\n M scripts/local_runtime.py\n?? evidencias/parcial4/\n?? scripts/partial4.py\n?? tests/test_partial4.py\n",
+  "docker_runtime": "not validated; daemon permission unavailable",
+  "postgresql": "17.11 (Ubuntu 17.11-1.pgdg22.04+2)",
+  "pg_trgm": "1.6",
+  "postgres_listen_addresses": "",
+  "host_load_average": [
+    2.03662109375,
+    2.63623046875,
+    3.45556640625
+  ]
+}
