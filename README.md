@@ -133,6 +133,4 @@ Compose mantém dois serviços, API em loopback e banco sem porta publicada; o t
 
 **Execução com Docker validada em 17/11/2026:** PostgreSQL 17.11, perfil de mil pessoas, limiar 0,55, 14 casos HTTP aprovados, carga idempotente e recuperação após parada real do banco sem reinício da API. As métricas de qualidade e desempenho da Parcial 4 continuam sendo do Linux nativo. [Comandos e correções para Docker Desktop](docs/DOCKER_WORKSHOP.md). Evidências independentes em `evidencias/docker-workshop/20261117T141013Z/`. Não execute APIs nativas e Compose na mesma porta.
 
-O artigo final é entregue separadamente, com o endereço do repositório em anexo. As pastas `Relatorio/` e `Apresentacao/` ficam fora do Git; compilar documentos acadêmicos exige seus arquivos locais, `latexmk`, pdfLaTeX e Biber e não é requisito para executar a PoC. As entregas anteriores permanecem locais. A política da seleção versionada está em [evidencias/README.md](evidencias/README.md).
-
 `experiments.py`, `verify_partial3.py` e `collect_evidence.py` são executores históricos com destinos antigos; não são necessários para a Parcial 4. Não os execute para atualizar a entrega atual. O protocolo novo cria seu próprio inventário de preservação e não exige atualizar manualmente arquivos de entregas anteriores.
